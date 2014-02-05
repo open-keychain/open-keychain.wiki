@@ -1,0 +1,3 @@
+* "keyserver" not "key server", see http://tools.ietf.org/html/draft-shaw-openpgp-hkp-00
+* "sign" texts and files, but "certify" keys, see http://tools.ietf.org/html/rfc4880
+* Use contacts and recipients where possible and avoid usage of the word "key".
