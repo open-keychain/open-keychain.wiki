@@ -32,6 +32,7 @@ I am happy about every code contribution and appreciate your effort to help us d
 ### Rewrite keyserver query backend
 **Brief explanation:** The current implementation of the OpenPGP HTTP Keyserver Protocol (HKP) is based on parsing HTML output, resulting from a GET request. A better implementation should use machine readable output as specified by the Internet-Draft ["The OpenPGP HTTP Keyserver Protocol (HKP)"](https://tools.ietf.org/html/draft-shaw-openpgp-hkp-00). No meaningful error messages are shown to the user. This should also be fixed according to the Internet-Draft.
 Additionally, a way to automatically switch to the next server if one is not reachable should be implemented.
+A new method for verification after looking up a key should conclude this task. If a specific fingerprint is requested, the downloaded key's fingerprint should be checked against the expected one.
 
 **Expected results:** A revamped backend for keyserver queries.
 
@@ -40,3 +41,27 @@ Additionally, a way to automatically switch to the next server if one is not rea
 **Skill level:** low.
 
 **Mentor:** Dominik Schürmann
+
+### Automatic contact discovery
+**Brief explanation:** Currently, keys need to be downloaded manually by the user. This task could be improved by automatically discovering contacts by searching Android's contact database for emails and then downloading the corresponding keys from keyservers. This is difficult as many keys could be available to one email address, so a conflict resolution interface needs to be implemented. Some work also goes into the depth of Android's [contact provider](http://developer.android.com/guide/topics/providers/contacts-provider.html)
+
+**Expected results:** Automatic key download for Android contacts
+
+**Knowledge Prerequisite:** Android and Java programming
+
+**Skill level:** medium.
+
+**Mentor:** Dominik Schürmann
+
+### Integration of OpenPGP Keychain into Android's contact app
+**Brief explanation:** So to speak, this is the other way around compared to the previous idea. For every key in OpenPGP Keychain's database, there exist many user ids with email addresses. Those addresses can be mapped into the contact's database of Android by implementing a [Contacts Provider Sync Adapter](http://developer.android.com/guide/topics/providers/contacts-provider.html#SyncAdapters). If this is done correctly, a button inside Android's contact app could directly open a screen to encrypt something for this specific user. Eventually, this sync adapter needs to scan periodically or based on database changes inside OpenPGP Keychain.
+
+**Expected results:** Integration of OpenPGP Keychain's keys into Android's contact app
+
+**Knowledge Prerequisite:** Android and Java programming
+
+**Skill level:** hard.
+
+**Mentor:** Dominik Schürmann
+
+
