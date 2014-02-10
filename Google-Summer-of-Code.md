@@ -17,7 +17,7 @@ It can be installed from [Google Play](https://play.google.com/store/apps/detail
 # Contribution Guidelines
 
 1. Join the development mailinglist at http://groups.google.com/d/forum/openpgp-keychain-dev
-2. Lookout for interesting ideas on this page
+2. Lookout for interesting ideas on this page and choose multiple according to the time you expect to work on them.
 3. Tell us about your plans on the mailinglist
 4. Read this README, especially the notes about coding style
 5. Fork OpenPGP Keychain and contribute code (the best part ;) )
@@ -26,3 +26,17 @@ It can be installed from [Google Play](https://play.google.com/store/apps/detail
 Additionally, for students participating in the Summer of Code, we encourage to open a blog and write about their progress.
 
 I am happy about every code contribution and appreciate your effort to help us developing OpenPGP Keychain!
+
+# Ideas
+
+### Rewrite keyserver query backend
+**Brief explanation:** The current implementation of the OpenPGP HTTP Keyserver Protocol (HKP) is based on parsing HTML output, resulting from a GET request. A better implementation should use machine readable output as specified by the Internet-Draft ["The OpenPGP HTTP Keyserver Protocol (HKP)"](https://tools.ietf.org/html/draft-shaw-openpgp-hkp-00). No meaningful error messages are shown to the user. This should also be fixed according to the Internet-Draft.
+Additionally, a way to automatically switch to the next server if one is not reachable should be implemented.
+
+**Expected results:** A revamped backend for keyserver queries.
+
+**Knowledge Prerequisite:** Java programming
+
+**Skill level:** low.
+
+**Mentor:** Dominik Schürmann
