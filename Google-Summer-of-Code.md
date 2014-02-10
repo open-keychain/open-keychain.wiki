@@ -6,7 +6,7 @@ It can be installed from [Google Play](https://play.google.com/store/apps/detail
 
 <img src="http://sufficientlysecure.org/wp-content/uploads/openpgp_device-613x1024.png" alt="Drawing" height="512" "width="306" align="right" />
 
-## Features
+### Features
 * OpenPGP Keychain is Open Source and Free Software (GPLv3+) (-> verifiable cryptography)
 * All basic OpenPGP operations: encrypt/decrypt/sign/verify
 * NFC/QR code key exchange
