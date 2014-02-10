@@ -4,7 +4,7 @@ It serves as a key management tool for encryption, decryption, signature generat
 
 It can be installed from [Google Play](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain).
 
-![](http://sufficientlysecure.org/wp-content/uploads/openpgp_device-613x1024.png)
+![](http://sufficientlysecure.org/wp-content/uploads/openpgp_device-613x1024.png =306x512)
 
 ## Features
 * OpenPGP Keychain is Open Source and Free Software (GPLv3+) (-> verifiable cryptography)
