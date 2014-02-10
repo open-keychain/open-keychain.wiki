@@ -1,6 +1,6 @@
 # About OpenPGP Keychain
 OpenPGP Keychain is an OpenPGP implementation for Android.
-It serves as a key management tool for encryption, decryption, signature generation, and signature verification. We are working together with K-9 Mail to provide email security according to the OpenPGP standard.
+It serves as a key management tool for encryption, decryption, signature generation, and signature verification. We are working together with K-9 Mail to provide email security according to the OpenPGP standard. It also allows encryption of files and provides an API for other developers to use. Thus, other Android applications will hopefully utilize this API in the future.
 
 It can be installed from [Google Play](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain).
 
