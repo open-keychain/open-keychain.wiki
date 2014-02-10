@@ -42,6 +42,8 @@ A new method for verification after looking up a key should conclude this task. 
 
 **Mentor:** Dominik Schürmann
 
+**Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
+
 ### Automatic contact discovery
 **Brief explanation:** Currently, keys need to be downloaded manually by the user. This task could be improved by automatically discovering contacts by searching Android's contact database for emails and then downloading the corresponding keys from keyservers. This is difficult as many keys could be available to one email address, so a conflict resolution interface needs to be implemented. Some work also goes into the depth of Android's [contact provider](http://developer.android.com/guide/topics/providers/contacts-provider.html)
 
@@ -52,6 +54,8 @@ A new method for verification after looking up a key should conclude this task. 
 **Skill level:** medium.
 
 **Mentor:** Dominik Schürmann
+
+**Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
 
 ### Integration of OpenPGP Keychain into Android's contact app
 **Brief explanation:** So to speak, this is the other way around compared to the previous idea. For every key in OpenPGP Keychain's database, there exist many user ids with email addresses. Those addresses can be mapped into the contact's database of Android by implementing a [Contacts Provider Sync Adapter](http://developer.android.com/guide/topics/providers/contacts-provider.html#SyncAdapters). If this is done correctly, a button inside Android's contact app could directly open a screen to encrypt something for this specific user. Eventually, this sync adapter needs to scan periodically or based on database changes inside OpenPGP Keychain.
@@ -64,4 +68,4 @@ A new method for verification after looking up a key should conclude this task. 
 
 **Mentor:** Dominik Schürmann
 
-
+**Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
