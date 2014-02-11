@@ -69,3 +69,17 @@ A new method for verification after looking up a key should conclude this task. 
 **Mentor:** Dominik Schürmann
 
 **Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
+
+### Improvements to file encryption/decryption
+**Brief explanation:** The idea in Android OS is to abstract away from a filesystem based model and go to a model where apps share content between each other. However, file managers were developed for the Android OS to manage files based on a filesystem level. Currently OpenPGP Keychain requires an installed third-party file manager, like OI File Manager, to encrypt/decrypt files. This means it only supports URIs starting with ``file://`` and no direct shared content. With Android 4.4 a new access storage framework was introduced making it even more important to allow other URIs than ``file://``.
+In this task a new way to get shared content to encrypt/decrypt them should be developed. Instead of trying to parse URIs to get the absolute path to the file, content coming from all URIs should be cached, encrypted, and then the user can be asked into which file it should be saved.
+
+**Expected results:** Replacement for the current file selection in encrypt/decrypt activities to support arbitrary URIs.
+
+**Knowledge Prerequisite:** Android and Java programming
+
+**Skill level:** hard.
+
+**Mentor:** Dominik Schürmann
+
+**Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
