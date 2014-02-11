@@ -1,4 +1,4 @@
-This is the Ideas page for our application for the [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014).
+This is a page showing all proposed ideas for our application for the [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014).
 
 # About OpenPGP Keychain
 OpenPGP Keychain is an OpenPGP implementation for Android.
