@@ -42,7 +42,7 @@ A new method for verification after looking up a key should conclude this task. 
 
 **Mentor:** Sergej Dechand
 
-**Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
+**Contact:** Mailinglist
 
 ### Automatic contact discovery
 **Brief explanation:** Currently, keys need to be downloaded manually by the user. This task could be improved by automatically discovering contacts by searching Android's contact database for emails and then downloading the corresponding keys from keyservers. This is difficult as many keys could be available to one email address, so a conflict resolution interface needs to be implemented. Some work also goes into the depth of Android's [contact provider](http://developer.android.com/guide/topics/providers/contacts-provider.html)
