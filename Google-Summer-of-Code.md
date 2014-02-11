@@ -1,3 +1,6 @@
+# Purpose of this wiki page
+This is the Ideas page for our application for the [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014).
+
 # About OpenPGP Keychain
 OpenPGP Keychain is an OpenPGP implementation for Android.
 <img src="http://sufficientlysecure.org/wp-content/uploads/openpgp_device-613x1024.png" alt="Drawing" height="512" "width="306" align="right" />
