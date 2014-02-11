@@ -87,7 +87,7 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 **Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
 
 ### Instrumentation Tests and Continuous Integration
-**Brief explanation:** Automated tests would vastly improve the code quality by preventing regression bugs. By using [Instrumentation Tests](http://developer.android.com/tools/testing/testing_android.html#Instrumentation) and [Travis CI](https://travis-ci.org/), an automated testing and build environment can be created. Android's developer docs and https://github.com/pestrada/android-tdd-playground has some examples how to accomplish this.
+**Brief explanation:** Automated tests would vastly improve the code quality by preventing regression bugs. By using [Instrumentation Tests](http://developer.android.com/tools/testing/testing_android.html#Instrumentation) and [Travis CI](https://travis-ci.org/), an automated testing and build environment can be created. Android's developer docs and https://github.com/pestrada/android-tdd-playground contain some examples how to accomplish this.
 
 **Expected results:** Automated tests and Continuous Integration for this project.
 
