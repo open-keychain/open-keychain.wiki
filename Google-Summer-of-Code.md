@@ -25,7 +25,7 @@ OpenPGP Keychain can be installed from [Google Play](https://play.google.com/sto
 5. Fork OpenPGP Keychain and contribute code (the best part ;) )
 6. Open a pull request on Github. I will help with occuring problems and merge your changes back into the main project.
 
-Additionally, for students participating in the Summer of Code, we encourage to open a blog and write about their progress.
+Additionally, for students participating in the Summer of Code, we encourage to open a blog and write about your progress.
 
 I am happy about every code contribution and appreciate your effort to help us developing OpenPGP Keychain!
 
