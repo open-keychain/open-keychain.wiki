@@ -40,7 +40,7 @@ A new method for verification after looking up a key should conclude this task. 
 
 **Skill level:** low.
 
-**Mentor:** Dominik Schürmann
+**Mentor:** Sergej Dechand
 
 **Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
 
