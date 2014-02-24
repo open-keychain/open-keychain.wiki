@@ -1,14 +1,14 @@
 This is a page showing all proposed ideas for our application for the [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014).
 
-# About OpenPGP Keychain
-OpenPGP Keychain is an OpenPGP implementation for Android.
+# About OpenKeychain
+OpenKeychain is an OpenPGP implementation for Android.
 <img src="http://sufficientlysecure.org/wp-content/uploads/openpgp_device-613x1024.png" alt="Drawing" height="512" "width="306" align="right" />
 It serves as a key management tool for encryption, decryption, signature generation, and signature verification. We are working together with K-9 Mail to provide email security according to the OpenPGP standard. It also allows encryption of files and provides an API for other developers to use. Thus, other Android applications will hopefully utilize this API in the future. While we are currently working on the API, there are several open tasks and improvements, which can be done for this project.
 
-OpenPGP Keychain can be installed from [Google Play](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain).
+OpenKeychain can be installed from [Google Play](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain).
 
 ### Features
-* OpenPGP Keychain is Open Source and Free Software (GPLv3+) (-> verifiable cryptography)
+* OpenKeychain is Open Source and Free Software (GPLv3+) (-> verifiable cryptography)
 * All basic OpenPGP operations: encrypt/decrypt/sign/verify
 * NFC/QR code key exchange
 * Key management (import/export/sign/upload)
@@ -22,12 +22,12 @@ OpenPGP Keychain can be installed from [Google Play](https://play.google.com/sto
 2. Lookout for interesting ideas on this page and choose multiple according to the time you expect to work on them.
 3. Tell us about your plans on the mailinglist
 4. Read this README, especially the notes about coding style
-5. Fork OpenPGP Keychain and contribute code (the best part ;) )
+5. Fork OpenKeychain and contribute code (the best part ;) )
 6. Open a pull request on Github. I will help with occuring problems and merge your changes back into the main project.
 
 Additionally, for students participating in the Summer of Code, we encourage to open a blog and write about your progress.
 
-I am happy about every code contribution and appreciate your effort to help us developing OpenPGP Keychain!
+I am happy about every code contribution and appreciate your effort to help us developing OpenKeychain!
 
 # Ideas
 
@@ -59,10 +59,10 @@ A new method for verification after looking up a key should conclude this task. 
 
 **Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
 
-### Integration of OpenPGP Keychain into Android's contact app
-**Brief explanation:** So to speak, this is the other way around compared to the previous idea. For every key in OpenPGP Keychain's database, there exist many user ids with email addresses. Those addresses can be mapped into the contact's database of Android by implementing a [Contacts Provider Sync Adapter](http://developer.android.com/guide/topics/providers/contacts-provider.html#SyncAdapters). If this is done correctly, a button inside Android's contact app could directly open a screen to encrypt something for this specific user. Eventually, this sync adapter needs to scan periodically or based on database changes inside OpenPGP Keychain.
+### Integration of OpenKeychain into Android's contact app
+**Brief explanation:** So to speak, this is the other way around compared to the previous idea. For every key in OpenKeychain's database, there exist many user ids with email addresses. Those addresses can be mapped into the contact's database of Android by implementing a [Contacts Provider Sync Adapter](http://developer.android.com/guide/topics/providers/contacts-provider.html#SyncAdapters). If this is done correctly, a button inside Android's contact app could directly open a screen to encrypt something for this specific user. Eventually, this sync adapter needs to scan periodically or based on database changes inside OpenKeychain.
 
-**Expected results:** Integration of OpenPGP Keychain's keys into Android's contact app
+**Expected results:** Integration of OpenKeychain's keys into Android's contact app
 
 **Knowledge Prerequisite:** Android and Java programming
 
@@ -73,7 +73,7 @@ A new method for verification after looking up a key should conclude this task. 
 **Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
 
 ### Improvements to file encryption/decryption
-**Brief explanation:** The idea in Android OS is to abstract away from a filesystem based model and go to a model where apps share content between each other. However, file managers were developed for the Android OS to manage files based on a filesystem level. Currently OpenPGP Keychain requires an installed third-party file manager, like OI File Manager, to encrypt/decrypt files. This means it only supports URIs starting with ``file://`` and no direct shared content. With Android 4.4 a new [storage access framework](https://developer.android.com/guide/topics/providers/document-provider.html) was introduced making it even more important to allow other URIs than ``file://``.
+**Brief explanation:** The idea in Android OS is to abstract away from a filesystem based model and go to a model where apps share content between each other. However, file managers were developed for the Android OS to manage files based on a filesystem level. Currently OpenKeychain requires an installed third-party file manager, like OI File Manager, to encrypt/decrypt files. This means it only supports URIs starting with ``file://`` and no direct shared content. With Android 4.4 a new [storage access framework](https://developer.android.com/guide/topics/providers/document-provider.html) was introduced making it even more important to allow other URIs than ``file://``.
 In this task a new way to get shared content to encrypt/decrypt them should be developed. Instead of trying to parse URIs to get the absolute path to the file, content coming from all URIs should be cached, encrypted, and then the user can be asked into which file it should be saved.
 
 **Expected results:** Replacement for the current file selection in encrypt/decrypt activities to support arbitrary URIs. Optionally, this could include the ability to select many files using Android 4.4's file picker.
