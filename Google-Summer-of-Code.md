@@ -70,7 +70,7 @@ A new method for verification after looking up a key should conclude this task. 
 
 **Mentor:** Sergej Dechand
 
-**Contact:** Mailinglist
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev)
 
 ### Automatic contact discovery
 **Brief explanation:** Currently, keys need to be downloaded manually by the user. This task could be improved by automatically discovering contacts by searching Android's contact database for emails and then downloading the corresponding keys from keyservers. This is difficult as many keys could be available to one email address, so a conflict resolution interface needs to be implemented. Some work also goes into the depth of Android's [contact provider](http://developer.android.com/guide/topics/providers/contacts-provider.html)
@@ -83,7 +83,7 @@ A new method for verification after looking up a key should conclude this task. 
 
 **Mentor:** Dominik Schürmann
 
-**Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
 ### Integration of OpenKeychain into Android's contact app
 **Brief explanation:** So to speak, this is the other way around compared to the previous idea. For every key in OpenKeychain's database, there exist many user ids with email addresses. Those addresses can be mapped into the contact's database of Android by implementing a [Contacts Provider Sync Adapter](http://developer.android.com/guide/topics/providers/contacts-provider.html#SyncAdapters). If this is done correctly, a button inside Android's contact app could directly open a screen to encrypt something for this specific user. Eventually, this sync adapter needs to scan periodically or based on database changes inside OpenKeychain.
@@ -96,7 +96,7 @@ A new method for verification after looking up a key should conclude this task. 
 
 **Mentor:** Dominik Schürmann
 
-**Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
 ### Improvements to file encryption/decryption
 **Brief explanation:** The idea in Android OS is to abstract away from a filesystem based model and go to a model where apps share content between each other. However, file managers were developed for the Android OS to manage files based on a filesystem level. Currently OpenKeychain requires an installed third-party file manager, like OI File Manager, to encrypt/decrypt files. This means it only supports URIs starting with ``file://`` and no direct shared content. With Android 4.4 a new [storage access framework](https://developer.android.com/guide/topics/providers/document-provider.html) was introduced making it even more important to allow other URIs than ``file://``.
@@ -110,7 +110,7 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 
 **Mentor:** Dominik Schürmann
 
-**Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
 ### Instrumentation Tests and Continuous Integration
 **Brief explanation:** Automated tests would vastly improve the code quality by preventing regression bugs. By using [Instrumentation Tests](http://developer.android.com/tools/testing/testing_android.html#Instrumentation) and [Travis CI](https://travis-ci.org/), an automated testing and build environment can be created. Android's developer docs and https://github.com/pestrada/android-tdd-playground contain some examples how to accomplish this.
@@ -123,4 +123,4 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 
 **Mentor:** Dominik Schürmann
 
-**Contact:** Mailinglist or over Jabber: dominik@dominikschuermann.de
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
