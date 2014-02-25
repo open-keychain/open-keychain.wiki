@@ -42,7 +42,7 @@ This requirement is based on the "two patches" rule applied by projects such as 
 4. For accepted students participating in the Summer of Code, we encourage to open a blog and write about your progress.
 
 # Evaluation
-(Shamelessly copied from [Subsurface](http://trac.hohndel.org/wiki/Subsurface_GSOC_2014_Idea_List))
+(Shamelessly copied from [Subsurface](http://trac.hohndel.org/wiki/Subsurface_GSOC_2014_Idea_List))  
 GSoC has two formal evaluation points, at the mid-term and at the end. These evaluations determine if you receive the stipend from Google. In order to receive a pass for the evaluations you will need to show adequate progress toward your project's goals.
 
 To help you meet your goals and so that your mentor can better evaluate your progress you need to:
@@ -60,7 +60,7 @@ Remember: we want you to succeed'' and we'd like you to stick around.
 ### Rewrite keyserver query backend
 **Brief explanation:** The current implementation of the OpenPGP HTTP Keyserver Protocol (HKP) is based on parsing HTML output, resulting from a GET request. A better implementation should use machine readable output as specified by the Internet-Draft ["The OpenPGP HTTP Keyserver Protocol (HKP)"](https://tools.ietf.org/html/draft-shaw-openpgp-hkp-00). No meaningful error messages are shown to the user. This should also be fixed according to the Internet-Draft.
 Additionally, a way to automatically switch to the next server if one is not reachable should be implemented.
-A new method for verification after looking up a key should conclude this task. If a specific fingerprint is requested, the downloaded key's fingerprint should be checked against the expected one.
+A new method for verification after looking up a key should conclude this task. If a specific fingerprint is requested, the downloaded key's fingerprint should be checked against the expected one (see https://github.com/openpgp-keychain/openpgp-keychain/issues/258).
 
 **Expected results:** A revamped backend for keyserver queries.
 
