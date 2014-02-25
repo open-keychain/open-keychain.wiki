@@ -52,7 +52,7 @@ To help you meet your goals and so that your mentor can better evaluate your pro
 
 For the final pass, you will normally be required to merge your code into OpenKeychain master.
 
-Remember: we want you to succeed'' and we'd like you to stick around. 
+Remember: we want you to succeed and we'd like you to stick around. 
 
 # Ideas
 
