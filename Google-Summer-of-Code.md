@@ -5,7 +5,7 @@ OpenKeychain is an OpenPGP implementation for Android.
 <img src="http://sufficientlysecure.org/wp-content/uploads/openpgp_device-613x1024.png" alt="Drawing" height="512" "width="306" align="right" />
 It serves as a key management tool for encryption, decryption, signature generation, and signature verification. We are working together with K-9 Mail to provide email security according to the OpenPGP standard. It also allows encryption of files and provides an API for other developers to use. Thus, other Android applications will hopefully utilize this API in the future. While we are currently working on the API, there are several open tasks and improvements, which can be done for this project.
 
-OpenKeychain can be installed from [Google Play](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain).
+OpenKeychain can be installed from [Google Play](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain) and [F-Droid](https://f-droid.org/app/org.sufficientlysecure.keychain).
 
 ### Features
 * OpenKeychain is Open Source and Free Software (GPLv3+) (-> verifiable cryptography)
@@ -145,6 +145,19 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 **Expected results:** Display of certifications
 
 **Knowledge Prerequisite:** Android and Java programming
+
+**Skill level:** medium.
+
+**Mentor:** Dominik Schürmann
+
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
+
+### Website for openkeychain.org
+**Brief explanation:** To make OpenKeychain more visible, a nicer website than the current one is needed. A modern fancy scroll-down website which displays nicely on mobile browsers should be designed and developed. I would prefer a static website which can then be hosted on Github Pages.
+
+**Expected results:** Fancy website
+
+**Knowledge Prerequisite:** HTML, CSS
 
 **Skill level:** medium.
 
