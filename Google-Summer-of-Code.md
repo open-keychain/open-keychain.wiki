@@ -18,7 +18,6 @@ OpenKeychain can be installed from [Google Play](https://play.google.com/store/a
 
 # Prerequisites
 * Be a student enrolled at a university
-* Be familiar with Java and Android
 
 # Contribution Guidelines
 1. Join the development mailinglist at http://groups.google.com/d/forum/openpgp-keychain-dev
