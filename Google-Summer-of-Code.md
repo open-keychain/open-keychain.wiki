@@ -156,7 +156,7 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 
 **Expected results:** Fancy website
 
-**Knowledge Prerequisite:** HTML, CSS
+**Knowledge Prerequisite:** HTML, CSS. Here the "one patch" rule does not apply, **but** you have to give references of previously designed websites to show your skills.
 
 **Skill level:** medium.
 
