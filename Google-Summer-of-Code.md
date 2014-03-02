@@ -165,7 +165,7 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 **Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
 
-### Improvement design for tablets
+### Improved design for tablets
 **Brief explanation:** Currently OpenKeychain is mainly designed for smartphones. This could be vastly improved by several things. First, the navigation drawer could be made "always opened" for tablets to have the navigation on the left side. All activities working like "modal dialog" with buttons in the ActionBar could be made non-fullscreen. A more open question is how the encrypt and decrypt screens could be redesigned for a better experience on bigger screens.
 
 **Expected results:** Optimized design for tablets
