@@ -151,6 +151,19 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 
 **Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
+### Incorporate "My Keys" into main contact list
+**Brief explanation:** Android's contact application has a section at the beginning of the list, where your own contact is shown. We could use this pattern for OpenKeychain. Instead of having a list with sections "A", "B", "C" ... and contacts beginning with this character, we could introduce a section at the beginning named "My Keys", where your own private keys are listed. In addition to the normal view of the list's item, a button should be displayed on the right side named "Edit". This button should open the EditKeyActivity. A normal click should still open the ViewKeyActivity. Your own keys now should not appear again in the other sections. The result means that "My Keys" screen (SecretKeyListActivity) is no longer necessary.
+
+**Expected results:** Key list like in Android's contact app. Removal of "My Keys" screen.
+
+**Knowledge Prerequisite:** HTML, CSS. Here the "one patch" rule does not apply, **but** you have to give references of previously designed websites to show your skills.
+
+**Skill level:** hard.
+
+**Mentor:** Dominik Schürmann
+
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
+
 ### Website for openkeychain.org
 **Brief explanation:** To make OpenKeychain more visible, a nicer website than the current one is needed. A modern fancy scroll-down website which displays nicely on mobile browsers should be designed and developed. I would prefer a static website which can then be hosted on Github Pages.
 
