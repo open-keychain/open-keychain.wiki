@@ -33,6 +33,8 @@ We require one accepted patch (pull request) from each potential GSoC student, b
 The reason for this requirement is that you can show us that you have succeeded in building OpenKeychain, and that you have understood a little piece of OpenKeychain's code and are able to improve it. 
 This requirement is based on the "two patches" rule applied by projects such as Inkscape and Subsurface.
 
+I sorted out some probably easy issues and tagged them: https://github.com/openpgp-keychain/openpgp-keychain/issues?labels=simple-one-patch&page=1&state=open
+
 # Google Summer of Code Registration Procedure
 1. Have one patch accepted in OpenKeychain (see "one patch" rule)
 2. Lookout for interesting ideas on this page and choose multiple according to the time you expect to work on them. You can also propose your own ideas
