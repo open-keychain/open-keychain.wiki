@@ -114,7 +114,7 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 **Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
 ### Instrumentation Tests and Continuous Integration
-**Brief explanation:** Automated tests would vastly improve the code quality by preventing regression bugs. By using [Instrumentation Tests](http://developer.android.com/tools/testing/testing_android.html#Instrumentation) and [Travis CI](https://travis-ci.org/), an automated testing and build environment can be created. Android's developer docs and https://github.com/pestrada/android-tdd-playground contain some examples how to accomplish this.
+**Brief explanation:** Automated tests would vastly improve the code quality by preventing regression bugs. By using [Instrumentation Tests](http://developer.android.com/tools/testing/testing_android.html#Instrumentation) and [Travis CI](https://travis-ci.org/), an automated testing and build environment can be created. Android's developer docs and https://github.com/pestrada/android-tdd-playground contain some examples how to accomplish this. This task could optionally be extended to include testing of low level primitives like PgpSignEncrypt and PgpDecryptVerify classes.
 
 **Expected results:** Automated tests and Continuous Integration for this project.
 
@@ -152,6 +152,8 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 **Mentor:** Dominik Schürmann
 
 **Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
+
+<img src="http://openkeychain.org/new_list.jpeg" alt="Drawing" height="512" "width="306" align="right" />
 
 ### OpenPGP Certifications (also called key signatures)
 **Brief explanation:** Currently OpenKeychain supports the certification of keys, but can't display them. The corresponding Fragment has already been added but is empty. Here a list should show all existing certifications. In OpenKeychain we like to save all information about keys in Android's SQLite database for easy and fast access via Content Providers. As this conflicts with the object-based model in the cryptography library Bouncy Castle, some helper methods are needed to solve this task. Eventually this idea could be executed together with the previous idea.
