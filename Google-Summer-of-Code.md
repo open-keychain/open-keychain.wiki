@@ -126,6 +126,19 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 
 **Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
+### Incorporate "My Keys" into main contact list
+**Brief explanation:** Android's contact application has a section at the beginning of the list, where your own contact is shown. We could use this pattern for OpenKeychain. Instead of having a list with sections "A", "B", "C" ... and contacts beginning with this character, we could introduce a section at the beginning named "My Keys", where your own private keys are listed. In addition to the normal view of the list's item, a button should be displayed on the right side named "Edit". This button should open the EditKeyActivity. A normal click should still open the ViewKeyActivity. Your own keys now should not appear again in the other sections. The result means that "My Keys" screen (SecretKeyListActivity) is no longer necessary.
+
+**Expected results:** Key list like in Android's contact app. Removal of "My Keys" screen.
+
+**Knowledge Prerequisite:** Android and Java programming
+
+**Skill level:** hard.
+
+**Mentor:** Dominik Schürmann
+
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
+
 ### Trust Levels and Graphical Indication of Key Status
 **Brief explanation:** It would be nice to inform the user if a key is verified or just downloaded from a keyserver by using a graphical indicator besides the key in every list. This could be similar to proprietary apps like Threema that indicate the "trust" status by color points. I like to encourage new design ideas. Before starting with this work make yourself familiar with the OpenPGP standard. It differentiates between valid certifications and trust (often people don't understand this). Currently OpenKeychain only implements certifications to a certain degree (no display).
 
@@ -148,19 +161,6 @@ In this task a new way to get shared content to encrypt/decrypt them should be d
 **Knowledge Prerequisite:** Android and Java programming
 
 **Skill level:** medium.
-
-**Mentor:** Dominik Schürmann
-
-**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
-
-### Incorporate "My Keys" into main contact list
-**Brief explanation:** Android's contact application has a section at the beginning of the list, where your own contact is shown. We could use this pattern for OpenKeychain. Instead of having a list with sections "A", "B", "C" ... and contacts beginning with this character, we could introduce a section at the beginning named "My Keys", where your own private keys are listed. In addition to the normal view of the list's item, a button should be displayed on the right side named "Edit". This button should open the EditKeyActivity. A normal click should still open the ViewKeyActivity. Your own keys now should not appear again in the other sections. The result means that "My Keys" screen (SecretKeyListActivity) is no longer necessary.
-
-**Expected results:** Key list like in Android's contact app. Removal of "My Keys" screen.
-
-**Knowledge Prerequisite:** Android and Java programming
-
-**Skill level:** hard.
 
 **Mentor:** Dominik Schürmann
 
