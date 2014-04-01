@@ -1,3 +1,7 @@
+#### Try out the API
+Keychain: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain  
+API Demo: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain.demo
+
 ## Add API library to your project
 
 ### Pure Gradle
@@ -7,14 +11,15 @@
 ### Eclipse
 http://developer.android.com/tools/projects/projects-eclipse.html#ReferencingLibraryProject
 
+### Image
+![](https://github.com/openpgp-keychain/openpgp-keychain/raw/master/Resources/docs/openpgp_api_1.jpg)
+
 
 OLD DOC:
 ### OpenPGP Remote API
 To do fast encryption/decryption/sign/verify operations without user interaction bind to the OpenPGP remote service.
 
-#### Try out the API
-Keychain: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain  
-API Demo: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain.demo
+
 
 #### Design
 All apps wanting to use this generic API
