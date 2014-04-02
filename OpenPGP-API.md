@@ -124,7 +124,7 @@ Intent result = api.executeApi(data, is, os);
 4.  Results from a ``PendingIntent`` are returned in ``onActivityResult`` of the activity, which executed ``startIntentSenderForResult``.
     The returned ``Intent data`` in ``onActivityResult`` contains the original pgp operation definition and new values acquired from the user interaction.
     Thus, you can now execute the ``Intent`` again, like done in step 1.
-    This time it should return with ``RESULT_CODE_SUCCESS`` because all required information has been obtained by the previous user interaction and has been stored in this ``Intent``.
+    This time it should return with ``RESULT_CODE_SUCCESS`` because all required information has been obtained by the previous user interaction stored in this ``Intent``.
     ```java
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         [...]
