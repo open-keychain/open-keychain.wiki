@@ -106,7 +106,7 @@ switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, OpenPgpApi.RESULT_CODE_ERROR)
     case OpenPgpApi.RESULT_CODE_USER_INTERACTION_REQUIRED: {
         PendingIntent pi = result.getParcelableExtra(OpenPgpApi.RESULT_INTENT);
         try {
-            startIntentSenderForResult(pi.getIntentSender(), requestCode, null, 0, 0, 0);
+            startIntentSenderForResult(pi.getIntentSender(), 42, null, 0, 0, 0);
         } catch (IntentSender.SendIntentException e) {
             Log.e(Constants.TAG, "SendIntentException", e);
         }
@@ -120,10 +120,28 @@ switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, OpenPgpApi.RESULT_CODE_ERROR)
 }
     ```
 
+4.  Results from a ``PendingIntent`` are returned in ``onActivityResult`` of the activity, which executed ``startIntentSenderForResult``.
+    The returned ``Intent data`` in ``onActivityResult`` contains the original pgp operation definition and new values acquired from the user interaction.
+    Thus, you can now execute the ``Intent`` again, like done in step 1.
+    This time it should return with ``RESULT_CODE_SUCCESS`` because all required information has been obtained by the previous user interaction and has been stored in this ``Intent``.
 
 
 ## 3. Tipps
 * ``api.executeApi(data, is, os);`` is a blocking call. If you want a convinient asynchronous call, use ``api.executeApiAsync(data, is, os, new MyCallback([... ]));``, where ``MyCallback`` is an private class implementing ``OpenPgpApi.IOpenPgpCallback``.
+    ```java
+protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+    [...]
+    // try again after user interaction
+    if (resultCode == RESULT_OK) {
+        switch (requestCode) {
+            case 42: {
+                encrypt(data); // defined like in step 1
+                break;
+            }
+        }
+    }
+}
+    ```
  
 ## 4. Complete example
 
