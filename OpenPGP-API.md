@@ -143,7 +143,7 @@ Intent result = api.executeApi(data, is, os);
 * ``api.executeApi(data, is, os);`` is a blocking call. If you want a convinient asynchronous call, use ``api.executeApiAsync(data, is, os, new MyCallback([... ]));``, where ``MyCallback`` is an private class implementing ``OpenPgpApi.IOpenPgpCallback``.
  
 ## 4. Complete example
-
+A complete example can be found in the demo application's [``OpenPgpProviderActivity.java``(https://github.com/openpgp-keychain/openpgp-keychain/blob/master/OpenPGP-Keychain-API/example-app/src/main/java/org/sufficientlysecure/keychain/demo/OpenPgpProviderActivity.java)
 
 ## Internal Design Decisions
 * The API does not use the Android permission system due to [its problems](http://commonsware.com/blog/2014/02/12/vulnerabilities-custom-permissions.html). Instead OpenKeychain stores its own table of granted applications.
