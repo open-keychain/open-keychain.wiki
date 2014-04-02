@@ -124,10 +124,6 @@ switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, OpenPgpApi.RESULT_CODE_ERROR)
     The returned ``Intent data`` in ``onActivityResult`` contains the original pgp operation definition and new values acquired from the user interaction.
     Thus, you can now execute the ``Intent`` again, like done in step 1.
     This time it should return with ``RESULT_CODE_SUCCESS`` because all required information has been obtained by the previous user interaction and has been stored in this ``Intent``.
-
-
-## 3. Tipps
-* ``api.executeApi(data, is, os);`` is a blocking call. If you want a convinient asynchronous call, use ``api.executeApiAsync(data, is, os, new MyCallback([... ]));``, where ``MyCallback`` is an private class implementing ``OpenPgpApi.IOpenPgpCallback``.
     ```java
 protected void onActivityResult(int requestCode, int resultCode, Intent data) {
     [...]
@@ -142,6 +138,9 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
     }
 }
     ```
+
+## 3. Tipps
+* ``api.executeApi(data, is, os);`` is a blocking call. If you want a convinient asynchronous call, use ``api.executeApiAsync(data, is, os, new MyCallback([... ]));``, where ``MyCallback`` is an private class implementing ``OpenPgpApi.IOpenPgpCallback``.
  
 ## 4. Complete example
 
