@@ -55,40 +55,39 @@ public void onDestroy() {
 
 Following the sequence diagram, the following steps are executed:
 
-1. Define an ``Intent`` containing the actual pgp instructions which should be done, e.g.
-
-```java
+1.  Define an ``Intent`` containing the actual pgp instructions which should be done, e.g.
+    ```java
 Intent data = new Intent();
 data.setAction(OpenPgpApi.ACTION_ENCRYPT);
 data.putExtra(OpenPgpApi.EXTRA_USER_IDS, new String[]{"dominik@dominikschermann.de"});
 data.putExtra(OpenPgpApi.EXTRA_REQUEST_ASCII_ARMOR, true);
 data.putExtra(OpenPgpApi.EXTRA_ACCOUNT_NAME, "Alice <alice@example.com>");
-```
-Then define an ``InputStream`` currently holding the plaintext, and an ``OutputStream`` where you want the ciphertext to be written by OpenKeychain's remote service:
-```java
+    ```
+    Then define an ``InputStream`` currently holding the plaintext, and an ``OutputStream`` where you want the ciphertext to be written by OpenKeychain's remote service:
+    ```java
 InputStream is = new ByteArrayInputStream("Hello world!".getBytes("UTF-8"));
 ByteArrayOutputStream os = new ByteArrayOutputStream();
-```
-Using a helper class from the library ``is`` and ``os`` are passed via ``ParcelFileDescriptors`` as ``input`` and ``output`` together with ``Intent data`` as depicted in the sequence diagram from the client to the remote service.
-Programmatically, this can be done by:
-```java
+    ```
+    Using a helper class from the library ``is`` and ``os`` are passed via ``ParcelFileDescriptors`` as ``input`` and ``output`` together with ``Intent data`` as depicted in the sequence diagram from the client to the remote service.
+    Programmatically, this can be done by:
+    ```java
 OpenPgpApi api = new OpenPgpApi(this, mServiceConnection.getService());
 Intent result = api.executeApi(data, is, os);
-```
+    ```
 
-2. The pgp operation is executed by OpenKeychain and the produced ciphertext is written into ``os`` which can then be accessed by the client app.
+2.  The pgp operation is executed by OpenKeychain and the produced ciphertext is written into ``os`` which can then be accessed by the client app.
 
-3. A result Intent is returned containing one of these result codes:
+3.  A result Intent is returned containing one of these result codes:
 
-  * ``OpenPgpApi.RESULT_CODE_ERROR``
-  * ``OpenPgpApi.RESULT_CODE_SUCCESS``
-  * ``OpenPgpApi.RESULT_CODE_USER_INTERACTION_REQUIRED``
+    * ``OpenPgpApi.RESULT_CODE_ERROR``
+    * ``OpenPgpApi.RESULT_CODE_SUCCESS``
+    * ``OpenPgpApi.RESULT_CODE_USER_INTERACTION_REQUIRED``
 
-If ``RESULT_CODE_USER_INTERACTION_REQUIRED`` is returned, an additional ``PendingIntent`` is returned to the client, which must be used to get user input required to process the request.
-A ``PendingIntent`` is executed with ``startIntentSenderForResult``, which starts a activity, originally belonging to OpenKeychain, on the [task stack](http://developer.android.com/guide/components/tasks-and-back-stack.html) of the client.
-Only if ``RESULT_CODE_SUCCESS`` is returned, ``os`` actually contains data.
-A nearly complete example looks like this:
-```java
+    If ``RESULT_CODE_USER_INTERACTION_REQUIRED`` is returned, an additional ``PendingIntent`` is returned to the client, which must be used to get user input required to process the request.
+    A ``PendingIntent`` is executed with ``startIntentSenderForResult``, which starts a activity, originally belonging to OpenKeychain, on the [task stack](http://developer.android.com/guide/components/tasks-and-back-stack.html) of the client.
+    Only if ``RESULT_CODE_SUCCESS`` is returned, ``os`` actually contains data.
+    A nearly complete example looks like this:
+    ```java
 switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, 0)) {
     case OpenPgpApi.RESULT_CODE_SUCCESS: {
         try {
@@ -119,7 +118,7 @@ switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, 0)) {
         break;
     }
 }
-```
+    ```
 
 
 3. To execute the ``PendingIntent``
