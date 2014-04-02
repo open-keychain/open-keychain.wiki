@@ -78,7 +78,6 @@ Intent result = api.executeApi(data, is, os);
 2.  The pgp operation is executed by OpenKeychain and the produced ciphertext is written into ``os`` which can then be accessed by the client app.
 
 3.  A result Intent is returned containing one of these result codes:
-
     * ``OpenPgpApi.RESULT_CODE_ERROR``
     * ``OpenPgpApi.RESULT_CODE_SUCCESS``
     * ``OpenPgpApi.RESULT_CODE_USER_INTERACTION_REQUIRED``
@@ -125,19 +124,20 @@ switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, OpenPgpApi.RESULT_CODE_ERROR)
     Thus, you can now execute the ``Intent`` again, like done in step 1.
     This time it should return with ``RESULT_CODE_SUCCESS`` because all required information has been obtained by the previous user interaction and has been stored in this ``Intent``.
     ```java
-protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-    [...]
-    // try again after user interaction
-    if (resultCode == RESULT_OK) {
-        switch (requestCode) {
-            case 42: {
-                encrypt(data); // defined like in step 1
-                break;
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        [...]
+        // try again after user interaction
+        if (resultCode == RESULT_OK) {
+            switch (requestCode) {
+                case 42: {
+                    encrypt(data); // defined like in step 1
+                    break;
+                }
             }
         }
     }
-}
     ```
+
 
 ## 3. Tipps
 * ``api.executeApi(data, is, os);`` is a blocking call. If you want a convinient asynchronous call, use ``api.executeApiAsync(data, is, os, new MyCallback([... ]));``, where ``MyCallback`` is an private class implementing ``OpenPgpApi.IOpenPgpCallback``.
