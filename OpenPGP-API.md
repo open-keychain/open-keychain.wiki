@@ -36,6 +36,7 @@ interface IOpenPgpService {
 }
 ```
 Following the sequence diagram, the following steps are executed:
+
 1. Define an ``Intent`` containing the actual pgp instructions which should be done, e.g.
 ```
 Intent data = new Intent();
