@@ -3,7 +3,7 @@ This is done by connecting your client application to a remote service provided 
 To get an idea how this API can look from a user's perspective install [OpenKeychain](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain) and the [API Demo](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain.demo)
 
 
-## 1. Add API library to your project
+## 1. Add the API library to your project
 Copy the directory [OpenPGP-Keychain-API/libraries/openpgp-api-library](https://github.com/openpgp-keychain/openpgp-keychain/tree/master/OpenPGP-Keychain-API/libraries/openpgp-api-library) from this git repository into a subfolder of your projects directory.
 
 ### Gradle/Android Studio
@@ -23,7 +23,7 @@ Please read ["Referencing a library project"](http://developer.android.com/tools
 ## 2. Understand the basic design of the OpenPGP API
 The API is *not* designed around ``Intents`` which are started via ``startActivityForResult``. These Intent actions typically start an activity for user interaction, so they are not suitable for background tasks. More reasons why the API is designed the following way is described at [the bottom of this wiki page](https://github.com/openpgp-keychain/openpgp-keychain/wiki/OpenPGP-API#internal-design-decisions).
 
-### Image
+We will go through the basic steps to understand how this API works following a (greatly simplified) sequence diagram:
 ![](https://github.com/openpgp-keychain/openpgp-keychain/raw/master/Resources/docs/openpgp_api_1.jpg)
 
 
