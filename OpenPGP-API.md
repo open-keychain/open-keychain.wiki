@@ -7,7 +7,7 @@ To get an idea how this API can look from a user's perspective install [OpenKeyc
 Copy the directory [OpenPGP-Keychain-API/libraries/openpgp-api-library](https://github.com/openpgp-keychain/openpgp-keychain/tree/master/OpenPGP-Keychain-API/libraries/openpgp-api-library) from this git repository into a subfolder of your projects directory.
 
 ### Gradle/Android Studio
-1.1. Reference the library by including the library project in your ``settings.gradle`` file (adjust the path to your folder layout):
+1. Reference the library by including the library project in your ``settings.gradle`` file (adjust the path to your folder layout):
 ```
 include ':libraries:openkeychain-api-library'
 ```
@@ -21,6 +21,7 @@ Please read ["Referencing a library project"](http://developer.android.com/tools
 
 
 ## 2. Understand the basic design of the OpenPGP API
+The API is *not* designed around ``Intents`` which are started via ``startActivityForResult``. These Intent actions typically start an activity for user interaction, so they are not suitable for background tasks. More reasons why the API is designed the following way is described at [the bottom of this wiki page](https://github.com/openpgp-keychain/openpgp-keychain/wiki/OpenPGP-API#internal-design-decisions).
 
 ### Image
 ![](https://github.com/openpgp-keychain/openpgp-keychain/raw/master/Resources/docs/openpgp_api_1.jpg)
