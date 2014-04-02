@@ -27,7 +27,6 @@ We will go through the basic steps to understand how this API works following a 
 ![](https://github.com/openpgp-keychain/openpgp-keychain/raw/master/Resources/docs/openpgp_api_1.jpg)
 
 In this diagram the client app is depicted on the left side, the OpenPGP provider (in this case OpenKeychain) is depicted on the right.
-The interaction between the apps is done by binding from your client app to a remote service of OpenKeychain.
 This remote service is defined via the [AIDL](http://developer.android.com/guide/components/aidl.html) file [``IOpenPgpService``](https://github.com/openpgp-keychain/openpgp-keychain/blob/master/OpenPGP-Keychain-API/libraries/openpgp-api-library/src/org/openintents/openpgp/IOpenPgpService.aidl).
 It contains only one exposed method which can be invoked remotely:
 ```
@@ -35,6 +34,17 @@ interface IOpenPgpService {
     Intent execute(in Intent data, in ParcelFileDescriptor input, in ParcelFileDescriptor output);
 }
 ```
+The interaction between the apps is done by binding from your client app to a remote service of OpenKeychain.
+``OpenPgpServiceConnection`` is a helper class from the library to ease this step:
+```
+OpenPgpServiceConnection mServiceConnection;
+[...]
+public void onCreate(Bundle savedInstance) {
+    mServiceConnection = new OpenPgpServiceConnection(this, "org.sufficientlysecure.keychain");
+    mServiceConnection.bindToService();
+}
+```
+
 Following the sequence diagram, the following steps are executed:
 
 1. Define an ``Intent`` containing the actual pgp instructions which should be done, e.g.
