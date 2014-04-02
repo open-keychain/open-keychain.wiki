@@ -36,7 +36,7 @@ interface IOpenPgpService {
 ```
 The interaction between the apps is done by binding from your client app to a remote service of OpenKeychain.
 ``OpenPgpServiceConnection`` is a helper class from the library to ease this step:
-```
+```java
 OpenPgpServiceConnection mServiceConnection;
 [...]
 public void onCreate(Bundle savedInstance) {
@@ -48,7 +48,7 @@ public void onCreate(Bundle savedInstance) {
 Following the sequence diagram, the following steps are executed:
 
 1. Define an ``Intent`` containing the actual pgp instructions which should be done, e.g.
-```
+```java
 Intent data = new Intent();
 data.setAction(OpenPgpApi.ACTION_ENCRYPT);
 data.putExtra(OpenPgpApi.EXTRA_USER_IDS, new String{"dominik@dominikschermann.de"});
@@ -56,7 +56,7 @@ data.putExtra(OpenPgpApi.EXTRA_REQUEST_ASCII_ARMOR, true);
 data.putExtra(OpenPgpApi.EXTRA_ACCOUNT_NAME, "Alice <alice@example.com>");
 ```
 Then define an ``InputStream`` currently holding the plaintext, and an ``OutputStream`` where you want the ciphertext to be written by OpenKeychain's remote service:
-```
+```java
 InputStream input = new ByteArrayInputStream("Hello world!".getBytes("UTF-8"));
 ByteArrayOutputStream output = new ByteArrayOutputStream();
 ```
