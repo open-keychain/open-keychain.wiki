@@ -36,7 +36,7 @@ interface IOpenPgpService {
     Intent execute(in Intent data, in ParcelFileDescriptor input, in ParcelFileDescriptor output);
 }
 ```
-The interaction between the apps is done by binding from your client app to a remote service of OpenKeychain.
+The interaction between the apps is done by binding from your client app to the remote service of OpenKeychain.
 ``OpenPgpServiceConnection`` is a helper class from the library to ease this step:
 ```java
 OpenPgpServiceConnection mServiceConnection;
