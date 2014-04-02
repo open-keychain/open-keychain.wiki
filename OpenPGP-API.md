@@ -51,15 +51,26 @@ Following the sequence diagram, the following steps are executed:
 ```java
 Intent data = new Intent();
 data.setAction(OpenPgpApi.ACTION_ENCRYPT);
-data.putExtra(OpenPgpApi.EXTRA_USER_IDS, new String{"dominik@dominikschermann.de"});
+data.putExtra(OpenPgpApi.EXTRA_USER_IDS, new String[]{"dominik@dominikschermann.de"});
 data.putExtra(OpenPgpApi.EXTRA_REQUEST_ASCII_ARMOR, true);
 data.putExtra(OpenPgpApi.EXTRA_ACCOUNT_NAME, "Alice <alice@example.com>");
 ```
 Then define an ``InputStream`` currently holding the plaintext, and an ``OutputStream`` where you want the ciphertext to be written by OpenKeychain's remote service:
 ```java
-InputStream input = new ByteArrayInputStream("Hello world!".getBytes("UTF-8"));
-ByteArrayOutputStream output = new ByteArrayOutputStream();
+InputStream is = new ByteArrayInputStream("Hello world!".getBytes("UTF-8"));
+ByteArrayOutputStream os = new ByteArrayOutputStream();
 ```
+Using a helper class from the library ``is`` and ``os`` are passed via ``ParcelFileDescriptors`` as ``input`` and ``output`` together with ``Intent data`` as depicted in the sequence diagram from the client to the remote service.
+Programmatically, this can be done by:
+```java
+OpenPgpApi api = new OpenPgpApi(this, mServiceConnection.getService());
+api.executeApi(data, is, os);
+```
+
+
+
+
+
 
 OLD DOC:
 ### OpenPGP Remote API
