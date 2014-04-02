@@ -87,36 +87,36 @@ Intent result = api.executeApi(data, is, os);
     Only if ``RESULT_CODE_SUCCESS`` is returned, ``os`` actually contains data.
     A nearly complete example looks like this:
     ```java
-switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, OpenPgpApi.RESULT_CODE_ERROR)) {
-    case OpenPgpApi.RESULT_CODE_SUCCESS: {
-        try {
-            Log.d(OpenPgpApi.TAG, "output: " + os.toString("UTF-8"));
-        } catch (UnsupportedEncodingException e) {
-            Log.e(Constants.TAG, "UnsupportedEncodingException", e);
-        }
+    switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, OpenPgpApi.RESULT_CODE_ERROR)) {
+        case OpenPgpApi.RESULT_CODE_SUCCESS: {
+            try {
+                Log.d(OpenPgpApi.TAG, "output: " + os.toString("UTF-8"));
+            } catch (UnsupportedEncodingException e) {
+                Log.e(Constants.TAG, "UnsupportedEncodingException", e);
+            }
 
-        if (result.hasExtra(OpenPgpApi.RESULT_SIGNATURE)) {
-            OpenPgpSignatureResult sigResult
-                    = result.getParcelableExtra(OpenPgpApi.RESULT_SIGNATURE);
+            if (result.hasExtra(OpenPgpApi.RESULT_SIGNATURE)) {
+                OpenPgpSignatureResult sigResult
+                        = result.getParcelableExtra(OpenPgpApi.RESULT_SIGNATURE);
+                [...]
+            }
+            break;
+        }
+        case OpenPgpApi.RESULT_CODE_USER_INTERACTION_REQUIRED: {
+            PendingIntent pi = result.getParcelableExtra(OpenPgpApi.RESULT_INTENT);
+            try {
+                startIntentSenderForResult(pi.getIntentSender(), 42, null, 0, 0, 0);
+            } catch (IntentSender.SendIntentException e) {
+                Log.e(Constants.TAG, "SendIntentException", e);
+            }
+            break;
+        }
+        case OpenPgpApi.RESULT_CODE_ERROR: {
+            OpenPgpError error = result.getParcelableExtra(OpenPgpApi.RESULT_ERROR);
             [...]
+            break;
         }
-        break;
     }
-    case OpenPgpApi.RESULT_CODE_USER_INTERACTION_REQUIRED: {
-        PendingIntent pi = result.getParcelableExtra(OpenPgpApi.RESULT_INTENT);
-        try {
-            startIntentSenderForResult(pi.getIntentSender(), 42, null, 0, 0, 0);
-        } catch (IntentSender.SendIntentException e) {
-            Log.e(Constants.TAG, "SendIntentException", e);
-        }
-        break;
-    }
-    case OpenPgpApi.RESULT_CODE_ERROR: {
-        OpenPgpError error = result.getParcelableExtra(OpenPgpApi.RESULT_ERROR);
-        [...]
-        break;
-    }
-}
     ```
 
 4.  Results from a ``PendingIntent`` are returned in ``onActivityResult`` of the activity, which executed ``startIntentSenderForResult``.
