@@ -26,6 +26,29 @@ The API is *not* designed around ``Intents`` which are started via ``startActivi
 We will go through the basic steps to understand how this API works following a (greatly simplified) sequence diagram:
 ![](https://github.com/openpgp-keychain/openpgp-keychain/raw/master/Resources/docs/openpgp_api_1.jpg)
 
+In this diagram the client app is depicted on the left side, the OpenPGP provider (in this case OpenKeychain) is depicted on the right.
+The interaction between the apps is done by binding from your client app to a remote service of OpenKeychain.
+This remote service is defined via the [AIDL](http://developer.android.com/guide/components/aidl.html) file [``IOpenPgpService``](https://github.com/openpgp-keychain/openpgp-keychain/blob/master/OpenPGP-Keychain-API/libraries/openpgp-api-library/src/org/openintents/openpgp/IOpenPgpService.aidl).
+It contains only one exposed method which can be invoked remotely:
+```
+interface IOpenPgpService {
+    Intent execute(in Intent data, in ParcelFileDescriptor input, in ParcelFileDescriptor output);
+}
+```
+Following the sequence diagram, the following steps are executed:
+1. Define an ``Intent`` containing the actual pgp instructions which should be done, e.g.
+```
+Intent data = new Intent();
+data.setAction(OpenPgpApi.ACTION_ENCRYPT);
+data.putExtra(OpenPgpApi.EXTRA_USER_IDS, new String{"dominik@dominikschermann.de"});
+data.putExtra(OpenPgpApi.EXTRA_REQUEST_ASCII_ARMOR, true);
+data.putExtra(OpenPgpApi.EXTRA_ACCOUNT_NAME, "Alice <alice@example.com>");
+```
+Then define an ``InputStream`` currently holding the plaintext, and an ``OutputStream`` where you want the ciphertext to be written by OpenKeychain's remote service:
+```
+InputStream input = new ByteArrayInputStream("Hello world!".getBytes("UTF-8"));
+ByteArrayOutputStream output = new ByteArrayOutputStream();
+```
 
 OLD DOC:
 ### OpenPGP Remote API
