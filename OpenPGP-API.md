@@ -53,7 +53,7 @@ public void onDestroy() {
 }
 ```
 
-Following the sequence diagram, the following steps are executed:
+Following the sequence diagram, these steps are executed:
 
 1.  Define an ``Intent`` containing the actual pgp instructions which should be done, e.g.
     ```java
@@ -88,7 +88,7 @@ Intent result = api.executeApi(data, is, os);
     Only if ``RESULT_CODE_SUCCESS`` is returned, ``os`` actually contains data.
     A nearly complete example looks like this:
     ```java
-switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, 0)) {
+switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, OpenPgpApi.RESULT_CODE_ERROR)) {
     case OpenPgpApi.RESULT_CODE_SUCCESS: {
         try {
             Log.d(OpenPgpApi.TAG, "output: " + os.toString("UTF-8"));
@@ -120,8 +120,6 @@ switch (result.getIntExtra(OpenPgpApi.RESULT_CODE, 0)) {
 }
     ```
 
-
-3. To execute the ``PendingIntent``
 
 
 ## 3. Tipps
