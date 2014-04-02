@@ -38,10 +38,18 @@ The interaction between the apps is done by binding from your client app to a re
 ``OpenPgpServiceConnection`` is a helper class from the library to ease this step:
 ```java
 OpenPgpServiceConnection mServiceConnection;
-[...]
+
 public void onCreate(Bundle savedInstance) {
+    [...]
     mServiceConnection = new OpenPgpServiceConnection(this, "org.sufficientlysecure.keychain");
     mServiceConnection.bindToService();
+}
+
+public void onDestroy() {
+    [...]
+    if (mServiceConnection != null) {
+        mServiceConnection.unbindFromService();
+    }
 }
 ```
 
@@ -67,9 +75,10 @@ OpenPgpApi api = new OpenPgpApi(this, mServiceConnection.getService());
 api.executeApi(data, is, os);
 ```
 
+## 3. Complete example
 
 
-# Internal Design Decisions
+## Internal Design Decisions
 * The API does not use the Android permission system due to [its problems](http://commonsware.com/blog/2014/02/12/vulnerabilities-custom-permissions.html). Instead OpenKeychain stores its own table of granted applications.
 * The API should be as easy as possible and extendable. Because of this, the AIDL file is kept small and all operations are defined by Intents which can be passed through this interface to the remote service.
 * The API should be able to work on ``byte[]``, ``Strings``, and files. To implement this, we use ``ParcelFileDescriptors``, which are passed via the AIDL method. ``ParcelFileDescriptors`` are initialized over ``InputStreams``, which can be based on all content types. (Note: ``ParcelFileDescriptors`` can not be part of the Intent, because of constraints in Android OS. They must be part of the AIDL method)
