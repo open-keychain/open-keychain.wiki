@@ -1,3 +1,8 @@
+The OpenPGP API provides methods to do common OpenPGP operations, such as sign, encrypt, decrypt, verify, and more without user interaction from background threads.
+This is done by connecting your client application to a remote service provided by OpenKeychain.
+To 
+
+
 #### Try out the API
 Keychain: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain  
 API Demo: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain.demo
@@ -40,3 +45,10 @@ Please try the Demo app out to see how it works.
 #### Integration
 Copy the api library from "libraries/keychain-api-library" to your project and add it as an dependency to your gradle build.
 Inspect the ode found in "OpenPGP-Keychain-API" to understand how to use the API.
+
+
+Internal Design Decisions
+* The API does not use the Android permission system due to [its problems}(http://commonsware.com/blog/2014/02/12/vulnerabilities-custom-permissions.html). Instead OpenKeychain stores its own table of granted applications.
+* The API should be as easy as possible and extendable. Because of this, the AIDL file is kept small and all operations are defined by Intents which can be passed through this interface to the remote service.
+* The API should be able to work on bytes, Strings, and files. To implement this, we use ParcelFileDescriptors, which are passed via the AIDL method. ParcelFileDescriptors are initialized over InputStreams, which can be based on all content types. (Note: ParcelFileDescriptors can not be part of the Intent, because of constraints in Android OS. They must be part of the AIDL method)
+* The client app should be able to define where output is written, thus the calling client defines a ParcelFileDescriptor used to write the output into.
