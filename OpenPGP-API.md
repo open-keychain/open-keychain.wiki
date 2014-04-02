@@ -7,14 +7,14 @@ To get an idea how this API works from a user's perspective install [OpenKeychai
 Copy the directory [OpenPGP-Keychain-API/libraries/openpgp-api-library](https://github.com/openpgp-keychain/openpgp-keychain/tree/master/OpenPGP-Keychain-API/libraries/openpgp-api-library) from this git repository into a subfolder of your projects directory.
 
 ### Gradle/Android Studio
-1. Reference the library by including the library project in your ``settings.gradle`` file (adjust the path to your folder layout):
-```
-include ':libraries:openkeychain-api-library'
-```
-2. Add the new include as a dependency to your ``build.gradle`` file:
-```
-compile project(':libraries:openpgp-api-library')
-```
+1.  Reference the library by including the library project in your ``settings.gradle`` file (adjust the path to your folder layout):
+    ```
+    include ':libraries:openkeychain-api-library'
+    ```
+2.  Add the new include as a dependency to your ``build.gradle`` file:
+    ```
+    compile project(':libraries:openpgp-api-library')
+    ```
 
 ### Eclipse
 Please read ["Referencing a library project"](http://developer.android.com/tools/projects/projects-eclipse.html#ReferencingLibraryProject) how this can be done with Eclipse.
