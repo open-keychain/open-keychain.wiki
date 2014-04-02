@@ -57,7 +57,7 @@ public void onDestroy() {
 
 Following the sequence diagram, these steps are executed:
 
-1.  Define an ``Intent`` containing the actual pgp instructions which should be done, e.g.
+1.  Define an ``Intent`` containing the actual PGP instructions which should be done, e.g.
     ```java
 Intent data = new Intent();
 data.setAction(OpenPgpApi.ACTION_ENCRYPT);
@@ -77,7 +77,7 @@ OpenPgpApi api = new OpenPgpApi(this, mServiceConnection.getService());
 Intent result = api.executeApi(data, is, os);
     ```
 
-2.  The pgp operation is executed by OpenKeychain and the produced ciphertext is written into ``os`` which can then be accessed by the client app.
+2.  The PGP operation is executed by OpenKeychain and the produced ciphertext is written into ``os`` which can then be accessed by the client app.
 
 3.  A result Intent is returned containing one of these result codes:
     * ``OpenPgpApi.RESULT_CODE_ERROR``
@@ -122,7 +122,7 @@ Intent result = api.executeApi(data, is, os);
     ```
 
 4.  Results from a ``PendingIntent`` are returned in ``onActivityResult`` of the activity, which executed ``startIntentSenderForResult``.
-    The returned ``Intent data`` in ``onActivityResult`` contains the original pgp operation definition and new values acquired from the user interaction.
+    The returned ``Intent data`` in ``onActivityResult`` contains the original PGP operation definition and new values acquired from the user interaction.
     Thus, you can now execute the ``Intent`` again, like done in step 1.
     This time it should return with ``RESULT_CODE_SUCCESS`` because all required information has been obtained by the previous user interaction stored in this ``Intent``.
     ```java
@@ -146,7 +146,7 @@ Intent result = api.executeApi(data, is, os);
    See [``OpenPgpProviderActivity.java``](https://github.com/openpgp-keychain/openpgp-keychain/blob/master/OpenPGP-Keychain-API/example-app/src/main/java/org/sufficientlysecure/keychain/demo/OpenPgpProviderActivity.java) for an example.
  
 ## 4. Complete example
-A complete example can be found in the demo application's [``OpenPgpProviderActivity.java``](https://github.com/openpgp-keychain/openpgp-keychain/blob/master/OpenPGP-Keychain-API/example-app/src/main/java/org/sufficientlysecure/keychain/demo/OpenPgpProviderActivity.java)
+A complete example can be found in the demo application's [``OpenPgpProviderActivity.java``](https://github.com/openpgp-keychain/openpgp-keychain/blob/master/OpenPGP-Keychain-API/example-app/src/main/java/org/sufficientlysecure/keychain/demo/OpenPgpProviderActivity.java).
 
 ## Internal Design Decisions
 * The API does not use the Android permission system due to [its problems](http://commonsware.com/blog/2014/02/12/vulnerabilities-custom-permissions.html) ([details](https://github.com/commonsguy/cwac-security/blob/master/PERMS.md)). Instead OpenKeychain stores its own table of granted applications.
