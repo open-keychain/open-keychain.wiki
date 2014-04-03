@@ -10,7 +10,7 @@ Copy the directory [OpenPGP-Keychain-API/libraries/openpgp-api-library](https://
 1.  Reference the library by including the library project in your ``settings.gradle`` file (adjust the path to your folder layout):
 
     ```
-    include ':libraries:openkeychain-api-library'
+    include ':libraries:openpgp-api-library'
     ```
 2.  Add the new include as a dependency to your ``build.gradle`` file:
 
