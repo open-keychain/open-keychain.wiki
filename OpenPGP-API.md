@@ -2,6 +2,9 @@ The OpenPGP API provides methods to do common OpenPGP operations, such as sign, 
 This is done by connecting your client application to a remote service provided by OpenKeychain.
 To get an idea how this API works from a user's perspective install [OpenKeychain](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain) and the [API Demo](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain.demo)
 
+## 0. License
+While OpenKeychain itself is GPLv3+, the API library is licensed under Apache License v2.
+Thus, you are allowed to also use it in closed-source applications as long as you respect the [Apache License v2](https://github.com/open-keychain/open-keychain/blob/master/OpenKeychain-API/libraries/openpgp-api-library/LICENSE)
 
 ## 1. Add the API library to your project
 Copy the directory [OpenKeychain-API/libraries/openpgp-api-library](https://github.com/open-keychain/open-keychain/tree/master/OpenKeychain-API/libraries/openpgp-api-library) from this git repository into a subfolder of your projects directory.
