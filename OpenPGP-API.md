@@ -61,7 +61,7 @@ Following the sequence diagram, these steps are executed:
     ```java
 Intent data = new Intent();
 data.setAction(OpenPgpApi.ACTION_ENCRYPT);
-data.putExtra(OpenPgpApi.EXTRA_USER_IDS, new String[]{"dominik@dominikschermann.de"});
+data.putExtra(OpenPgpApi.EXTRA_USER_IDS, new String[]{"dominik@dominikschuermann.de"});
 data.putExtra(OpenPgpApi.EXTRA_REQUEST_ASCII_ARMOR, true);
 data.putExtra(OpenPgpApi.EXTRA_ACCOUNT_NAME, "Alice <alice@example.com>");
     ```
