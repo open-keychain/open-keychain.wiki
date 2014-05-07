@@ -7,7 +7,7 @@ While OpenKeychain itself is GPLv3+, the API library is licensed under Apache Li
 Thus, you are allowed to also use it in closed source applications as long as you respect the [Apache License v2](https://github.com/open-keychain/openpgp-api-lib/blob/master/LICENSE).
 
 ## 1. Add the API library to your project
-Copy the directory [https://github.com/open-keychain/openpgp-api-lib](https://github.com/open-keychain/openpgp-api-lib) from the git repository into a subfolder of your projects directory.
+Clone the git repository [https://github.com/open-keychain/openpgp-api-lib](https://github.com/open-keychain/openpgp-api-lib) into a subfolder of your projects directory.
 
 ### Gradle/Android Studio
 1.  Reference the library by including the library project in your ``settings.gradle`` file (adjust the path to your folder layout):
