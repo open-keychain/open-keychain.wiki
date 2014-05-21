@@ -1,6 +1,6 @@
 ## Contents
 * [[Language Conventions|Language Conventions]]  
-* [[Google Summer of Code|Google Summer of Code]]
+* [[Google Summer of Code 2014|Google Summer of Code 2014]]
 
 
 ## API
