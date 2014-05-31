@@ -11,7 +11,6 @@ We try to provide a better terminology when we think that the traditional one is
 * instead of certfification of keys, we speak of certification of identities
 
 # Other languages
-Help us translating at [OpenKeychain on Transifex](https://www.transifex.com/projects/p/open-keychain/)
-Some things are difficult to translate into other languages.
+Help us translating at [OpenKeychain on Transifex](https://www.transifex.com/projects/p/open-keychain/).
 * Sometimes the translations of Enigmail can help: http://sourceforge.net/p/enigmail/source/ci/master/tree/lang/
 * On Transifex, please do not subdivide languages into regions, e.g. don't specify ``Italian (Italy)``, instead please only specify ``Italian``
