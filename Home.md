@@ -1,5 +1,6 @@
 ## Contents
-* [[Language Conventions|Language Conventions]]  
+* [[Language Conventions|Language Conventions]]
+* [[OpenPGP Simplifications|OpenPGP Simplifications]]
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
 
 
