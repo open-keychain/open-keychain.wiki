@@ -8,7 +8,9 @@
 ## OpenKeychain specific
 We try to provide a better terminology when we think that the traditional one is flawed:
 * identities instead of user ids
-* instead of certfification of keys, we speak of certification of identities
+* instead of "certify keys", we speak of "certify identities", german: "beglaubige Identitäten"
+* don't speak of public and private keys, only keys (only in rare circumstances: private key?)
+
 
 # Other languages
 Help us translating at [OpenKeychain on Transifex](https://www.transifex.com/projects/p/open-keychain/).
