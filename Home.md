@@ -5,8 +5,8 @@
 
 ## Internal Design Decisions
 * [[API|API-Design]]
-* [[Database|Database-Desig]]
-* [[Security|Security-Desig]]
+* [[Database|Database-Design]]
+* [[Security|Security-Design]]
 
 ## API
 * [[Intent API|Intent API]]
