@@ -11,4 +11,4 @@
 ## API
 * [[Intent API|Intent API]]
 * [[Remote OpenPGP API|OpenPGP API]]
-* [[Apps using OpenKeychain's API|Applications]]
+* [[Apps using OpenKeychain's API|http://www.openkeychain.org/apps/]]
