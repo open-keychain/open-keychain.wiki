@@ -1,4 +1,3 @@
-
 This document contains notes on the software design of open keychain. Points
 with a * are yet to be implemented.
 
