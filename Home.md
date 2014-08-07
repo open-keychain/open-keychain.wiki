@@ -1,7 +1,7 @@
 ## API
 * [[Intents|Intent API]]
 * [[Remote OpenPGP API|OpenPGP API]]
-* [[Apps using OpenKeychain's API|http://www.openkeychain.org/apps/]]
+* [[Apps using the API|http://www.openkeychain.org/apps/]]
 
 ## UX
 * [[Language Conventions|Language Conventions]]
