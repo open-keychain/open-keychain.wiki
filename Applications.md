@@ -1,1 +1,0 @@
-Page moved to [http://www.openkeychain.org/apps/](http://www.openkeychain.org/apps/)
