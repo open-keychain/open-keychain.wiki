@@ -4,7 +4,7 @@
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
 
 ## Internal Design Decisions
-* [[API|API]]
+* [[API|API-Design]]
 * [[Database|Database]]
 * [[Security|Security]]
 
