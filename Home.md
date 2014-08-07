@@ -3,6 +3,9 @@
 * [[OpenPGP Simplifications|OpenPGP Simplifications]]
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
 
+## Internal Design Decisions
+* [[Database|Database]]
+* [[Security|Security]]
 
 ## API
 * [[Intent API|Intent API]]
