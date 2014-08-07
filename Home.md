@@ -6,6 +6,7 @@
 ## UX
 * [[Language Conventions|Language Conventions]]
 * [[OpenPGP Simplifications|OpenPGP Simplifications]]
+* [[ModernPGP working group|https://github.com/ModernPGP]]
 
 ## Internal Design Decisions
 * [[API|API-Design]]
