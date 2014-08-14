@@ -12,7 +12,7 @@ Done:
 
 Questionable:
 * We still verify v3 signatures
-* We still verify v3 sigs with MD5?
+* We still verify sigs with MD5?
 
 Relevant websites:
 * https://github.com/coruus/cooperpair
