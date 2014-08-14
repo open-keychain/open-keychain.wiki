@@ -9,6 +9,10 @@ Done:
 * we pin the sks-keyserver certificate (can be found in assets)
 * when updating a key from a keyserver, the fingerprint is checked after download to match the existing key
 
+Questionable:
+* We still verify v3 signatures
+* We still verify v3 sigs with MD5?
+
 Relevant websites:
 * https://github.com/coruus/cooperpair
 * https://evil32.com/
