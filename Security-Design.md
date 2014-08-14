@@ -8,6 +8,7 @@ ToDo:
 Done:
 * we pin the sks-keyserver certificate (can be found in assets)
 * when updating a key from a keyserver, the fingerprint is checked after download to match the existing key
+* we never generate v3 signatures, always v4
 
 Questionable:
 * We still verify v3 signatures
