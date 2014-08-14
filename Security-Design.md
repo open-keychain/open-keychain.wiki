@@ -1,6 +1,5 @@
 ToDo:
 * re-certification: https://github.com/open-keychain/open-keychain/issues/523
-* stop importing v3 keys: https://github.com/open-keychain/open-keychain/issues/742
 * handle v4 key id collisions: https://github.com/coruus/cooperpair/tree/master/pgpv4
 * test with android pentesting software
 * moarr tests
@@ -10,6 +9,7 @@ Done:
 * when updating a key from a keyserver, the fingerprint is checked after download to match the existing key
 * we never generate v3 signatures, always v4
 * we never use MD5 for generating signatures
+* We do not import v3 keys
 
 Questionable:
 * We still verify v3 signatures
