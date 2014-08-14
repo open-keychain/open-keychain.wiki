@@ -8,3 +8,9 @@ ToDo:
 Done:
 * we pin the sks-keyserver certificate (can be found in assets)
 * when updating a key from a keyserver, the fingerprint is checked after download to match the existing key
+
+Relevant websites:
+https://github.com/coruus/cooperpair
+https://evil32.com/
+https://github.com/lachesis/scallion
+http://blog.cryptographyengineering.com/2014/08/whats-matter-with-pgp.html
