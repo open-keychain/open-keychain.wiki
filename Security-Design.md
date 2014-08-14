@@ -10,6 +10,7 @@ Done:
 * we never generate v3 signatures, always v4
 * we never use MD5 for generating signatures
 * We do not import v3 keys
+* If a v4 key is imported with a long key id that already exists in the database, the import is canceled. (see https://github.com/coruus/cooperpair/tree/master/pgpv4 for test keys)
 
 Questionable:
 * We still verify v3 signatures
