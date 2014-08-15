@@ -1,4 +1,5 @@
-* we pin the sks-keyserver certificate (can be found in assets)
+* All pre-configured keyservers use HKPS
+* The default keyserver is hkps://hkps.pool.sks-keyservers.net using a pinned certificate (can be found in assets)
 * when updating a key from a keyserver, the fingerprint of the downloaded key is checked to match the fingerprint of the existing key
 * we never generate v3 signatures, always v4
 * we never use MD5 for generating signatures
