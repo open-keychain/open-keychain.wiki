@@ -1,15 +1,14 @@
-ToDo:
-* re-certification: https://github.com/open-keychain/open-keychain/issues/523
-* test with android pentesting software
-* moarr tests
-
-Done:
 * we pin the sks-keyserver certificate (can be found in assets)
 * when updating a key from a keyserver, the fingerprint of the downloaded key is checked to match the fingerprint of the existing key
 * we never generate v3 signatures, always v4
 * we never use MD5 for generating signatures
 * We do not import v3 keys (https://github.com/coruus/cooperpair/tree/master/keysteak)
 * If a v4 key is imported with a long key id that already exists in the database, the import is canceled. (see https://github.com/coruus/cooperpair/tree/master/pgpv4 for test keys)
+
+ToDo:
+* re-certification: https://github.com/open-keychain/open-keychain/issues/523
+* test with android pentesting software
+* moarr tests
 
 Questionable:
 * We still verify v3 signatures
