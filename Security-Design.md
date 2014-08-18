@@ -20,3 +20,7 @@ Relevant websites:
 * https://evil32.com/
 * https://github.com/lachesis/scallion
 * http://blog.cryptographyengineering.com/2014/08/whats-matter-with-pgp.html
+
+Android Security:
+* http://blog.sei.cmu.edu/post.cfm/secure-coding-for-the-android-platform
+* https://www.securecoding.cert.org/confluence/pages/viewpage.action?pageId=111509535
