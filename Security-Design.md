@@ -20,7 +20,7 @@ Relevant websites:
 * https://github.com/coruus/cooperpair
 * https://evil32.com/
 * https://github.com/lachesis/scallion
-* http://blog.cryptographyengineering.com/2014/08/whats-matter-with-pgp.html
+* http://blog.cryptographyengineering.com/2014/08/whats-matter-with-pgp.html (also https://news.ycombinator.com/item?id=8174143)
 
 Android Security:
 * http://blog.sei.cmu.edu/post.cfm/secure-coding-for-the-android-platform
