@@ -14,7 +14,7 @@ ToDo:
 
 Questionable:
 * We still verify v3 signatures
-* We still verify sigs with MD5?
+* Are we still verifying sigs with MD5? (test!)
 
 Relevant websites:
 * https://github.com/coruus/cooperpair
