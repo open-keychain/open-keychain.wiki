@@ -26,6 +26,7 @@ Android Security:
 * http://blog.sei.cmu.edu/post.cfm/secure-coding-for-the-android-platform
 * https://www.securecoding.cert.org/confluence/pages/viewpage.action?pageId=111509535
 * https://github.com/mwrlabs/drozer
+* http://sseblog.ec-spride.de/tools/flowdroid/
 
 Other:
 * OpenITP (https://prb.openitp.org/developers.html).
