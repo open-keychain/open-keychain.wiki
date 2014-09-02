@@ -2,9 +2,12 @@ The OpenPGP API provides methods to do common OpenPGP operations, such as sign, 
 This is done by connecting your client application to a remote service provided by OpenKeychain.
 To get an idea how this API works from a user's perspective install [OpenKeychain](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain) and the [API Demo](https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain.demo)
 
-## 0. License
+## License
 While OpenKeychain itself is GPLv3+, the API library is licensed under Apache License v2.
 Thus, you are allowed to also use it in closed source applications as long as you respect the [Apache License v2](https://github.com/open-keychain/openpgp-api-lib/blob/master/LICENSE).
+
+## Complete example
+A complete example can be found in the demo application's [``OpenPgpProviderActivity.java``](https://github.com/open-keychain/api-example/blob/master/example-app/src/main/java/org/sufficientlysecure/keychain/demo/OpenPgpProviderActivity.java).
 
 ## 1. Add the API library to your project
 Clone the git repository [https://github.com/open-keychain/openpgp-api-lib](https://github.com/open-keychain/openpgp-api-lib) into a subfolder of your projects directory.
@@ -154,9 +157,6 @@ Intent result = api.executeApi(data, is, os);
     ```
     connects to OpenKeychain directly.
     If you want to let the user choose between OpenPGP providers, you can implement the [``OpenPgpListPreference.java``](https://github.com/open-keychain/openpgp-api-lib/blob/master/src/org/openintents/openpgp/util/OpenPgpListPreference.java) like done in the example app.
- 
-## 4. Complete example
-A complete example can be found in the demo application's [``OpenPgpProviderActivity.java``](https://github.com/open-keychain/api-example/blob/master/example-app/src/main/java/org/sufficientlysecure/keychain/demo/OpenPgpProviderActivity.java).
 
 ## Internal Design Decisions
 Go to [[API-Design|API-Design]]
