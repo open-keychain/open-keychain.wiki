@@ -1,0 +1,32 @@
+All Intents require user interaction, e.g. to finally encrypt the user needs to press the "Encrypt" button.
+To do automatic encryption/decryption/sign/verify use the OpenPGP Remote API.
+
+#### Android Intent actions:
+
+* ``android.intent.action.VIEW`` connected to .gpg and .asc files: Import Key and Decrypt
+* ``android.intent.action.SEND`` connected to all mime types (text/plain and every binary data like files and images): Encrypt and Decrypt
+
+#### OpenKeychain Intent actions:
+
+We are following [Android Guidelines](http://developer.android.com/guide/components/intents-filters.html) by including the full package name as a prefix.
+
+* ``org.sufficientlysecure.keychain.action.ENCRYPT_TEXT``
+  * To encrypt or sign text, use extra ``text`` (type: ``String``)
+* ``org.sufficientlysecure.keychain.action.ENCRYPT_FILES``
+  * or set data ``Uri`` (``intent.setData()``) pointing to a file
+  * ``org.sufficientlysecure.keychain.action.EXTRA_ASCII_ARMOR``: Enable ASCII Armor for file encryption (encoding to Radix-64, 33% overhead) by adding the extra with value ``true``
+* ``org.sufficientlysecure.keychain.action.DECRYPT``
+  * ``org.sufficientlysecure.keychain.action.EXTRA_TEXT``: To decrypt or verify text, use this extra (type: ``String``)
+  * or set data ``Uri`` (``intent.setData()``) pointing to a file
+* ``org.sufficientlysecure.keychain.action.IMPORT_KEY``
+  * ``org.sufficientlysecure.keychain.action.EXTRA_KEY_BYTES``: key as byte array (type: ``byte[]``)
+  * or set data ``Uri`` (``intent.setData()``) pointing to a file
+* ``org.sufficientlysecure.keychain.action.IMPORT_KEY_FROM_KEYSERVER``
+  * ``org.sufficientlysecure.keychain.action.EXTRA_QUERY``:Extras: ``query`` (type: ``String``)
+  * or ``org.sufficientlysecure.keychain.action.EXTRA_FINGERPRINT`` (type: ``String``)
+* ``org.sufficientlysecure.keychain.action.IMPORT_KEY_FROM_QR_CODE``
+  * without extras, starts Barcode Scanner to get QR Code
+  
+#### OpenKeychain special registered Intents:
+* ``android.intent.action.VIEW`` with URIs following the ``openpgp4fpr`` schema. For example: ``openpgp4fpr:73EE2314F65FA92EC2390D3A718C070100012282``. This is used in QR Codes, but could also be embedded into your website. (compatible with Monkeysphere's and Guardian Project's QR Codes)
+* NFC (``android.nfc.action.NDEF_DISCOVERED``) on mime type ``application/pgp-keys`` (as specified in http://tools.ietf.org/html/rfc3156, section 7)
