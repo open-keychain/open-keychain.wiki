@@ -11,7 +11,7 @@ To do automatic encryption/decryption/sign/verify use the OpenPGP Remote API.
 We are following [Android Guidelines](http://developer.android.com/guide/components/intents-filters.html) by including the full package name as a prefix.
 
 * ``org.sufficientlysecure.keychain.action.ENCRYPT_TEXT``
-  * To encrypt or sign text, use extra ``text`` (type: ``String``)
+  * ``org.sufficientlysecure.keychain.action.EXTRA_TEXT``: To encrypt or sign text, use this extra (type: ``String``)
 * ``org.sufficientlysecure.keychain.action.ENCRYPT_DATA``
   * or set data ``Uri`` (``intent.setData()``) pointing to a file
   * ``org.sufficientlysecure.keychain.action.EXTRA_ASCII_ARMOR``: Enable ASCII Armor for file encryption (encoding to Radix-64, 33% overhead) by adding the extra with value ``true``
