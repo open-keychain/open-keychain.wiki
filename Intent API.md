@@ -5,6 +5,7 @@ To do automatic encryption/decryption/sign/verify use the OpenPGP Remote API.
 
 * ``android.intent.action.VIEW`` connected to .gpg and .asc files: Import Key and Decrypt
 * ``android.intent.action.SEND`` connected to all mime types (text/plain and every binary data like files and images): Encrypt and Decrypt
+* ``android.intent.action.SEND_MULTIPLE`` connected to all mime types except ``text/*`` and ``message/*``
 
 #### OpenKeychain Intent actions:
 
