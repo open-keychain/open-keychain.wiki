@@ -28,4 +28,4 @@ Android Security:
 * http://sseblog.ec-spride.de/tools/flowdroid/
 
 Other:
-* OpenITP (https://prb.openitp.org/developers.html).
+* [OpenITP](https://prb.openitp.org/developers.html).
