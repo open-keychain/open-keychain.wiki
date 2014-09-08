@@ -8,7 +8,6 @@
 * Sensible key generation defaults: SHA-256 with AES-256 where possible, preferred ciphers up to date
 
 ToDo:
-* re-certification: https://github.com/open-keychain/open-keychain/issues/523
 * test with android pentesting software
 * moarr tests
 
