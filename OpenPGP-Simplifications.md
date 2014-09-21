@@ -6,6 +6,7 @@
 
 ### Solution
 * Identities **are** certified or **not**
+* Alternately, trust is probabilistic. Keys have associated metadata which a potential user may examine to help in deciding whether to use them.  Web-of-trust and Keybase-style "proof" data could be included here, and it seems likely that other flavors of such metadata are likely to arrive.
 * Hide Web-of-Trust
 
 
