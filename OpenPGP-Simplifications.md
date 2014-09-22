@@ -1,5 +1,5 @@
 ### Thesis
-* OpenPGP is overengineed
+* OpenPGP is over-engineered
 * Web of Trust has failed
 * nobody understands tsigs
 * nobody understands different trust levels
