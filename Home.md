@@ -16,3 +16,4 @@
 ## Other
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
 * [[Notes on 3 way OpenKeyChain Yubikey Keybase integration]]
+* [[Outward facing description]]
