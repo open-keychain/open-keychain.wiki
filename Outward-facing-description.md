@@ -11,9 +11,6 @@ OpenKeychain manages keys for your contacts and integrates with
 
 OpenKeychain is designed to be trustworthy. It’s Free Software with no secrets; anyone can examine and validate every bit of it.
 
-License:  
-GPLv3+
-
 Permissions:  
 • Full network access: To query keyservers  
 • Near Field Communication: To exchange keys via NFC; Yubikey NEO support  
