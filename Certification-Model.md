@@ -1,0 +1,7 @@
+### Certification screen
+* Selection of names only, emails are grouped under names
+* 
+
+### Reasons
+* Email verification is too difficult to implement in an automatic fashion (requires certifying the user ids separately and sending these pub keys to the email addresses, then receive all those keys and import them again.)
+* Names as a reality anchor: By asking the user if the person you see/hear corresponds to the key you received you prevent injection of keys with names from other people.
