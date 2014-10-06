@@ -1,6 +1,7 @@
 ### Certification screen
 * Selection of names only, emails are grouped under names
-* 
+* Do not allow selection of keyserver, this only confuses users where to upload the key (keyservers are federated). If the user really needs a separate un-federated keyserver, she can set the keyserver using the preferences as the preferred one.
+* Instead of upload key, talk of "synchronize key"
 
 ### Reasons
 * Email verification is too difficult to implement in an automatic fashion (requires certifying the user ids separately and sending these pub keys to the email addresses, then receive all those keys and import them again.)
