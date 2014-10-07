@@ -15,4 +15,5 @@ We try to provide a better terminology when we think that the traditional one is
 # Other languages
 Help us translating at [OpenKeychain on Transifex](https://www.transifex.com/projects/p/open-keychain/).
 * Sometimes the translations of Enigmail can help: http://sourceforge.net/p/enigmail/source/ci/master/tree/lang/
-* On Transifex, please do not subdivide languages into regions, e.g. don't specify ``Italian (Italy)``, instead please only specify ``Italian``
+* On Transifex, please do not subdivide languages into regions, e.g. don't specify ``Italian (Italy)``, instead please only specify ``Italian``.
+* Exception: "zh_CN" and "zh_TW", but "zh" is not allowed
