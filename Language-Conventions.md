@@ -16,4 +16,4 @@ We try to provide a better terminology when we think that the traditional one is
 Help us translating at [OpenKeychain on Transifex](https://www.transifex.com/projects/p/open-keychain/).
 * Sometimes the translations of Enigmail can help: http://sourceforge.net/p/enigmail/source/ci/master/tree/lang/
 * On Transifex, please do not subdivide languages into regions, e.g. don't specify ``Italian (Italy)``, instead please only specify ``Italian``.
-* Exception: Put simplified chinese in "zh" and traditional chinese in "zh-rTW". See http://stackoverflow.com/q/7459367 and http://stackoverflow.com/q/4189875
+* Exception: Put simplified chinese in "zh" (on transifex: ``Chinese``) and traditional chinese in "zh-rTW" (on transifex: ``Chinese (Taiwan``). See http://stackoverflow.com/q/7459367 and http://stackoverflow.com/q/4189875
