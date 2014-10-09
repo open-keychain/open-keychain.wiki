@@ -1,3 +1,4 @@
+### Current OpenPGP security choices in OpenKeychain
 * All pre-configured keyservers use HKPS
 * The default keyserver is hkps://hkps.pool.sks-keyservers.net using a pinned certificate (can be found in assets)
 * when updating a key from a keyserver, the fingerprint of the downloaded key is checked to match the fingerprint of the existing key
@@ -11,7 +12,7 @@ Questionable:
 * We still verify v3 signatures
 * Are we still verifying sigs with MD5? (test!)
 
-Relevant websites:
+### Relevant links
 * https://github.com/coruus/cooperpair
 * https://evil32.com/
 * https://github.com/lachesis/scallion
