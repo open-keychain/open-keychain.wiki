@@ -1,4 +1,4 @@
-This page deals with security choices related to the app in relation to the Android OS.
+This page deals with security choices related to the app in relation to the Android OS. Keep in mind that these decision are not set in stone, they are temporary decisions in an ongoing design process.
 
 ### App Security
 
@@ -14,7 +14,15 @@ From ``./lint --show AllowBackup``:
 * There is only one way to get around this: If you install apps that you allow root access or apps that exploit bugs in the Android distribution on your device to do privilege escalation attacks.
 
 ### Why is OpenKeychain's database not encrypted?
+* Public keys are public, why encrypt them?
+* Private keys should always be protected using a passphrase, they are already encrypted and only decrypted/"unlocked" in-memory in OpenKeychain when used.
 
+### So how to backup/synchronize keys?
+* Synchronize public keys with keyservers -> you achieve the same certifications on all good OpenPGP clients
+* In OpenKeychain, go to the main key list -> Overflow menu -> "Export all keys" -> check "Also export secret keys".
+
+### Passphrase Cache
+TODO, also: https://github.com/open-keychain/open-keychain/issues/894
 
 ### API Security
 See [[API wiki page|API-Design]]
