@@ -11,7 +11,6 @@
 ## Internal Design Decisions
 * [[API|API-Design]]
 * [[Database|Database-Design]]
-* [[Security|Security-Design]]
 
 ## Other
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
@@ -20,3 +19,4 @@
 
 ## Security Model
 * [[Certification Model]]
+* [[App Security|Security-Design]]
