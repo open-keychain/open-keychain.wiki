@@ -1,4 +1,4 @@
-This page deals with security choices related to the application in relation to the Android OS.
+This page deals with security choices related to the app in relation to the Android OS.
 
 ### App Security
 
