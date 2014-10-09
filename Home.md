@@ -19,5 +19,5 @@
 
 ## Security Model
 * [[Certification Model]]
-* [[OpenPGP Security Choices|OpenPGP-Securit]]
+* [[OpenPGP Security Choices|OpenPGP-Security]]
 * [[App Security|App-Security]]
