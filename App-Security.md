@@ -19,7 +19,7 @@ From ``./lint --show AllowBackup``:
 * Secret keys contains private values in encrypted format, see above
 * We could use [SQLCipher](https://guardianproject.info/code/sqlcipher/), but I am unsure what attack scenarios this would prevent:
     * Other apps already cannot access Openkeychain's stored data, this is enforced by Android's sandboxing
-    * If a malicious app executes an exploit and gains root access, again: It can access the stored but encrypted secret keys, getting the private values requires reading the memory, this attack is not prevented by encrypting the database again.
+    * If a malicious app executes an exploit and gains root access, again: It can access the stored but encrypted secret keys, getting the private values requires reading the memory, this attack is not prevented by encrypting the database "again" on top of the encrypted private values.
     * We would require another password for unlocking the SQLCipher database, so more inconvenience
 
 
