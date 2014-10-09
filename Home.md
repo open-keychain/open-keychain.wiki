@@ -8,6 +8,11 @@
 * [[OpenPGP Simplifications|OpenPGP Simplifications]]
 * [[ModernPGP working group|https://github.com/ModernPGP]]
 
+## Security Model
+* [[Certification Model]]
+* [[OpenPGP Security Choices|OpenPGP-Security]]
+* [[App Security|App-Security]]
+
 ## Internal Design Decisions
 * [[API|API-Design]]
 * [[Database|Database-Design]]
@@ -16,8 +21,3 @@
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
 * [[Notes on 3 way OpenKeyChain Yubikey Keybase integration]]
 * [[Outward facing description]]
-
-## Security Model
-* [[Certification Model]]
-* [[OpenPGP Security Choices|OpenPGP-Security]]
-* [[App Security|App-Security]]
