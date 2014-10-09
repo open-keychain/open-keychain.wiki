@@ -19,4 +19,5 @@
 
 ## Security Model
 * [[Certification Model]]
-* [[App Security|Security-Design]]
+* [[Security Choices|Security-Design]]
+* [[App Security|App-Security]]
