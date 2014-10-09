@@ -24,7 +24,7 @@ From ``./lint --show AllowBackup``:
 
 
 ### So how to backup/synchronize keys?
-* Synchronize public keys with keyservers -> you achieve the same certifications on all good OpenPGP clients
+* Synchronize public keys with keyservers -> you achieve the same certifications on all modern OpenPGP clients
 * In OpenKeychain, go to the main key list -> Overflow menu -> "Export all keys" -> check "Also export secret keys".
 
 ### Passphrase Cache
