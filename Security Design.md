@@ -7,10 +7,6 @@
 * If a v4 key is imported with a long key id that already exists in the database, the import is canceled. (see https://github.com/coruus/cooperpair/tree/master/pgpv4 for test keys)
 * Sensible key generation defaults: SHA-256 with AES-256 where possible, preferred ciphers up to date
 
-ToDo:
-* test with android pentesting software
-* moarr tests
-
 Questionable:
 * We still verify v3 signatures
 * Are we still verifying sigs with MD5? (test!)
@@ -20,6 +16,3 @@ Relevant websites:
 * https://evil32.com/
 * https://github.com/lachesis/scallion
 * http://blog.cryptographyengineering.com/2014/08/whats-matter-with-pgp.html (also https://news.ycombinator.com/item?id=8174143)
-
-Other:
-* [OpenITP](https://prb.openitp.org/developers.html).
