@@ -33,7 +33,7 @@ TODO, also: https://github.com/open-keychain/open-keychain/issues/894
   1. Start OpenKeychain
   2. Sign something, caching the passphrase
   3. Open a shell and execute these commands:
-     ```
+     ```bash
 someuser@somehost platform-tools> ./adb shell
 $ su
 # chmod 777 /data/misc
