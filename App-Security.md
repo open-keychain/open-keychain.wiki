@@ -65,7 +65,7 @@ dhcp
 heap-dump-tm1313820900-pid16096.hprof
 heap-dump-tm1313854763-pid17973.hprof
 $ cp /data/misc/heap-dump-tm1313854763-pid17973.hprof /sdcard/
-$ someuser@somehost platform-tools> ./adb pull /sdcard/heap-dump-tm1313854763-pid17973.hprof .
+someuser@somehost platform-tools> ./adb pull /sdcard/heap-dump-tm1313854763-pid17973.hprof .
 2666 KB/s (4361160 bytes in 1.597s)
 someuser@somehost platform-tools> ../tools/hprof-conv heap-dump-tm1313854763-pid17973.hprof apg.hprof
 someuser@somehost platform-tools> jhat apg.hprof
