@@ -30,8 +30,15 @@ From ``./lint --show AllowBackup``:
 ### Passphrase Cache
 TODO, also: https://github.com/open-keychain/open-keychain/issues/894
 
+
+### Attacking passphrase cache with root access
+
+Based on https://fluidnexus.net/blog/post/6
+
 1.   Start OpenKeychain
+
 2.   Sign something, caching the passphrase
+
 3.   Open a shell and execute these commands:
      ```bash
 someuser@somehost platform-tools> ./adb shell
@@ -63,11 +70,8 @@ heap-dump-tm1313854763-pid17973.hprof
 someuser@somehost platform-tools> ../tools/hprof-conv heap-dump-tm1313854763-pid17973.hprof apg.hprof
 someuser@somehost platform-tools> jhat apg.hprof
      ```
+
 4.   Open a browser with ``http://localhost:7000`` and find ``CachedPassphrase`` class, see [PassphraseCacheService.java#L517](https://github.com/open-keychain/open-keychain/blob/development/OpenKeychain/src/main/java/org/sufficientlysecure/keychain/service/PassphraseCacheService.java#L517)
-
-### Attacking passphrase cache with root access
-
-Based on https://fluidnexus.net/blog/post/6
 
 ### API Security
 See [[API wiki page|API-Design]]
