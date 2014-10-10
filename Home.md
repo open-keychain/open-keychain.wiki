@@ -12,6 +12,7 @@
 * [[Certification Model]]
 * [[OpenPGP Security Choices|OpenPGP-Security]]
 * [[App Security|App-Security]]
+* [[Release Management|Release Management]]
 
 ## Internal Design Decisions
 * [[API|API-Design]]
