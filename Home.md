@@ -7,6 +7,7 @@
 * [[Language Conventions|Language Conventions]]
 * [[OpenPGP Simplifications|OpenPGP Simplifications]]
 * [[ModernPGP working group|https://github.com/ModernPGP]]
+* [[Icons and Colors|Icons and Colors]]
 
 ## Security Model
 * [[Certification Model]]
