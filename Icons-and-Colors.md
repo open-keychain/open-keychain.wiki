@@ -1,7 +1,7 @@
 ### main list
 * revoked: grey revoked icon
 * expired: grey expired icon
-* uncertified: yellow questionmark icon
+* uncertified: orange questionmark icon
 * certified: green checkmark icon
 
 ### identities and subkeys list
