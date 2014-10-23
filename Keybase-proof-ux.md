@@ -8,7 +8,7 @@ If you try “Trust this key?” on a revoked/expired key, you get this.
 
 If there’s a private key, the message is “This is one of your keys!”  But for an ordinary key, it looks like this:
 
-http://www.tbray.org/tmp/okc-kb-ux/Screenshot_2014-10-23-15-49-28.png
+![](http://www.tbray.org/tmp/okc-kb-ux/Screenshot_2014-10-23-15-49-28.png)
 
 If you press “Start Search” the screen looks like this:
 
