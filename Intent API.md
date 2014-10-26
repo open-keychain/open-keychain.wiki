@@ -18,11 +18,12 @@ We are following [Android Guidelines](http://developer.android.com/guide/compone
 * ``org.sufficientlysecure.keychain.action.ENCRYPT_TEXT``
   * ``org.sufficientlysecure.keychain.action.EXTRA_TEXT``: To encrypt or sign text, use this extra (type: ``String``)
 * ``org.sufficientlysecure.keychain.action.ENCRYPT_DATA``
-  * or set data ``Uri`` (``intent.setData()``) pointing to a file/image, anything that can be read via an InputStream
+  * Set data ``Uri`` (``intent.setData()``) pointing to a file/image, anything that can be read via an InputStream
   * ``org.sufficientlysecure.keychain.action.EXTRA_ASCII_ARMOR``: Enable ASCII Armor for file encryption (encoding to Radix-64, 33% overhead) by adding the extra with value ``true``
-* ``org.sufficientlysecure.keychain.action.DECRYPT``
+* ``org.sufficientlysecure.keychain.action.DECRYPT_TEXT``
   * ``org.sufficientlysecure.keychain.action.EXTRA_TEXT``: To decrypt or verify text, use this extra (type: ``String``)
-  * or set data ``Uri`` (``intent.setData()``) pointing to a file
+* ``org.sufficientlysecure.keychain.action.DECRYPT_DATA``
+  * Set data ``Uri`` (``intent.setData()``) pointing to a file
 * ``org.sufficientlysecure.keychain.action.IMPORT_KEY``
   * ``org.sufficientlysecure.keychain.action.EXTRA_KEY_BYTES``: key as byte array (type: ``byte[]``)
   * or set data ``Uri`` (``intent.setData()``) pointing to a file
