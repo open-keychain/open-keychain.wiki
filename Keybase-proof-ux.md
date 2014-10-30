@@ -12,9 +12,9 @@ If there’s a private key, the message is “This is one of your keys!”  But 
 
 If you press “Start Search” the screen looks like this:
 
-![](http://www.tbray.org/tmp/okc-kb-ux/Screenshot_2014-10-23-15-49-34.png)
+![](http://www.tbray.org/tmp/okc-kb-ux/Screenshot_2014-10-30-11-31-35.png)
 
 So, issues:
 
 1. Is this the right place in the app to put this stuff?
-2. I want to equip each “proof” with two actionable items; visit the identity e.g. twitter.org/timbray, and verify the proof.  Is there anything else in the app that uses a list of multi-actionable items? If so, I’ll go steal some code from there.  Of course in a *normal* app I’d just use a WebView and make it beautiful and with hyperlinks, but I notice a distinct absence of WebViews in OKC  
+2. This is constructed with a WebView. It produces the exact behavior we require, has no sophisticated formatting: ul, li, p, a are the only tags.  It’s safe - I reject any display links that aren’t http: or https:, javascript is disabled, and for the verify links I use links beginning https://checkproof.sufficientlysecure.org and the WebViewClient steals those to construct verify screens.
