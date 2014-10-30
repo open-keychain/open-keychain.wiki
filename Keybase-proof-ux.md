@@ -6,11 +6,9 @@ If you try “Trust this key?” on a revoked/expired key, you get this.
 
 ![](http://www.tbray.org/tmp/okc-kb-ux/Screenshot_2014-10-23-15-49-44.png)
 
-If there’s a private key, the message is “This is one of your keys!”  But for an ordinary key, it looks like this:
+If there’s a private key, the message is “This is one of your keys!”  
 
-![](http://www.tbray.org/tmp/okc-kb-ux/Screenshot_2014-10-23-15-49-28.png)
-
-If you press “Start Search” the screen looks like this:
+Suppose you have an ordinary key and press “Start Search”; you get this:
 
 ![](http://www.tbray.org/tmp/okc-kb-ux/Screenshot_2014-10-30-11-31-35.png)
 
