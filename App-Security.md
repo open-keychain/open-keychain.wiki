@@ -54,7 +54,9 @@ jhat passphrase_cache.hprof
 
 #### Outcome
 Passhrases are in memory, even after timeout! Thus:
+
 Protects against: Attacker taking a misplaced smartphone, were the passphrase is still cached and no unlock screen is enabled -> signs/decrypts things
+
 Does not protect against: memory dumps
 
 ### API Security
