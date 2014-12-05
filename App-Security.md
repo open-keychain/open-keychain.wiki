@@ -53,7 +53,9 @@ jhat passphrase_cache.hprof
 ![](https://github.com/open-keychain/open-keychain/raw/master/Resources/docs/passphrase3.png)
 
 #### Outcome
-Passhrases are in memory, even after timeout!
+Passhrases are in memory, even after timeout! Thus:
+Protects against: Attacker taking a misplaced smartphone, were the passphrase is still cached and no unlock screen is enabled -> signs/decrypts things
+Does not protect against: memory dumps
 
 ### API Security
 See [[API wiki page|API-Design]]
