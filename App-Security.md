@@ -52,6 +52,9 @@ jhat passphrase_cache.hprof
 ![](https://github.com/open-keychain/open-keychain/raw/master/Resources/docs/passphrase2.png)
 ![](https://github.com/open-keychain/open-keychain/raw/master/Resources/docs/passphrase3.png)
 
+#### Outcome
+Passhrases are in memory, even after timeout!
+
 ### API Security
 See [[API wiki page|API-Design]]
 
