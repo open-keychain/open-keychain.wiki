@@ -16,5 +16,5 @@ As on private key export for a new extra long passphrase to protect against offl
 |--------                     |---  |---  |---  |---  |
 | Offline brute force attacks | yes |        yes | no  | no |
 | Lend smartphone to other guy | | | | |
-| Shoulder surfing            | no | yes | | |
+| Shoulder surfing            | no | yes | no | no |
 | Smudge attacks | yes | yes | yes | no |
