@@ -1,3 +1,8 @@
+### Trust
+* We use a simplified trust model: Exactly all certificates issued by a key for which the secret key is available are trusted.
+* We do not support "trust signatures" because they are rarely used and complex to implement.
+* There are currently no plans to switch to a more complex model (like ownertrust). 
+
 ### Certification screen
 * Selection of names only, emails are grouped under names
 * Do not allow selection of keyserver, this only confuses users where to upload the key (keyservers are federated). If the user really needs a separate un-federated keyserver, she can set the keyserver using the preferences as the preferred one.
