@@ -10,7 +10,7 @@
 * [[Icons and Colors|Icons and Colors]]
 
 ## Security Model
-* [[Certification Model]]
+* [[Trust and Certification Model]]
 * [[OpenPGP Security Choices|OpenPGP-Security]]
 * [[App Security|App-Security]]
 * [[Release Management|Release Management]]
