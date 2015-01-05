@@ -1,6 +1,8 @@
 ## API
-* [[Intents|Intent API]]
-* [[Remote OpenPGP API|OpenPGP API]]
+Note: Intent API and OpenPGP API are two different APIs. They should not be used together.
+
+* [[Intent API|Intent API]]
+* [[OpenPGP API|OpenPGP API]]
 * [[Apps using the API|http://www.openkeychain.org/apps/]]
 
 ## UX
