@@ -9,8 +9,10 @@
 * Sensible key generation defaults: SHA-256 with AES-256 where possible, preferred ciphers up to date
 
 ### ToDo?
+Show warning on...
 * We still verify v3 signatures
 * Are we still verifying sigs with MD5? (test!)
+* signatures with RSA 1024
 
 ### Relevant links
 * https://github.com/coruus/cooperpair
