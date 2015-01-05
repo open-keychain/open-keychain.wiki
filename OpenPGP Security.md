@@ -22,6 +22,8 @@ Show warning on...
 * This allows to strip the master key from the PGP key and use the subkeys alone
 * No expiry (see below)
 
+Future: Generate ECC curve25519 keys?
+
 #### No expiry?
 We don't see any advantages in setting an expiry date for PGP keys.
 If set, the user is required to extend the key before it reaches the expiry date (-> more interaction needed, less usable).
