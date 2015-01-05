@@ -14,6 +14,27 @@ Show warning on...
 * Are we still verifying sigs with MD5? (test!)
 * signatures with RSA 1024
 
+### Key defaults
+* Similar to [Debian suggestions](https://wiki.debian.org/Subkeys)
+* 3 RSA 4096 keys:
+  * 1 master key with certify flag
+  * 2 subkeys: one sign and one encrypt subkey
+* This allows to strip the master key from the PGP key and use the subkeys alone
+* No expiry (see below)
+
+#### No expiry?
+We don't see any advantages in setting an expiry date for PGP keys.
+If set, the user is required to extend the key before it reaches the expiry date (-> more interaction needed, less usable).
+It does not prevent any attack scenario (if set to e.g. 2 years in the future):
+If a secret key is lost, the public key is still valid for 1 year in average and eventually will be used by others to encrypt stuff.
+Some argue that expiry dates helps keeping the keyservers clean from valid but unused keys:
+Anyone could upload keys with User IDs containing the email of others, thus it is easy to flood keyservers with valid keys without the consent of the entity who controls the email address.
+Thus, expiry dates are no valid fix for a much bigger problem that lies in the way PGP keyservers operate currently.
+Generally, PGP keys need to be validated through other channels than keyservers to rely on them.
+
+#### Revocation certificate?
+TODO
+
 ### Relevant links
 * https://github.com/coruus/cooperpair
 * https://evil32.com/
