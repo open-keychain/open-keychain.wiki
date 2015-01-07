@@ -33,6 +33,10 @@ We are following [Android Guidelines](http://developer.android.com/guide/compone
 * ``org.sufficientlysecure.keychain.action.IMPORT_KEY_FROM_QR_CODE``
   * without extras, starts Barcode Scanner to get QR Code
   
-#### OpenKeychain special registered Intents:
+
+#### QR Codes
 * ``android.intent.action.VIEW`` with URIs following the ``openpgp4fpr`` (OpenPGP version 4 fingerprint) schema. For example: ``openpgp4fpr:73EE2314F65FA92EC2390D3A718C070100012282``. This is used in QR Codes, but could also be embedded into your website. (compatible with Monkeysphere's and Guardian Project's QR Codes)
+* Versioning the scheme makes sense, v3 fingerprints (MD5) are unsecure, v4 is current default
+
+#### NFC
 * NFC (``android.nfc.action.NDEF_DISCOVERED``) on mime type ``application/pgp-keys`` (as specified in http://tools.ietf.org/html/rfc3156, section 7)
