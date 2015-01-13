@@ -3,7 +3,7 @@
 * NetCipher or similar library (OkHttp?) for proxy support and Tor support (shadowing keyserver requests -> more privacy?) (https://github.com/open-keychain/open-keychain/issues/1025)
 * Fix pull to refresh with lib: https://github.com/liaohuqiu/android-Ultra-Pull-To-Refresh / https://github.com/baoyongzhang/android-PullRefreshLayout, or other
 * Make pull to refresh a parallel sync with many threads
-* Periodic refresh of keys using a setting
+* Periodic refresh of keys using a setting, use existing SyncAdapter for periodic schedule
 * Replace KeyserverPreference with ListView implementation, redesign add and remove
 * Verify that DNS support works
 
