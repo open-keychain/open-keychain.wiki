@@ -7,4 +7,15 @@
 * Replace KeyserverPreference with ListView implementation, redesign add and remove
 * Verify that DNS support works
 
+## Backup functionality
+* timed reminder
+* cloud/imap?
+
+## p-25519 / eddsa support
+* requies support from BouncyCastle, too
+
+## More unit tests
+* Serious test coverage
+* (UI optional)
+
 ## Better Material Design
