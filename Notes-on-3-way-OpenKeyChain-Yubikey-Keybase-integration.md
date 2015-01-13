@@ -1,4 +1,4 @@
-KB = Keybase.io. OKC = OpenKeyChain. Yubi = YuiKey Neo
+KB = Keybase.io. OKC = OpenKeychain. Yubi = YuiKey Neo
 
 When all this is working together, the experience is very compelling.  What works: 
 
