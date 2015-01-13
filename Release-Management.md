@@ -1,3 +1,8 @@
+### Check before release
+* Increase API version?
+* Changelog updated? (update on transifex and pull again from transifex to update other languages)
+
+
 ### F-Droid
 
 * APK signed by F-Droid's APK-key
