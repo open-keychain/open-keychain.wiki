@@ -7,13 +7,14 @@ This issue has been reported before (#996, #1026), and can be assumed to affect 
 
 I'm afraid I can't be more helpful than this, there is not enough information in the key to reliably detect the issue so we can't even create a notice about it when import fails.
 
-https://github.com/open-keychain/open-keychain/issues/996
-https://github.com/open-keychain/open-keychain/issues/1003
-https://github.com/open-keychain/open-keychain/issues/1026
+* https://github.com/open-keychain/open-keychain/issues/996
+* https://github.com/open-keychain/open-keychain/issues/1003
+* https://github.com/open-keychain/open-keychain/issues/1026
 
 ### A wrong primary user id is shown when searching on a Keyserver
-Unfortunately, this is a bug in the SKS Keyserver software. Its machine-readable output returns the user ids in an arbitrary order. Read the <a href="https://bitbucket.org/skskeyserver/sks-keyserver/issue/28/primary-uid-in-machine-readable-index">related bug report</a> for more information.
+Unfortunately, this is a bug in the SKS Keyserver software. Its machine-readable output returns the user ids in an arbitrary order. Read the [related bug report](https://bitbucket.org/skskeyserver/sks-keyserver/issue/28/primary-uid-in-machine-readable-index) for more information.
 
 ### Not working with AOSP Mail
 For now, OpenKeychain will not support AOSP Mail.
-See https://github.com/open-keychain/open-keychain/issues/290
+
+* https://github.com/open-keychain/open-keychain/issues/290
