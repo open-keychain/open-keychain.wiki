@@ -22,6 +22,7 @@ Note: Intent API and OpenPGP API are two different APIs. They should not be used
 * [[Database|Database-Design]]
 
 ## Other
+* [[Known Issues|Known Issues]]
 * [[Keybase proof ux]]
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
 * [[Google Summer of Code 2015|Google Summer of Code 2015]]
