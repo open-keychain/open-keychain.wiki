@@ -5,11 +5,11 @@ Note: Intent API and OpenPGP API are two different APIs. They should not be used
 * [[OpenPGP API|OpenPGP API]]
 * [[Apps using the API|http://www.openkeychain.org/apps/]]
 
-## UX
-* [[Language Conventions|Language Conventions]]
+## UI/UX
 * [[OpenPGP Simplifications|OpenPGP Simplifications]]
-* [[ModernPGP working group|https://github.com/ModernPGP]]
 * [[Icons and Colors|Icons and Colors]]
+* [[Language Conventions|Language Conventions]]
+* [[ModernPGP working group|https://github.com/ModernPGP]]
 
 ## Security Model
 * [[Trust and Certification Model]]
