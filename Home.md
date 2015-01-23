@@ -10,6 +10,7 @@ Note: Intent API and OpenPGP API are two different APIs. They should not be used
 * [[Icons and Colors|Icons and Colors]]
 * [[Language Conventions|Language Conventions]]
 * [[ModernPGP working group|https://github.com/ModernPGP]]
+* [[Alternative-Passphrase-Methods]]
 
 ## Security Model
 * [[Trust and Certification Model]]
@@ -28,4 +29,3 @@ Note: Intent API and OpenPGP API are two different APIs. They should not be used
 * [[Google Summer of Code 2015|Google Summer of Code 2015]]
 * [[Notes on 3 way OpenKeyChain Yubikey Keybase integration]]
 * [[Outward facing description]]
-* [[Alternative-Passphrase-Methods]]
