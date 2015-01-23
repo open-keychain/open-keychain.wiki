@@ -15,6 +15,7 @@
 * handle key IDs like telephone numers
 * no monospace for key IDs (do you use monospace on telephone numbers? no)
 * Key IDs lower case to better differentiate numbers and letters
+* Don't show key ids? (https://www.debian-administration.org/users/dkg/weblog/105)
 
 # User ID comments
 Considered harmful, so only in advanced key edit.
