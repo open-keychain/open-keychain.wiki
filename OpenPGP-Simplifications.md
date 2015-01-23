@@ -17,6 +17,12 @@
 * Key IDs lower case to better differentiate numbers and letters
 * Don't show key ids? (https://www.debian-administration.org/users/dkg/weblog/105)
 
-# User ID comments
+# Key creation
+
+## User ID comments
 Considered harmful, so only in advanced key edit.
 See https://www.debian-administration.org/users/dkg/weblog/97
+
+## Password meters
+["How Does Your Password Measure Up? The Effect of Strength Meters on Password Creation."](https://www.usenix.org/system/files/conference/usenixsecurity12/sec12-final209.pdf)
+"Does my password go up to eleven?: the impact of password meters on password selection"
