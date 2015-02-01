@@ -21,3 +21,8 @@
 ## Better Material Design
 
 ## Tasker Plugin
+
+## Keys in DNSSEC/DANE?
+* https://github.com/rtreffer/minidns/issues/7
+* http://tools.ietf.org/html/draft-ietf-dane-openpgpkey-00
+* http://tools.ietf.org/html/draft-ietf-dane-openpgpkey-usage-00
