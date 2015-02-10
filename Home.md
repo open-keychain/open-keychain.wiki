@@ -27,5 +27,5 @@ Note: Intent API and OpenPGP API are two different APIs. They should not be used
 * [[Keybase proof ux]]
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
 * [[Google Summer of Code 2015|Google Summer of Code 2015]]
-* [[Notes on 3 way OpenKeyChain Yubikey Keybase integration]]
+* [[Notes on 3 way OpenKeyChain Yubikey Keybase integration|https://github.com/open-keychain/open-keychain/wiki/Notes-on-3-way-integration:-OpenKeychain---Yubikey---Keybase]]
 * [[Outward facing description]]
