@@ -112,3 +112,6 @@ student will get yubikey.
 ## Build process
 * gradle-witness, https://github.com/WhisperSystems/gradle-witness
 * build gradle plugin for deterministic builds, http://imperceptiblethoughts.com/2013/12/20/reproducible-multi-project-gradle-builds-part-2.html https://wiki.debian.org/ReproducibleBuilds/TimestampsInJarFiles http://code.briarproject.org/akwizgran/sortjar
+
+## privacyBox
+https://github.com/dschuermann/privacy-box
