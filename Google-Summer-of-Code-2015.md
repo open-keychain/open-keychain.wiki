@@ -80,3 +80,31 @@ Remember: we want you to succeed and we'd like you to stick around.
 * https://github.com/rtreffer/minidns/issues/7
 * http://tools.ietf.org/html/draft-ietf-dane-openpgpkey-00
 * http://tools.ietf.org/html/draft-ietf-dane-openpgpkey-usage-00
+
+## Activity hijack
+* pic
+https://github.com/open-keychain/open-keychain/issues/841
+
+## Yubikey stuff
+student will get yubikey.
+* certifications
+* pubkey -> secret key for initial yubikey registration
+* progressbar
+* better error handling
+* make as operation
+
+## Passphrase alternatives
+* new lockpattern lib
+* etc
+
+## Deletion operations
+* really delete? -> revocation?
+* revocation certificates
+
+## File decryption screen
+* open files from OpenKeychain
+* decrypt metadata first and display files as list with open/save button
+* show recipient key/undisclosed recipient
+* support undisclosed recipients in encryption
+* "delete after decryption" rework
+* detached signatures
