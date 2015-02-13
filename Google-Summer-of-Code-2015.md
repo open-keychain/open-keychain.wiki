@@ -51,7 +51,7 @@ Remember: we want you to succeed and we'd like you to stick around.
 
 ## Improve keyserver support
 **Brief explanation:** OpenKeychain contains basic support for HKP keyservers and keybase.io. Keys can be found by searching for names, emails, etc. easily in-app. Also existing keys can be updated using the key view. Still, keyserver support could be improved vastly.
-Modern contact-like applications implement the [Swipe to refresh pattern](http://www.google.com/design/spec/patterns/swipe-to-refresh.html) to update an entire list of contacts. This is also a desired pattern for our main key list, which should be implemented. Possible libraries are [Ultra-Pull-To-Refresh](https://github.com/liaohuqiu/android-Ultra-Pull-To-Refresh), [PullRefreshLayout](https://github.com/baoyongzhang/android-PullRefreshLayout). Other libraries can be found on [Android Arsenal](https://android-arsenal.com/tag/78). The UI should work smoothly and integrate into the current design. More backend work is required to make the keyserver implementation threaded, allowing faster updates of long key lists. It needs to be considered how errors or single unavailable keys are handled properly. A snackbar could be used to display update results. The UI inside the key view needs to be considered seperatly. Swipe to refresh should only be used for lists and is not the right pattern here. The UI inside the preferences also needs an overhaul using a ListView or RecycleView.
+Modern contact-like applications implement the [Swipe to refresh pattern](http://www.google.com/design/spec/patterns/swipe-to-refresh.html) to update an entire list of contacts. This is also a desired pattern for our main key list, which should be implemented. Possible libraries are [Ultra-Pull-To-Refresh](https://github.com/liaohuqiu/android-Ultra-Pull-To-Refresh), [PullRefreshLayout](https://github.com/baoyongzhang/android-PullRefreshLayout). Other libraries can be found on [Android Arsenal](https://android-arsenal.com/tag/78). The UI should work smoothly and integrate into the current design. More backend work is required to make the keyserver implementation threaded, allowing faster updates of long key lists. It needs to be considered how errors or single unavailable keys are handled properly. A snackbar could be used to display update results. The UI inside the key view needs to be considered seperatly. Swipe to refresh should only be used for lists and is not the right pattern here. The UI inside the preferences also needs an overhaul using a RecyclerView.
 A connected task is the periodic sync of keys which should be available as an opt-in preference. In the backend this can be implemented using Android's SyncAdapters (see available SyncAdapter in OpenKeychain that connects keys to Android's contacts).
 While working on keyservers, the DNS key discovery should be verified (unit test?).
 Because updating all your keys exposeds your social contacts, privacy problemds needs to be investigated. A possible option is to include [proxy support and Tor support](https://github.com/open-keychain/open-keychain/issues/1025) using appropriate libraries.
@@ -60,19 +60,25 @@ Because updating all your keys exposeds your social contacts, privacy problemds 
 
 **Knowledge Prerequisite:** Java programming
 
-**Skill level:** medium.
+**Skill level:** medium
 
 **Mentor:** Dominik Schürmann
 
-**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev)
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
 
 ## Backup functionality
-* timed reminder
-* cloud/imap?
-* Evaluate approaches
-* https://github.com/jberkel/sms-backup-plus
-* see Threema, Textsecure backup functionality
+**Brief explanation:** While OpenKeychain contains an "export all keys" functionality, there is no easy way to backup/restore all keys, especially the secret keys. Implementing such backup functionality requires a careful evaluation of existing approaches, such as [Whiteout.io's key sync](https://blog.whiteout.io/2014/07/07/secure-pgp-key-sync-a-proposal/) and scenarios proposed on the [ModernCrypto Messaging mailinglist](https://moderncrypto.org/mail-archive/messaging). Also solutions integrated into TextSecure and Threema should be looked at. We could imagine a backup via IMAP (see [SMS Backup Plus](https://github.com/jberkel/sms-backup-plus)) with periodic reminders. But that is only one option. Google's cloud or proprietary solutions should be avoided. A related issue is the transfer of an initial GnuPG key to OpenKeychain. Could this also be done using IMAP or other exchange protocols protected by a Password Authenticated Key Exchange (PAKE)?
+
+**Expected results:** Backup/Restore functionality.
+
+**Knowledge Prerequisite:** Java programming
+
+**Skill level:** hard
+
+**Mentor:** Dominik Schürmann
+
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
 ## p-25519 / eddsa support
 * requires support from BouncyCastle
