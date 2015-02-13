@@ -101,8 +101,19 @@ Because updating all your keys exposeds your social contacts, privacy problemds 
 * pic
 https://github.com/open-keychain/open-keychain/issues/841
 
-## Yubikey stuff
-student will get yubikey.
+## Improved Yubikey support
+**Brief explanation:** OpenKeychain has support for secret keys stored on a [Yubikey](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) for most crypto operations. However, there is no support currently for generating a new secret key on the Yubikey, associating a public key with the secret key material stored on the Yubikey, or exporting a secret key to a Yubikey. All of these operations require a [fairly difficult](https://www.yubico.com/2012/12/yubikey-neo-openpgp/) workflow on the command line using GnuPG and subsequent import of a stub secret key. Furthermore, there is no support for certification operations, which means that secret keys of this type can not be used to certify other keys, or edit/revoke its user ids and subkeys. Ideally, a user should be able to use his Yubikey without limitations using only OpenKeychain.
+
+**Expected results:** Full support for certification operations, secret key import and export to and from a Yubikey.
+
+**Knowledge Prerequisite:** Java programming
+
+**Skill level:** medium
+
+**Mentor:** Vincent Breitmoser
+
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev)
+
 * certifications
 * pubkey -> secret key for initial yubikey registration
 * progressbar
