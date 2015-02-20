@@ -224,7 +224,7 @@ A minor ToDo related to this idea is the usage of the [Gradle Witness Plugin](ht
 
 **Knowledge Prerequisite:** Java programming
 
-**Skill level:** medium
+**Skill level:** easy
 
 **Mentor:** Dominik Schürmann
 
