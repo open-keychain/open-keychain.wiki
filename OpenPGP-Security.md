@@ -11,7 +11,6 @@
 ### ToDo?
 Show warning on...
 * We still verify v3 signatures
-* Are we still verifying sigs with MD5? (test!)
 * signatures with RSA 1024
 
 ### Key defaults
