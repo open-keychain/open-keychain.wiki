@@ -7,6 +7,8 @@
 * We do not import v3 keys (https://github.com/coruus/cooperpair/tree/master/keysteak)
 * If a v4 key is imported with a long key id that already exists in the database, the import is canceled. (see https://github.com/coruus/cooperpair/tree/master/pgpv4 for test keys)
 * Sensible key generation defaults: SHA-256 with AES-256 where possible, preferred ciphers up to date
+* No verification of signatures with MD5 hashes
+* Sensible list of [allowed hash algorithms, symmetric encryption algorithms](https://github.com/open-keychain/open-keychain/blob/development/OpenKeychain/src/main/java/org/sufficientlysecure/keychain/pgp/PgpConstants.java)
 
 ### ToDo?
 Show warning on...
