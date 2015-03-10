@@ -12,7 +12,7 @@ OpenPGP is the open standard, PGP is a program developed by Phil Zimmermann, GPG
 ## OpenKeychain specific
 We try to provide a better terminology when we think that the traditional one is flawed:
 * identities instead of user ids
-* instead of "sign keys"/"certify keys", we speak of "certify identities", german: "beglaubige Identitäten" (that's what you are doing: certify identities, not the key (nobody understands the abstract definition of key))
+* instead of "sign keys"/"certify keys", we speak of "confirm key", german: "Schlüpssel bestätigen"
 * don't speak of public and private keys, only keys (only in rare circumstances (in export?): private key?)
 
 
