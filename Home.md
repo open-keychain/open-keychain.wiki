@@ -5,7 +5,6 @@ Note: Intent API and OpenPGP API are two different APIs. They should not be used
 
 * [[Intent API|Intent API]]
 * [[OpenPGP API|OpenPGP API]]
-* [[Apps using the API|http://www.openkeychain.org/apps/]]
 
 ## UI/UX
 * [[OpenPGP Simplifications|OpenPGP Simplifications]]
