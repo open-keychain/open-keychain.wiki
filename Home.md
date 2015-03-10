@@ -25,7 +25,6 @@ Note: Intent API and OpenPGP API are two different APIs. They should not be used
 * [[Database|Database-Design]]
 
 ## Other
-* [[Known Issues|Known Issues]]
 * [[Keybase proof ux]]
 * [[Notes on 3 way OpenKeyChain Yubikey Keybase integration|Notes-on-3-way-integration:-OpenKeychain---Yubikey---Keybase]]
 * [[Outward facing description]]
