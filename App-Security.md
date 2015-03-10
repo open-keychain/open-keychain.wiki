@@ -1,8 +1,5 @@
 This page deals with security choices related to the app in relation to the Android OS. Keep in mind that these decision are not set in stone, they are temporary decisions in an ongoing design process.
 
-### App Security
-TODO
-
 ### Backup
 * ``AndroidManifest.xml`` has ``android:allowBackup="false"``.  
 From ``./lint --show AllowBackup``:   
