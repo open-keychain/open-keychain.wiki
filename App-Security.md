@@ -56,9 +56,6 @@ Protects against: Attacker taking a misplaced smartphone, were the passphrase is
 
 Does not protect against: memory dumps
 
-### API Security
-See [[API wiki page|API-Design]]
-
 ### Links
 * http://blog.sei.cmu.edu/post.cfm/secure-coding-for-the-android-platform
 * https://www.securecoding.cert.org/confluence/pages/viewpage.action?pageId=111509535
