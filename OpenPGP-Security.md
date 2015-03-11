@@ -40,8 +40,9 @@ TODO
 
 ### Relevant links
 * https://gist.github.com/coruus/68a8c65571e2b4225a69
-* https://help.riseup.net/en/security/message-security/openpgp/best-practices
+* https://help.riseup.net/en/security/message-security/openpgp/best-practices (I don't agree on setting expiration dates, there is also no explanation why, simply "so you keep your OpenPGP skills fresh" is not enough)
 * https://github.com/coruus/cooperpair
 * https://evil32.com/
 * https://github.com/lachesis/scallion
 * http://blog.cryptographyengineering.com/2014/08/whats-matter-with-pgp.html (also https://news.ycombinator.com/item?id=8174143)
+* http://secushare.org/PGP
