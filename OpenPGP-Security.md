@@ -39,6 +39,7 @@ In general, PGP keys need to be validated through other channels than keyservers
 TODO
 
 ### Relevant links
+* https://gist.github.com/coruus/68a8c65571e2b4225a69
 * https://github.com/coruus/cooperpair
 * https://evil32.com/
 * https://github.com/lachesis/scallion
