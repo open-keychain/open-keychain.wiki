@@ -18,8 +18,9 @@ Show warning on...
 ## Key creation defaults
 * Similar to [Debian suggestions](https://wiki.debian.org/Subkeys)
 * 3 RSA 4096 keys:
-  * 1 master key with certify flag
-  * 2 subkeys: one sign and one encrypt subkey
+  * master key: certify flag
+  * subkey 1: sign flag
+  * subkey 2: encrypt flag
 * This allows to strip the master key from the OpenPGP key and use the subkeys alone
 * No expiry (see below)
 
