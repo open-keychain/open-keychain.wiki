@@ -51,6 +51,9 @@ No real argument here. Just shows that OpenPGP is complex.
 #### Revocation certificate
 TODO: Yes we must do this. Important TODO
 
+#### Support for Image Attribute Subpacket?
+No, in about 99% of all use cases there are better photos to be found in Android's contact database.
+
 ### Relevant links
 * https://gist.github.com/coruus/68a8c65571e2b4225a69
 * https://help.riseup.net/en/security/message-security/openpgp/best-practices
