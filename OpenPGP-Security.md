@@ -44,7 +44,7 @@ from http://blog.josefsson.org/2014/08/26/the-case-for-short-openpgp-key-validit
 3. Same as 2)
 
 from https://help.riseup.net/en/security/message-security/openpgp/best-practices
-> * "so you keep your OpenPGP skills fresh"
+> * You may think that is annoying and you don’t want to deal with it, but it is actually good to be doing this on a regular basis so you keep your OpenPGP skills fresh. It indicates to users that they key is still active, and that the keyholder is using it, and gives you an opportunity to review the current state of your tools, and best practices. Also, many people will not sign a key that has no expiration date!
 
 No real argument here. Just shows that OpenPGP is complex.
 
