@@ -49,7 +49,7 @@ from https://help.riseup.net/en/security/message-security/openpgp/best-practices
 No real argument here. Just shows that OpenPGP is complex.
 
 #### Revocation certificate
-TODO: Yes we should do this.
+TODO: Yes we must do this. Important TODO
 
 ### Relevant links
 * https://gist.github.com/coruus/68a8c65571e2b4225a69
