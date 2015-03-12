@@ -1,4 +1,4 @@
-### Current OpenPGP security choices in OpenKeychain
+## Current OpenPGP security choices in OpenKeychain
 * All pre-configured keyservers use HKPS
 * The default keyserver is hkps://hkps.pool.sks-keyservers.net using a pinned certificate (can be found in assets)
 * When updating a key from a keyserver, the fingerprint of the downloaded key is checked to match the fingerprint of the existing key
@@ -15,32 +15,45 @@ Show warning on...
 * We still verify v3 signatures
 * signatures with RSA 1024
 
-### Key defaults
+## Key creation defaults
 * Similar to [Debian suggestions](https://wiki.debian.org/Subkeys)
 * 3 RSA 4096 keys:
   * 1 master key with certify flag
   * 2 subkeys: one sign and one encrypt subkey
-* This allows to strip the master key from the PGP key and use the subkeys alone
+* This allows to strip the master key from the OpenPGP key and use the subkeys alone
 * No expiry (see below)
 
-Future: Generate ECC curve25519 keys?
-
-#### No expiry?
-We don't see any advantages in setting an expiry date for PGP keys.
-If set, the user is required to extend the key before it reaches the expiry date (-> more interaction needed, less usable).
-It does not prevent any attack scenario (if set to e.g. 2 years in the future):
+## No expiry?
+We don't see any advantages in setting an expiry date for OpenPGP keys.
+* If set, the user is required to extend the key before it reaches the expiry date (-> more interaction needed, less usable).
+* It does not prevent any attack scenario (if set to e.g. 2 years in the future):
 If a secret key is lost, the public key is still valid for 1 year in average and eventually will be used by others to encrypt stuff.
-Some argue that expiry dates helps keeping the keyservers clean from valid but unused keys:
+* Some argue that expiry dates helps keeping the keyservers clean from valid but unused keys:
 Anyone could upload keys with User IDs containing the email of others, thus it is easy to flood keyservers with valid keys without the consent of the entity who controls the email address.
 Thus, expiry dates are no valid fix for a much bigger problem that lies in the way PGP keyservers operate currently.
-In general, PGP keys need to be validated through other channels than keyservers to rely on them.
+* In general, PGP keys need to be validated through other channels than keyservers to rely on them.
+
+### Arguments for expiry
+from http://blog.josefsson.org/2014/08/26/the-case-for-short-openpgp-key-validity-periods/ (detailed arguments in the blog)
+>  1. I don’t trust myself to keep track of a private key (or revocation cert) for 50 years.
+>  2. I want people to notice my revocation certificate as quickly as possible.
+>  3. I want people to notice other changes to my key (e.g., cipher preferences) as quickly as possible. 
+
+1. The "keep keyservers clean" argument: Anyone can upload keys in your name
+2. Updating from keyserver should be done automatically not enforced by short expiry dates.
+3. Same as 2)
+
+from https://help.riseup.net/en/security/message-security/openpgp/best-practices
+> * "so you keep your OpenPGP skills fresh"
+
+No real argument here. Just shows that OpenPGP is complex.
 
 #### Revocation certificate?
 TODO
 
 ### Relevant links
 * https://gist.github.com/coruus/68a8c65571e2b4225a69
-* https://help.riseup.net/en/security/message-security/openpgp/best-practices (I don't agree on setting expiration dates, there is also no explanation why, simply "so you keep your OpenPGP skills fresh" is not enough)
+* https://help.riseup.net/en/security/message-security/openpgp/best-practices
 * https://github.com/coruus/cooperpair
 * https://evil32.com/
 * https://github.com/lachesis/scallion
