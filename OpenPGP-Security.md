@@ -86,7 +86,7 @@ Answer based on [dkg's blog post: "OpenPGP Key IDs are not useful"](https://www.
 
 # Key creation
 
-## User ID comments
+## Why we don't show a comment field on key creation
 Most OpenPGP User IDs look like this:
 ```
 Jane Q. Public <jane@example.org>
