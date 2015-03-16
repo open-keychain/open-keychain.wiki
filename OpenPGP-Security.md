@@ -107,7 +107,7 @@ Bad examples can be found in dkg's blog post.
 
 Answer based on [dkg's blog post: "OpenPGP User ID Comments considered harmful"](https://www.debian-administration.org/users/dkg/weblog/97) (CC-BY 4.0)
 
-## Password meters
+## Password meter on key creation
 Currently, a very simple password meter is shown in the key creation wizard to encourage users to choose better passphrases to protect their keys.
 
 Studies have shown that password meters can indeed encourage the selection of better passwords:
