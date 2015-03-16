@@ -156,7 +156,7 @@ Intent result = api.executeApi(data, is, os);
     mServiceConnection = new OpenPgpServiceConnection(this, "org.sufficientlysecure.keychain");
     ```
     connects to OpenKeychain directly.
-    If you want to let the user choose between OpenPGP providers, you can implement the [``OpenPgpAppPreference.java``](https://github.com/open-keychain/openpgp-api-lib/blob/master/src/org/openintents/openpgp/util/OpenPgpAppPreference.java) like done in the example app.
+    If you want to let the user choose between OpenPGP providers, you can implement the [``OpenPgpAppPreference.java``](https://github.com/open-keychain/openpgp-api-lib/blob/master/src/main/java/org/openintents/openpgp/util/OpenPgpAppPreference.java) like done in the example app.
 
 ## Internal Design Decisions
 Go to [[API-Design|API-Design]]
