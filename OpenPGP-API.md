@@ -7,7 +7,7 @@ While OpenKeychain itself is GPLv3+, the API library is licensed under Apache Li
 Thus, you are allowed to also use it in closed source applications as long as you respect the [Apache License v2](https://github.com/open-keychain/openpgp-api-lib/blob/master/LICENSE).
 
 ## Complete example
-A complete working example is available in the [api-example project](https://github.com/open-keychain/api-example). The [``OpenPgpProviderActivity.java``](https://github.com/open-keychain/api-example/blob/master/example-app/src/main/java/org/sufficientlysecure/keychain/demo/OpenPgpApiActivity.java) contains most relevant sourcecode.
+A complete working example is available in the [api-example project](https://github.com/open-keychain/api-example). The [``OpenPgpApiActivity.java``](https://github.com/open-keychain/api-example/blob/master/example-app/src/main/java/org/sufficientlysecure/keychain/demo/OpenPgpApiActivity.java) contains most relevant sourcecode.
 
 ## 1. Add the API library to your project
 Clone the git repository [https://github.com/open-keychain/openpgp-api-lib](https://github.com/open-keychain/openpgp-api-lib) into a subfolder of your projects directory.
@@ -149,14 +149,14 @@ Intent result = api.executeApi(data, is, os);
 
 ## 3. Tipps
 *   ``api.executeApi(data, is, os);`` is a blocking call. If you want a convenient asynchronous call, use ``api.executeApiAsync(data, is, os, new MyCallback([... ]));``, where ``MyCallback`` is an private class implementing ``OpenPgpApi.IOpenPgpCallback``.
-    See [``OpenPgpProviderActivity.java``](https://github.com/open-keychain/api-example/blob/master/example-app/src/main/java/org/sufficientlysecure/keychain/demo/OpenPgpProviderActivity.java) for an example.
+    See [``OpenPgpApiActivity.java``](https://github.com/open-keychain/api-example/blob/master/example-app/src/main/java/org/sufficientlysecure/keychain/demo/OpenPgpApiActivity.java) for an example.
 *   Using
 
     ```java
     mServiceConnection = new OpenPgpServiceConnection(this, "org.sufficientlysecure.keychain");
     ```
     connects to OpenKeychain directly.
-    If you want to let the user choose between OpenPGP providers, you can implement the [``OpenPgpListPreference.java``](https://github.com/open-keychain/openpgp-api-lib/blob/master/src/org/openintents/openpgp/util/OpenPgpListPreference.java) like done in the example app.
+    If you want to let the user choose between OpenPGP providers, you can implement the [``OpenPgpAppPreference.java``](https://github.com/open-keychain/openpgp-api-lib/blob/master/src/org/openintents/openpgp/util/OpenPgpAppPreference.java) like done in the example app.
 
 ## Internal Design Decisions
 Go to [[API-Design|API-Design]]
