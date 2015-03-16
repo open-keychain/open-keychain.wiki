@@ -71,18 +71,6 @@ See https://www.debian-administration.org/users/dkg/weblog/97
   * ["How Does Your Password Measure Up? The Effect of Strength Meters on Password Creation."](https://www.usenix.org/system/files/conference/usenixsecurity12/sec12-final209.pdf)
   * "Does my password go up to eleven?: the impact of password meters on password selection"
 
-### Web of Trust
-* OpenPGP is over-engineered
-* Web of Trust has failed
-* nobody understands tsigs
-* nobody understands different trust levels
-
-### Solution
-* Identities **are** certified or **not**
-* Alternately, trust is probabilistic. Keys have associated metadata which a potential user may examine to help in deciding whether to use them.  Web-of-trust and Keybase-style "proof" data could be included here, and it seems likely that other flavors of such metadata are likely to arrive.
-* Hide Web-of-Trust
-
-
 ### Relevant links
 * https://gist.github.com/coruus/68a8c65571e2b4225a69
 * https://help.riseup.net/en/security/message-security/openpgp/best-practices
