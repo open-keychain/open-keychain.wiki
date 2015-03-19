@@ -27,10 +27,21 @@ From ``./lint --show AllowBackup``:
 * In OpenKeychain, go to the main key list -> Overflow menu -> "Export all keys" -> check "Also export secret keys".
 
 ### Passphrase Cache
-TODO, also: https://github.com/open-keychain/open-keychain/issues/894
+* Using [Passphrase class](https://github.com/open-keychain/open-keychain/blob/development/OpenKeychain/src/main/java/org/sufficientlysecure/keychain/util/Passphrase.java) to cache passphrases and clear them after timeout from memory
 
+#### Attack scenarios
+Assumption: Attacker somehow can access the device physically.
+
+* Cold boot attacks allow attackers to read the entire memory, including the contents of a String that has been deallocated, as long as that memory as not been allocated again.
+* Read deallocated memory using a heartbleed attack as well.
+
+#### Why Passphrase class instead of String?
+* By removing the ``char[]`` explicitly after usage the time window the passphrase is available in memory is shortened. Strings are available in memory even after deallocation. This is not true for the Passphrase class when used properly (``char[]`` is zeroed out with ``removeFromMemory()``).
+* Still no protection against an attacker that copies the memory while the passphrase is cached (in window of opportunity)
 
 ### Attacking passphrase cache with root access
+
+**This "attack" no longer works after we introduced the Passphrase class!**
 
 A testkey has been created with the passphrase `zeitgeist`
 
@@ -50,28 +61,11 @@ jhat passphrase_cache.hprof
 ![](https://github.com/open-keychain/open-keychain/raw/master/Resources/docs/passphrase3.png)
 
 #### Outcome
-Passhrases are in memory, even after timeout! Thus:
+Passhrases are in memory, even after timeout (only true for Strings)! Thus:
 
 Protects against: Attacker taking a misplaced smartphone, were the passphrase is still cached and no unlock screen is enabled -> signs/decrypts things
 
 Does not protect against: memory dumps
-
-#### Why not char[] instead of String?
-
-* Passphrase is already a ``CharSequence`` when retrieved from ``EditText``, thus it is already in memory as something different than ``char[]`` (``String extends CharSequence``)
-* Possible solution: http://stackoverflow.com/questions/10393951/getting-a-char-array-from-the-user-without-using-a-string
-* Complicates the implementation (pass ``byte[]`` in ``Parcelables`` instead of ``Strings``?)
-* No convincing attack scenario (see argument below)
-
-##### Attack scenario?
-> Some people believe that you have to overwrite the memory used to store the password once you no longer need it. This reduces the time window an attacker has to read the password from your system and completely ignores the fact that the attacker already needs enough access to hijack the JVM memory to do this. An attacker with that much access can catch your key events.
-
-(from http://stackoverflow.com/a/8881461)
-
-Attack scenario that is left:
-* Someone copies the memory of the device physically by accessing the RAM module.
-* ``char[]`` would prevent that theft when the passphrase is no longer cached (zeroed out ``char[]``). Strings would still be in memory
-* Still no protection against an attacker that copies the memory while the passphrase is cached (window of opportunity)
 
 ### Links
 * http://blog.sei.cmu.edu/post.cfm/secure-coding-for-the-android-platform
