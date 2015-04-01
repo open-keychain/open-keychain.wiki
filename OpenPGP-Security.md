@@ -18,7 +18,7 @@ Show warning on...
 * signatures with RSA 1024
 
 ## Version Header in ASCII Armor
-We don't include a version header in ASCII Armored OpenPGP packets as defined in http://tools.ietf.org/html/rfc4880#page-56
+We don't include a version header in ASCII Armored OpenPGP packets as defined in [RFC4880](http://tools.ietf.org/html/rfc4880#page-56).
 This is a privacy feature and prevents incidents like http://www.zeit.de/digital/datenschutz/2015-03/darknet-silk-road-korruption-dea-secret-service
 
 ## Key creation defaults
