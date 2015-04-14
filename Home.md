@@ -17,6 +17,7 @@ Note: Intent API and OpenPGP API are two different APIs. They should not be used
 * [[OpenPGP Security Choices|OpenPGP-Security]]
 * [[App Security|App-Security]]
 * [[Release Management|Release Management]]
+* [[OpenPGP RFCs and I-Ds|OpenPGP-Standards]]
 
 ## Internal Design Decisions
 * [[API|API-Design]]
