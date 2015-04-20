@@ -5,14 +5,17 @@
 * http://tools.ietf.org/html/rfc6637
 * http://tools.ietf.org/html/rfc6091
 
-
-### Drafts
+### Relevant Drafts
 * http://tools.ietf.org/html/draft-ietf-dane-openpgpkey-00
 * http://tools.ietf.org/html/draft-ietf-dane-openpgpkey-usage-00
 * http://tools.ietf.org/html/draft-moscaritolo-openpgp-literal-01
 * http://tools.ietf.org/html/draft-shaw-openpgp-hkp-00
-* http://tools.ietf.org/html/draft-brown-pgp-pfs-03
 * http://www.ietf.org/id/draft-koch-eddsa-for-openpgp-00.txt
+* http://datatracker.ietf.org/doc/draft-vb-openpgp-linked-ids/
+* http://datatracker.ietf.org/doc/draft-vb-openpgp-uri-attribute/
+
+### Drafts
+* http://tools.ietf.org/html/draft-brown-pgp-pfs-03
 * https://tools.ietf.org/html/draft-atkins-openpgp-device-certificates-02
 * https://tools.ietf.org/html/draft-bray-pgp-message-00
 
