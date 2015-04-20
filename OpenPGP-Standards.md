@@ -11,8 +11,8 @@
 * http://tools.ietf.org/html/draft-moscaritolo-openpgp-literal-01
 * http://tools.ietf.org/html/draft-shaw-openpgp-hkp-00
 * http://www.ietf.org/id/draft-koch-eddsa-for-openpgp-00.txt
-* http://datatracker.ietf.org/doc/draft-vb-openpgp-linked-ids/
-* http://datatracker.ietf.org/doc/draft-vb-openpgp-uri-attribute/
+* http://tools.ietf.org/html/draft-vb-openpgp-linked-ids-00
+* http://tools.ietf.org/html/draft-vb-openpgp-uri-attribute-00
 
 ### Drafts
 * http://tools.ietf.org/html/draft-brown-pgp-pfs-03
