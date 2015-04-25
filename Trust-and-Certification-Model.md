@@ -10,7 +10,7 @@
 | | subkey expired | | BUG in UI, API is right |
 | | subkey revoked | | BUG in UI, API is right |
 | | Insecure signature key crypto | no action currently | TODO: Show error for insecure crypto | 
-| dec | master key expired | nothing | TODO |
+| dec | master key expired | nothing | TODO: implement? |
 | | master key revoked | nothing | TODO: implement? |
 | | subkey key expired | nothing | TODO: implement? |
 | | subkey key revoked | nothing | TODO: implement? |
