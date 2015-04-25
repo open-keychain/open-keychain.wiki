@@ -1,9 +1,20 @@
+### Decrypt/Verify Cases
+
+| Case | Action | Explanation |
+|----- |----    |------ |
+| Master key expired | simple error | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
+| Master key revoked | hard error (overlay) | Secret key stolen, used on a compromised device |
+| Unknown master key | TODO | | 
+| Subkey expired | | |
+| Subkey revoked | | |
+| No encryption | shown on top | |
+| Insecure crypto | TODO | | 
+
 ### Key Confirmations
 
 see https://github.com/open-keychain/open-keychain/blob/development/OpenKeychain/src/main/res/raw/help_certification.html
 
 ### Trust
-* We use a simplified trust model: Exactly all certificates issued by a key for which the secret key is available are trusted.
 * We do not support "trust signatures" because they are rarely used and complex to implement.
 * There are currently no plans to switch to a more complex model (like ownertrust). 
 
