@@ -2,13 +2,18 @@
 
 | Case | Action | Explanation |
 |----- |----    |------ |
-| Master key expired | simple error | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
-| Master key revoked | hard error (overlay) | Secret key stolen, used on a compromised device |
-| Unknown master key | TODO | | 
-| Subkey expired | | |
-| Subkey revoked | | |
-| No encryption | shown on top | |
+| Signature master key expired | simple error | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
+| Signature master key revoked | hard error (overlay) | Secret key stolen, used on a compromised device |
+| Unknown signature master key | Currently: Lookup button | Maybe change to automatic download in most cases? | 
+| Signature subkey expired | | BUG in UI, API is right |
+| Signature subkey revoked | | BUG in UI, API is right |
+| No encryption | shown on top | Not a real error, maybe overlay? |
+| No signature | shown on top | Not a real error, maybe overlay? |
 | Insecure crypto | TODO | | 
+| Decryption master key expired | | TODO |
+| Decryption master key revoked | | TODO |
+| Decryption subkey key expired | | TODO |
+| Decryption subkey key revoked | | TODO |
 
 ### Key Confirmations
 
