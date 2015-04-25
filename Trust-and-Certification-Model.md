@@ -6,15 +6,15 @@
 | | No signature | shown on top | Not a real error, maybe overlay? |
 | sig | master key expired | simple error | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
 | | master key revoked | hard error (overlay) | Secret key stolen, used on a compromised device |
-| | Unknown master key | Currently: Lookup button | Maybe change to automatic download in most cases? | 
+| | Unknown master key | Lookup button | Maybe change to automatic download in most cases? | 
 | | subkey expired | | BUG in UI, API is right |
 | | subkey revoked | | BUG in UI, API is right |
-| | Insecure signature key crypto | TODO | | 
-| dec | master key expired | | TODO |
-| | master key revoked | | TODO |
-| | subkey key expired | | TODO |
-| | subkey key revoked | | TODO |
-| | Insecure dec key crypto | TODO | | 
+| | Insecure signature key crypto | no action currently | TODO: Show error for insecure crypto | 
+| dec | master key expired | nothing | TODO |
+| | master key revoked | nothing | TODO: implement? |
+| | subkey key expired | nothing | TODO: implement? |
+| | subkey key revoked | nothing | TODO: implement? |
+| | Insecure dec key crypto | nothing | TODO: implement? | 
 
 ### Key Confirmations
 
