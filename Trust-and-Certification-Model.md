@@ -2,7 +2,7 @@
 
 | verify/dec | Case | Action | Color | Explanation |
 |-----       |----- |----    |------ |------       |
-| verify | No signature | shown on top | red | Not a real error, maybe overlay? |
+| verify | No signature | shown on top | red | Not a real error, TODO: maybe overlay? |
 |  | master key expired | simple error | red | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
 | | master key revoked | hard error (overlay) | red | Secret key stolen, used on a compromised device |
 | | Unknown master key | Lookup button | red | Maybe change to automatic download in most cases? Currently red, because without a key it says nothing and can be at worst revoked/wrong sig, etc. | 
