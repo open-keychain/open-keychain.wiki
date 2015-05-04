@@ -10,15 +10,15 @@
 | | subkey revoked | - | red | see master key revoked |
 | | Insecure signature key crypto | not implemented | red | TODO: Show error for insecure crypto | 
 | | Invalid signature | - | red | attack | 
-| | Confirmed key | - | green | awesome | 
 | | Unconfirmed key | - | orange | not confirmed yet | 
+| | Confirmed key | - | green | awesome | 
 | dec | No encryption | shown on top | red | Not a real error, TODO: maybe overlay? |
-| | encrypted | - | green | awesome |
 | | master key expired | - | - | TODO: implement? |
 | | master key revoked | - | - | TODO: implement? |
 | | subkey key expired | - | - | TODO: implement? |
 | | subkey key revoked | - | - | TODO: implement? |
 | | Insecure dec key crypto | - | - | TODO: implement? | 
+| | encrypted | - | green | awesome |
 
 ### Key Confirmations
 
