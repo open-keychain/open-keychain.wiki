@@ -2,9 +2,9 @@
 
 | verify/dec | Case | Action | Color | Explanation |
 |-----       |----- |----    |------ |------       |
-| | No encryption | shown on top | red | Not a real error, maybe overlay? |
-| | No signature | shown on top | red | Not a real error, maybe overlay? |
-| verify | master key expired | simple error | red | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
+
+| verify | No signature | shown on top | red | Not a real error, maybe overlay? |
+|  | master key expired | simple error | red | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
 | | master key revoked | hard error (overlay) | red | Secret key stolen, used on a compromised device |
 | | Unknown master key | Lookup button | red | Maybe change to automatic download in most cases? Currently red, because without a key it says nothing and can be at worst revoked/wrong sig, etc. | 
 | | subkey expired | | red | see master key expired |
@@ -13,7 +13,8 @@
 | | Invalid signature | no action currently | red | attack | 
 | | Confirmed key | - | green | everything good | 
 | | Unconfirmed key | - | orange | not certified yet | 
-| dec | master key expired | nothing | - | TODO: implement? |
+| dec | No encryption | shown on top | red | Not a real error, maybe overlay? |
+| | master key expired | nothing | - | TODO: implement? |
 | | master key revoked | nothing | - | TODO: implement? |
 | | subkey key expired | nothing | - | TODO: implement? |
 | | subkey key revoked | nothing | - | TODO: implement? |
