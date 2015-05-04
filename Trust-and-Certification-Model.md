@@ -1,20 +1,20 @@
 ### Decrypt/Verify Cases
 
-| verify/dec | Case | Action | Explanation |
-|----- |----- |----    |------ |
-| | No encryption | shown on top | Not a real error, maybe overlay? |
-| | No signature | shown on top | Not a real error, maybe overlay? |
-| verify | master key expired | simple error | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
-| | master key revoked | hard error (overlay) | Secret key stolen, used on a compromised device |
-| | Unknown master key | Lookup button | Maybe change to automatic download in most cases? | 
-| | subkey expired | | BUG in UI, API is right |
-| | subkey revoked | | BUG in UI, API is right |
-| | Insecure signature key crypto | no action currently | TODO: Show error for insecure crypto | 
-| dec | master key expired | nothing | TODO: implement? |
-| | master key revoked | nothing | TODO: implement? |
-| | subkey key expired | nothing | TODO: implement? |
-| | subkey key revoked | nothing | TODO: implement? |
-| | Insecure dec key crypto | nothing | TODO: implement? | 
+| verify/dec | Case | Action | Color | Explanation |
+|-----       |----- |----    |------ |------       |
+| | No encryption | shown on top | red | Not a real error, maybe overlay? |
+| | No signature | shown on top | red | Not a real error, maybe overlay? |
+| verify | master key expired | simple error | red | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
+| | master key revoked | hard error (overlay) | red | Secret key stolen, used on a compromised device |
+| | Unknown master key | Lookup button | red | Maybe change to automatic download in most cases? | 
+| | subkey expired | | red | see master key expired |
+| | subkey revoked | | red | see master key revoked |
+| | Insecure signature key crypto | no action currently | red | TODO: Show error for insecure crypto | 
+| dec | master key expired | nothing | - | TODO: implement? |
+| | master key revoked | nothing | - | TODO: implement? |
+| | subkey key expired | nothing | - | TODO: implement? |
+| | subkey key revoked | nothing | - | TODO: implement? |
+| | Insecure dec key crypto | nothing | - TODO: implement? | 
 
 ### Key Confirmations
 
