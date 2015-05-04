@@ -14,7 +14,7 @@
 | | master key revoked | nothing | - | TODO: implement? |
 | | subkey key expired | nothing | - | TODO: implement? |
 | | subkey key revoked | nothing | - | TODO: implement? |
-| | Insecure dec key crypto | nothing | - TODO: implement? | 
+| | Insecure dec key crypto | nothing | - | TODO: implement? | 
 
 ### Key Confirmations
 
