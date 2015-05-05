@@ -12,7 +12,7 @@
 | | Invalid signature | - | red | attack | 
 | | Unconfirmed key | - | orange | not confirmed yet | 
 | | Confirmed key | - | green | awesome | 
-| dec | No encryption | shown on top | red | Not a real error, TODO: maybe overlay? |
+| dec | No encryption | shown on top | - | Not a real error, TODO: maybe overlay? |
 | | master key expired | - | - | TODO: implement? |
 | | master key revoked | - | - | TODO: implement? |
 | | subkey key expired | - | - | TODO: implement? |
