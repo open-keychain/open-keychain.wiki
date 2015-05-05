@@ -8,11 +8,11 @@
 | | Unknown master key | Lookup button | red | Maybe change to automatic download in most cases? Currently red, because without a key it says nothing and can be at worst revoked/wrong sig, etc. | 
 | | subkey expired | - | red | see master key expired |
 | | subkey revoked | - | red | see master key revoked |
-| | Insecure signature key crypto | - | red | TODO: implement! | 
+| | Insecure signature key crypto | - | - | TODO: implement! | 
 | | Invalid signature | - | red | attack | 
 | | Unconfirmed key | - | orange | not confirmed yet | 
 | | Confirmed key | - | green | awesome | 
-| dec | No encryption | shown on top | - | Not a real error, TODO: maybe overlay? |
+| dec | No encryption | shown on top | red | Not a real error, TODO: maybe overlay? |
 | | master key expired | - | - | TODO: implement? |
 | | master key revoked | - | - | TODO: implement? |
 | | subkey key expired | - | - | TODO: implement? |
