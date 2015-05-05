@@ -4,7 +4,7 @@ Information for users can be found on [http://www.openkeychain.org](http://www.o
 Note: Intent API and OpenPGP API are two different APIs. They should not be used together.
 
 * [[Intent API|Intent API]]
-* [[OpenPGP API|OpenPGP API]]
+* [[OpenPGP API|https://github.com/open-keychain/openpgp-api]]
 
 ## UI/UX
 * [[Icons and Colors|Icons and Colors]]
