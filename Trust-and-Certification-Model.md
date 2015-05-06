@@ -2,16 +2,16 @@
 
 | v/d | Case | Action | Color | Explanation |
 |---  |----- |----    |------ |------       |
-| verify | No signature | shown on top | red | Not a real error, TODO: maybe overlay? |
-|  | master key expired | simple error | red | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
+| verify | No signature | in Toolbar | red | Not a real error, TODO: maybe overlay? |
+|  | master key expired | in Toolbar | red | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
 | | master key revoked | overlay error | red | Secret key stolen, used on a compromised device |
-| | Unknown master key | Lookup button | red | Maybe change to automatic download in most cases? Currently red, because without a key it says nothing and can be at worst revoked/wrong sig, etc. | 
+| | Unknown master key | in Toolbar with Name and Lookup button | red | Maybe change to automatic download in most cases? Currently red, because without a key it says nothing and can be at worst revoked/wrong sig, etc. | 
 | | subkey expired | - | red | see master key expired |
 | | subkey revoked | - | red | see master key revoked |
 | | Insecure signature key crypto | - | - | TODO: implement! | 
 | | Invalid signature | overlay error | red | attack | 
 | | Unconfirmed key | - | orange | not confirmed yet | 
-| | Confirmed key | - | green | awesome | 
+| | Confirmed key | in Toolbar with name | green | awesome | 
 | dec | No encryption | shown on top | red | Not a real error, TODO: maybe overlay? |
 | | master key expired | - | - | TODO: implement? |
 | | master key revoked | - | - | TODO: implement? |
