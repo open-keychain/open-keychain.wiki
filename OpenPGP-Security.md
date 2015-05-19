@@ -128,3 +128,4 @@ Studies have shown that password meters can indeed encourage the selection of be
 * http://secushare.org/PGP
 * https://github.com/micahflee/trollwot
 * https://help.riseup.net/en/gpg-best-practices
+* http://erack.de/bookmarks/gnupg.html
