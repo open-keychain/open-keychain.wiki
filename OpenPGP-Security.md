@@ -127,3 +127,5 @@ Studies have shown that password meters can indeed encourage the selection of be
 * https://github.com/lachesis/scallion
 * http://blog.cryptographyengineering.com/2014/08/whats-matter-with-pgp.html (also https://news.ycombinator.com/item?id=8174143)
 * http://secushare.org/PGP
+* https://github.com/micahflee/trollwot
+* https://help.riseup.net/en/gpg-best-practices
