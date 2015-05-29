@@ -17,3 +17,8 @@ Just a collection of competitive apps.
 
 ## Other end-to-end email encryption tools
 * [tutanota](https://tutanota.com/de/) (https://news.ycombinator.com/item?id=9616743)
+
+## Upcoming? (or failed?)
+* [PEP Android app](http://pep-project.org)
+* https://lavaboom.com/
+* https://protonmail.ch/
