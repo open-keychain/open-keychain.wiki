@@ -7,7 +7,7 @@ Just a collection of competitive apps.
 * [OpenPGP Manager](https://play.google.com/store/apps/details?id=com.harpago.pgpmanager)
 
 ## Mail Apps with OpenPGP support
-* [squeaky mail}(https://play.google.com/store/apps/details?id=com.imaeses.squeaky) (for PGP KeyRing)
+* [squeaky mail](https://play.google.com/store/apps/details?id=com.imaeses.squeaky) (for PGP KeyRing)
 * [r2mail2](https://play.google.com/store/apps/details?id=at.rundquadrat.android.r2mail2)
 * [PGP Mail](https://play.google.com/store/apps/details?id=com.pgp.mail)
 * [secureemail](https://play.google.com/store/apps/details?id=com.edatech.secureemail)
