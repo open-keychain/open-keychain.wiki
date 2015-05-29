@@ -1,19 +1,19 @@
 Just a collection of competitive apps.
 
 ## OpenPGP key manager
-* https://play.google.com/store/apps/details?id=org.thialfihar.android.apg&hl=de
-* https://play.google.com/store/apps/details?id=info.guardianproject.gpg&hl=de
-* https://play.google.com/store/apps/details?id=com.imaeses.keyring&hl=de
-* https://play.google.com/store/apps/details?id=com.harpago.pgpmanager
+* [APG](https://play.google.com/store/apps/details?id=org.thialfihar.android.apg)
+* [GPG for Android](https://play.google.com/store/apps/details?id=info.guardianproject.gpg)
+* [PGP KeyRing](https://play.google.com/store/apps/details?id=com.imaeses.keyring)
+* [OpenPGP Manager](https://play.google.com/store/apps/details?id=com.harpago.pgpmanager)
 
 ## Mail Apps with OpenPGP support
-* https://play.google.com/store/apps/details?id=com.imaeses.squeaky (for PGP KeyRing)
-* https://play.google.com/store/apps/details?id=at.rundquadrat.android.r2mail2&hl=de
-* https://play.google.com/store/apps/details?id=com.pgp.mail&hl=de
-* https://play.google.com/store/apps/details?id=com.edatech.secureemail
-* https://play.google.com/store/apps/details?id=com.maildroid
-* https://play.google.com/store/apps/details?id=io.whiteout.WhiteoutMail&hl=de
-* https://play.google.com/store/apps/details?id=com.gimy.smail
+* [squeaky mail}(https://play.google.com/store/apps/details?id=com.imaeses.squeaky) (for PGP KeyRing)
+* [r2mail2](https://play.google.com/store/apps/details?id=at.rundquadrat.android.r2mail2)
+* [PGP Mail](https://play.google.com/store/apps/details?id=com.pgp.mail)
+* [secureemail](https://play.google.com/store/apps/details?id=com.edatech.secureemail)
+* [maildroid](https://play.google.com/store/apps/details?id=com.maildroid)
+* [Whiteout.io](https://play.google.com/store/apps/details?id=io.whiteout.WhiteoutMail)
+* [SMail - Secure Email](https://play.google.com/store/apps/details?id=com.gimy.smail)
 
 ## Other end-to-end email encryption tools
-* https://tutanota.com/de/
+* [tutanota](https://tutanota.com/de/) (https://news.ycombinator.com/item?id=9616743)
