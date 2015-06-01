@@ -18,6 +18,7 @@
 * http://tools.ietf.org/html/draft-brown-pgp-pfs-03
 * https://tools.ietf.org/html/draft-atkins-openpgp-device-certificates-02
 * https://tools.ietf.org/html/draft-bray-pgp-message-00
+* https://tools.ietf.org/html/draft-josefsson-openpgp-mailnews-header-07
 
 ### Other
 * http://datatracker.ietf.org/doc/search/?name=openpgp&rfcs=on&activedrafts=on&olddrafts=on&sort=
