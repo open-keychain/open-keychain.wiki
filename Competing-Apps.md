@@ -10,8 +10,8 @@ Just a collection of competitive apps.
 * [squeaky mail](https://play.google.com/store/apps/details?id=com.imaeses.squeaky) (for PGP KeyRing)
 * [r2mail2](https://play.google.com/store/apps/details?id=at.rundquadrat.android.r2mail2)
 * [PGP Mail](https://play.google.com/store/apps/details?id=com.pgp.mail)
-* [secureemail](https://play.google.com/store/apps/details?id=com.edatech.secureemail)
-* [maildroid](https://play.google.com/store/apps/details?id=com.maildroid)
+* [Secure Email](https://play.google.com/store/apps/details?id=com.edatech.secureemail)
+* [Maildroid](https://play.google.com/store/apps/details?id=com.maildroid)
 * [Whiteout.io](https://play.google.com/store/apps/details?id=io.whiteout.WhiteoutMail)
 * [SMail - Secure Email](https://play.google.com/store/apps/details?id=com.gimy.smail)
 
