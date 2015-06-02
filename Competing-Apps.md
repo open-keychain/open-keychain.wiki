@@ -1,10 +1,12 @@
 Just a collection of competitive apps.
 
 ## OpenPGP key manager
-* [APG](https://play.google.com/store/apps/details?id=org.thialfihar.android.apg)
-* [GPG for Android](https://play.google.com/store/apps/details?id=info.guardianproject.gpg)
-* [PGP KeyRing](https://play.google.com/store/apps/details?id=com.imaeses.keyring)
-* [OpenPGP Manager](https://play.google.com/store/apps/details?id=com.harpago.pgpmanager)
+| Name | License |
+|----  | -----
+| [APG](https://play.google.com/store/apps/details?id=org.thialfihar.android.apg) | GPLv3 |
+| [GPG for Android](https://play.google.com/store/apps/details?id=info.guardianproject.gpg) | GPL |
+| [PGP KeyRing](https://play.google.com/store/apps/details?id=com.imaeses.keyring) | closed |
+| [OpenPGP Manager](https://play.google.com/store/apps/details?id=com.harpago.pgpmanager) | closed  |
 
 ## Mail Apps with OpenPGP support
 * [squeaky mail](https://play.google.com/store/apps/details?id=com.imaeses.squeaky) (for PGP KeyRing)
