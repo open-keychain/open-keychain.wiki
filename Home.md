@@ -18,6 +18,7 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 * [[App Security|App-Security]]
 * [[Release Management|Release Management]]
 * [[OpenPGP RFCs and I-Ds|OpenPGP-Standards]]
+* [[Build Security|Build Security]]
 
 ## Internal Design Decisions
 * [[API|API-Design]]
