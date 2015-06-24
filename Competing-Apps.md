@@ -23,6 +23,7 @@ Just a collection of competitive apps.
 | Name | License |
 |----  | -----   |
 | [tutanota](https://tutanota.com/de/) (https://news.ycombinator.com/item?id=9616743) | GPLv3 |
+| [mynigma](https://mynigma.org/en/) | ? |
 
 ## Upcoming? (or failed?)
 | Name | License |
