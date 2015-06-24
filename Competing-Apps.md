@@ -22,8 +22,8 @@ Just a collection of competitive apps.
 ## Other end-to-end email encryption tools
 | Name | License |
 |----  | -----   |
-| [tutanota](https://tutanota.com/de/) (https://news.ycombinator.com/item?id=9616743) | GPLv3 |
-| [mynigma](https://mynigma.org/en/) | ? |
+| [Tutanota](https://tutanota.com/de/) (https://news.ycombinator.com/item?id=9616743) | GPLv3 |
+| [Mynigma](https://mynigma.org/en/) | ? |
 
 ## Upcoming? (or failed?)
 | Name | License |
