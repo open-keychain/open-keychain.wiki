@@ -29,5 +29,5 @@ Just a collection of competitive apps.
 | Name | License |
 |----  | -----   |
 | [PEP Android app](http://pep-project.org)  | |
-| https://lavaboom.com/ | |
+| https://lavaboom.com/ (PGP) | |
 | https://protonmail.ch/ | |
