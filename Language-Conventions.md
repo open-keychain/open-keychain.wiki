@@ -13,6 +13,7 @@ We try to provide a better terminology when we think that the traditional one is
 | Public/private key           | Key                         | Don't try to explain the concept of public key cryptography. People don't want to know it, it should work seamlessly |
 | Sign/Certify key             | Confirm key  | Key signing makes no sense without knowing public key crypto. Certify is more appropriate, but also difficult to understand. (Confirm in german: Schlüssel bestätigen) |
 | Cache password               | Remember password          | |
+| Keyserver                    | Cloud          | | The word keyserver is only used in OpenKeychain's preferences
 
 # Other languages
 Help us translating at [OpenKeychain on Transifex](https://www.transifex.com/projects/p/open-keychain/).
