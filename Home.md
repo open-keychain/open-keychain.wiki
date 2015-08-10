@@ -13,7 +13,6 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 * [[Alternative-Passphrase-Methods]]
 
 ## Security Model
-* [[Trust and Certification Model]]
 * [[OpenPGP Security Choices|OpenPGP-Security]]
 * [[App Security|App-Security]]
 * [[Release Management|Release Management]]
