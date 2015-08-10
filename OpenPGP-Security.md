@@ -122,7 +122,7 @@ Studies have shown that password meters can indeed encourage the selection of be
 | | Unknown master key | in Toolbar with Name and Lookup button | red | Maybe change to automatic download in most cases? Currently red, because without a key it says nothing and can be at worst revoked/wrong sig, etc. | 
 | | subkey expired | - | red | see master key expired |
 | | subkey revoked | - | red | see master key revoked |
-| | Insecure signature key crypto | - | - | TODO: implement! | 
+| | Insecure signature key crypto | - | red | insecure | 
 | | Invalid signature | overlay error | red | attack | 
 | | Unconfirmed key | - | orange | not confirmed yet | 
 | | Confirmed key | in Toolbar with name | green | awesome | 
@@ -131,7 +131,7 @@ Studies have shown that password meters can indeed encourage the selection of be
 | | master key revoked | - | - | TODO: implement? |
 | | subkey key expired | - | - | TODO: implement? |
 | | subkey key revoked | - | - | TODO: implement? |
-| | Insecure dec key crypto | - | - | TODO: implement? | 
+| | Insecure dec key crypto | - | red | insecure | 
 | | encrypted | - | green | awesome |
 
 ### Key Confirmations
