@@ -161,6 +161,8 @@ see https://github.com/open-keychain/open-keychain/blob/development/OpenKeychain
 * https://github.com/micahflee/trollwot
 * https://help.riseup.net/en/gpg-best-practices
 * http://erack.de/bookmarks/gnupg.html
+* https://medium.com/@nweaver/extra-unofficial-xkeyscore-guide-b8513600ad24
+* http://www.ssi.gouv.fr/uploads/2015/05/format-Oracles-on-OpenPGP.pdf
 
 ### RFCs
 * http://datatracker.ietf.org/wg/openpgp/charter/
