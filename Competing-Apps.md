@@ -31,3 +31,10 @@ Just a collection of competitive apps.
 | [PEP Android app](http://pep-project.org)  | |
 | https://lavaboom.com/ (PGP) | |
 | https://protonmail.ch/ | |
+
+## Other plaforms
+| Name | License |
+|----  | -----   |
+| [https://privacyapp.io/](https://privacyapp.io/)  | |
+| Enigmail | |
+
