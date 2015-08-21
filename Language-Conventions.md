@@ -24,8 +24,8 @@ Help us translating at [OpenKeychain on Transifex](https://www.transifex.com/pro
 # German
 Im Allgemeinen steht das Verb hier hinten und das Objekt vorne!
 
-Confirm key: Schlüssel bestätigen
-Remember password: Passwort merken
+* Confirm key: Schlüssel bestätigen
+* Remember password: Passwort merken
 
 ## OpenPGP terminology (not necessarily used)
 * "keyserver" not "key server", [HKP Draft](http://tools.ietf.org/html/draft-shaw-openpgp-hkp-00)
