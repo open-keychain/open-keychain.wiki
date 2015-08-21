@@ -27,7 +27,7 @@ Im Allgemeinen steht das Verb hier hinten und das Objekt vorne!
 | English                      | German | Comment |
 |-------                       |----                         |---      |
 | Confirm key                  | Schlüssel bestätigen                    |  |
-| Remember password            | Passwort merken             | "zwischengespeichert" würde implizieren, dass das Passwort gespeichert wird. Es wird aber nur im Speicher "gemerkt". Menschen ohne technische Ausbildung |
+| Remember password            | Passwort merken             | "zwischengespeichert" klingt für normale Menschen danach als würde es gespeichert werden. Es wird aber nur kurzzeitig "gemerkt"|
 
 
 ## OpenPGP terminology (not necessarily used)
