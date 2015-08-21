@@ -27,7 +27,8 @@ Im Allgemeinen steht das Verb hier hinten und das Objekt vorne!
 | English                      | German | Comment |
 |-------                       |----                         |---      |
 | Confirm key                  | Schlüssel bestätigen                    |  |
-| Remember password            | Passwort merken             | "zwischengespeichert" klingt für normale Menschen danach als würde es gespeichert werden. Es wird aber nur kurzzeitig "gemerkt"|
+| Remember password            | Passwort merken             | "zwischengespeichert" klingt für normale Menschen danach als würde es gespeichert werden. Es wird aber nur kurzzeitig "gemerkt" |
+| verify                       | verifizieren             | Wir haben über "überprüfen" nachgedacht, aber in diesem Kontext ist mir das zu lasch. "überprüfen" beinhaltet für mich nicht, dass überprüft wird wer der Author der Nachricht ist, "verifizieren" schon eher. |
 
 
 ## OpenPGP terminology (not necessarily used)
