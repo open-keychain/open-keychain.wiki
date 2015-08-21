@@ -26,12 +26,9 @@ Im Allgemeinen steht das Verb hier hinten und das Objekt vorne!
 
 | English                      | German | Comment |
 |-------                       |----                         |---      |
-| Confirm key                  | Identity                    |  |
+| Confirm key                  | Schlüssel bestätigen                    |  |
 | Remember password            | Passwort merken             | "zwischengespeichert" würde implizieren, dass das Passwort gespeichert wird. Es wird aber nur im Speicher "gemerkt". Menschen ohne technische Ausbildung |
 
-
-* Confirm key: Schlüssel bestätigen
-* Remember password: Passwort merken 
 
 ## OpenPGP terminology (not necessarily used)
 * "keyserver" not "key server", [HKP Draft](http://tools.ietf.org/html/draft-shaw-openpgp-hkp-00)
