@@ -41,7 +41,7 @@ Im Allgemeinen steht das Verb hier hinten und das Objekt vorne!
 
 ## strings.xml
 * Always surround with quotes to prevent escaping problems: ``<string name="test">"text"</string>``
-* When using ``<`` or ``>`` use CDATA: ``<string name="user_id_none"><![CDATA[<none>]]></string>``
+* Dont use ``&lt;``, ``&gt;``, ``<``, or ``>`` directly! Use CDATA: ``<string name="user_id_none"><![CDATA[<none>]]></string>``
 
 ## Transifex
 * Fresh pull with ``tx pull -af``
