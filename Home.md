@@ -27,6 +27,7 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 * [[Notes on 3 way OpenKeyChain Yubikey Keybase integration|Notes-on-3-way-integration:-OpenKeychain---Yubikey---Keybase]]
 * [[Outward facing description]]
 * [[Competing Apps|Competing Apps]]
+* [[Supported/Unsupported NFC devices|NFC devices]]
 
 ## Projects
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
