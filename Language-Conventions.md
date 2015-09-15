@@ -48,7 +48,7 @@ Im Allgemeinen steht das Verb hier hinten und das Objekt vorne!
 * Problems with tags: https://github.com/open-keychain/open-keychain/issues/1128
 
 ## Other notes
-* certain language codes sometimes have different names in Android, so there should be identical copies for each of these language locales:
+* certain language codes [sometimes](https://stackoverflow.com/questions/5074769/cyanogenmod-translate-a-project/8470980#8470980) have different names in Android, so there should be identical copies for each of these language locales:
   * he and iw
   * id and in
   * yi and ji
