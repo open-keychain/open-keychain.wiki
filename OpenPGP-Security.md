@@ -7,7 +7,9 @@
 
 ## Keyserver Security
 * All pre-configured keyservers use HKPS
-* The default keyserver is hkps://hkps.pool.sks-keyservers.net using a pinned certificate (can be found in assets)
+* The default keyserver is hkps://hkps.pool.sks-keyservers.net
+* List of trusted keyservers is: hkps://hkps.pool.sks-keyservers.net, hkps://pgp.mit.edu
+* "Trusted keyserver" means that we ship with a pinned certificate
 * When updating a key from a keyserver, the fingerprint of the downloaded key is checked to match the fingerprint of the existing key
 
 ## Version Header in ASCII Armor
