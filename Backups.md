@@ -4,4 +4,4 @@ In OpenKeychain, backups are encrypted using:
 * Possible combinations are: 26^24 = 2^112.8
 * The backup file is ASCII armored and a special header is added: ``BackupVersion: 1``
 * OpenKeychain detects the header and shows an improved UI for input of the Backup Code
-* The header does not automate anything, it poses no security threat.
+* The header does not automate anything, it poses no additional security threat.
