@@ -1,3 +1,6 @@
+Audit can be downloaded at https://cure53.de/pentest-report_openkeychain.pdf
+
+
 ## Identified Vulnerabilities
 ### OKC-01-001 Private Keys can be imported from Keyserver (Medium)
 FIXED IN
