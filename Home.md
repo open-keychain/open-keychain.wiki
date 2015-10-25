@@ -1,4 +1,4 @@
-Information for users can be found on [http://www.openkeychain.org](http://www.openkeychain.org).
+Information for users can be found on [https://www.openkeychain.org](https://www.openkeychain.org).
 
 ## API
 Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should not be used together.
