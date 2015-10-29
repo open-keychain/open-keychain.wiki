@@ -1,6 +1,6 @@
 The Security Audit can be downloaded at https://cure53.de/pentest-report_openkeychain.pdf
 
-All identified vulnerabilities has been discussed with cure53 and fixed in OpenKeychain 3.6. Only OKC-01-006 has not been fixed because it is not in our threat model. We will work on two Miscellaneous Issues (not vulnerabilities!) for a future version of OpenKeychain.
+All identified vulnerabilities has been discussed with cure53 and fixed in OpenKeychain 3.6. Only OKC-01-006 has not been fixed because it is not in our threat model. We will work on two Miscellaneous Issues (not vulnerabilities) for a future version of OpenKeychain.
 
 ## Identified Vulnerabilities
 ### OKC-01-001 Private Keys can be imported from Keyserver (Medium)
