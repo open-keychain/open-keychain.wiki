@@ -47,7 +47,7 @@ Im Allgemeinen steht das Verb hier hinten und das Objekt vorne!
 * Fresh pull with ``tx pull -af``
 * Problems with tags: https://github.com/open-keychain/open-keychain/issues/1128
 
-## 
+## Language Considerations
 * On Transifex, please do not subdivide languages into regions, e.g. don't specify Italian (Italy), instead please only specify Italian. Exception
 * Exceptions:
   * "zh": there should never be a zh only locale, only zh with a country, i.e. zh_CN, zh_TW, etc. ( See http://stackoverflow.com/q/7459367 and http://stackoverflow.com/q/4189875 )
