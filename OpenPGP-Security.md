@@ -194,7 +194,7 @@ see https://github.com/open-keychain/open-keychain/blob/master/OpenKeychain/src/
 * https://tools.ietf.org/html/draft-josefsson-openpgp-mailnews-header-07
 
 ### Whiteout
-* https://github.com/whiteout-io/mail-html5/wiki/Secure-OpenPGP-Key-Pair-Synchronization-via-IMAP
+* https://github.com/whiteout-io/mail-html5/wiki/Secure-OpenPGP-Key-Pair-Synchronization-via-IMAP (backup here: [[Secure OpenPGP Key Pair Synchronization via IMAP|Secure OpenPGP Key Pair Synchronization via IMAP]])
 
 ### Other
 * http://datatracker.ietf.org/doc/search/?name=openpgp&rfcs=on&activedrafts=on&olddrafts=on&sort=
