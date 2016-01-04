@@ -64,7 +64,7 @@ In about 99% of all use cases there are better photos to be found in Android's c
 ## Key IDs aren't displayed
 * Short key IDs (last 32 bits of the key's fingerprint) are trivially to replicate via a [preimage attack](https://en.wikipedia.org/wiki/Preimage_attack).
 * Two equal long key IDs can be generated using a [collision attack](https://en.wikipedia.org/wiki/Collision_resistance)
-* Examples can be found at See https://github.com/coruus/cooperpair
+* Examples can be found at https://github.com/coruus/cooperpair
 
 We want two things from a key management framework: unforgability, and human-intelligible handles. Key IDs fail at both.
 
