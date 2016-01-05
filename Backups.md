@@ -12,6 +12,8 @@ This is work in progress...
 
 * change to chunking of 4 characters
 
+Example: ``TWNK-KDEY-MTWT-EVGS-DRDB-KVTW``
+
 
 ## Design decisions
 
