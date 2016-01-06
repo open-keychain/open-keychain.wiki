@@ -20,7 +20,7 @@ This is work in progress...
 ## Saved as a file
 * When saving backups as a file ASCII armor MUST be used and a special header MUST be added: ``BackupVersion: 2``
 * This way implementations can check if it is a backup and a special dialog for entering backup codes can be shown instead of a dialog with single text fields for entering passwords.
-* The header does not automate anything, it poses no additional security threat.
+* The header does MUST NOT automate anything, it should only have an impact on the UI.
 
 ## Saved in other storages
 * When saving in other storages, such as private XMPP storages, ASCII armor is not required. Thus, the ASCII armor header can not be used. To show a special dialog, the implementation must know that the file came from a special storage and is a backup
