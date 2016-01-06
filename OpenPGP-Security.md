@@ -119,6 +119,8 @@ Studies have shown that password meters can indeed encourage the selection of be
   * "Does my password go up to eleven?: the impact of password meters on password selection"
   * https://blogs.dropbox.com/tech/2012/04/zxcvbn-realistic-password-strength-estimation/
 
+Also interesting: [Carnegie-Mellon’s 2011 study](http://cups.cs.cmu.edu/rshay/pubs/passwords_and_people2011.pdf) concluded that length was the only thing that really influences password strength.
+
 ### Decrypt/Verify Cases
 
 | v/d | Case | What/Where | Color | Explanation |
