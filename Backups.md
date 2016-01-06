@@ -18,7 +18,7 @@ This is work in progress...
 * The encryption algorithm is one of the standardized OpenPGP symmetric algorithms (in case of OpenKeychain: AES-256)
 
 ## Saved as a file
-* When saving backups as a file ASCII armor MUST be used and a special header MUST be added: ``BackupVersion: 2``
+* When saving backups as a file, ASCII armor MUST be used and a special ASCII armor header MUST be added: ``BackupVersion: 2``
 * This way implementations can check if it is a backup and a special dialog for entering backup codes can be shown instead of a dialog with single text fields for entering passwords.
 * The header does MUST NOT automate anything, it should only have an impact on the UI.
 
