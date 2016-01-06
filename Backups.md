@@ -28,7 +28,7 @@ This is work in progress...
 
 ## Design decisions
 * Dashes are included to ease decryption using OpenPGP implementations that don't offer special dialogs for entering backup codes and only support single text fields for entering passwords.
-* Security level: Possible combinations are 26^24 = 2^112.8. This is enough to be protected against offline brute force attacks.
+* Security level: Possible combinations are 26^24 = 2^112.8. This is enough to be protected against offline brute force attacks. You can get a rough estimate using https://www.grc.com/haystack.htm .
 * Using only upper case letters, no lower case letters and no numbers
   * Using mixed upper and lower case makes it much more difficult to recall the characters from short term memory. Consider someone reading them aloud, it is required to say for every letter if it's upper or lower case. Memorizing things in short term memory works similar to reading something aloud, which makes the mixed upper/lower case backup codes double as difficult to remember than upper-case-only backup codes.
   * Numbers would increase the alphabet by only 10 characters, the length of the backup code would be only 2 characters shorter to achieve the same security.
