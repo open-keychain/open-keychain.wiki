@@ -22,7 +22,6 @@ Example: ``TWNK-KDEY-MTWT-EVGS-DRDB-KVTW``
   * Numbers would increase the alphabet by only 10 characters, the length of the backup code would be only 2 characters shorter to achieve the same security.
   * If numbers would be included, we should use lowercase to allow better differentiation between lower and upper case. Because we don't include them we could stay with uppercase letters.
   * They look like serial numbers, like they were used for Windows, when using upper case only. Many people know serial numbers and are thus comfortable with using these.
-* Possible combinations are: 26^24 = 2^112.8
 * Dividing into 4-character chunks
   * The following studies are great background, why chunking into 4 characters makes most sense, especially the last publication:
     * 1986, Richard Schweickert, Brian Boruff: Short-Term Memory Capacity: Magic Number or Magic Spell?
@@ -33,3 +32,5 @@ Example: ``TWNK-KDEY-MTWT-EVGS-DRDB-KVTW``
   * I haven't found studies targetting this special use case in computer science, but some target similar ones, but only considering long term memory:
     * [2015, Jun Ho Huh et al.: On the Memorability of System-generated PINs: Can Chunking Help?](http://lersse-dl.ece.ubc.ca/record/304/files/soups2015-final110.pdf)
     * [2006, Deborah S. Carstens, Linda C. Malone, Pamela McCauley-Bell: Applying Chunking Theory in Organizational Password Guidelines](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.97.2782&rep=rep1&type=pdf)
+* Security level: Possible combinations are 26^24 = 2^112.8. This is enough to be protected against offline brute force attacks.
+* The generated backup code is used directly for encrypting an OpenPGP message (more precisely: It is used for the [Symmetric-Key Encrypted Session Key Packet](http://tools.ietf.org/html/rfc4880#section-5.3)). The whole backup code, e.g., ``TWNK-KDEY-MTWT-EVGS-DRDB-KVTW`` (including the dashes), is used as a symmetric-key. Dashes are included to ease decryption using OpenPGP implementations that don't offer special dialogs for entering backup codes and only support single text fields for entering passwords.
