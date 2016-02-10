@@ -1,7 +1,7 @@
 This page deals with security choices related to the app in relation to the Android OS. Keep in mind that these decision are not set in stone, they are temporary decisions in an ongoing design process.
 
 ### Backup
-* ``AndroidManifest.xml`` has ``android:allowBackup="false"``.  
+* ``AndroidManifest.xml`` has ``android:allowBackup="false"`` and ``android:fullBackupContent="false"``.  
 From ``./lint --show AllowBackup``:   
 > This may have security consequences for an application. adb backup allows users who have enabled USB debugging to copy application data off of the device. Once backed up, all application data can be read by the user. adb restore allows creation of application data from a source specified by the user. Following a restore, applications should not assume that the data, file permissions, and directory permissions were created by the application itself.
 
