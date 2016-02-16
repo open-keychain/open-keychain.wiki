@@ -1,3 +1,6 @@
+the information on this page is outdated
+==
+
 We start with the basic key listing, it’s got a new tab ”Trust this key?”  Of course it could be just another action under Actions, not sure which is better.
 
 ![](http://www.tbray.org/tmp/okc-kb-ux/Screenshot_2014-10-23-15-49-22.png)
