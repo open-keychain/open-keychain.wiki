@@ -63,21 +63,6 @@ Remember: we want you to succeed and we'd like you to stick around.
 
 **Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
-## Detached Signatures
-**Brief explanation:**
-
-**Expected results:** 
-
-**Priority:** 
-
-**Knowledge Prerequisite:** Java programming
-
-**Skill level:** medium
-
-**Mentor:** Vincent Breitmoser / Adithya Philip
-
-**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
-
 
 ## Improved Key Discovery 
 **Brief explanation:** (mail address -> key, e.g. via dns)
@@ -127,22 +112,6 @@ Remember: we want you to succeed and we'd like you to stick around.
 **Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
 
-## UI test suite
-**Brief explanation:**
-
-**Expected results:** 
-
-**Priority:** 
-
-**Knowledge Prerequisite:** Java programming
-
-**Skill level:** medium
-
-**Mentor:** Vincent Breitmoser / Adithya Philip
-
-**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
-
-
 ## Improved Key Search UI
 **Brief explanation:**
 
@@ -159,7 +128,41 @@ Remember: we want you to succeed and we'd like you to stick around.
 **Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
 
 
+# Smaller Ideas
+
 ## Improved Yubikey Import
+**Brief explanation:**
+
+**Expected results:** 
+
+**Priority:** 
+
+**Knowledge Prerequisite:** Java programming
+
+**Skill level:** medium
+
+**Mentor:** Vincent Breitmoser / Adithya Philip
+
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
+
+
+## Detached Signatures
+**Brief explanation:**
+
+**Expected results:** 
+
+**Priority:** 
+
+**Knowledge Prerequisite:** Java programming
+
+**Skill level:** medium
+
+**Mentor:** Vincent Breitmoser / Adithya Philip
+
+**Contact:** [Mailinglist](http://groups.google.com/d/forum/openpgp-keychain-dev) or over XMPP (Jabber-ID: dominik@dominikschuermann.de)
+
+
+## UI Integration Tests
 **Brief explanation:**
 
 **Expected results:** 
