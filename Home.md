@@ -34,3 +34,4 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
 * [[Google Summer of Code 2015|Google Summer of Code 2015]]
 * [[cure53 Security Audit 2015|cure53 Security Audit 2015]]
+* [[Google Summer of Code 2016|Google Summer of Code 2016]]
