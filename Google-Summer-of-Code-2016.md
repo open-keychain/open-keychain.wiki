@@ -1,3 +1,5 @@
+![GSoC 2016](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC2016Logo.jpg)
+
 This is a page showing all proposed ideas for our application for the [Google Summer of Code 2016](https://summerofcode.withgoogle.com/).
 
 # About OpenKeychain
