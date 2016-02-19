@@ -74,11 +74,10 @@ discovery via DANE.
 
 **Skill level:** medium-high
 
-**Mentor:** Vincent Breitmoser / Adithya Philip
+**Mentor:** Adithya Philip
 
 **Contact:** [Mailinglist](https://lists.riseup.net/www/subscribe/openkeychain)
-or on IRC (Valodim in [#openkeychain at
-irc.freenode.net](https://kiwiirc.com/client/irc.freenode.net/openkeychain))
+or over XMPP (Jabber-ID: aaphilip@jappix.com)
 
 
 ## Move from Passwords to App Lock Mechanism
@@ -131,11 +130,10 @@ sync with keyservers, and relevant behavior based on that preference.
 
 **Skill level:** medium
 
-**Mentor:** Vincent Breitmoser / Adithya Philip
+**Mentor:** Adithya Philip
 
 **Contact:** [Mailinglist](https://lists.riseup.net/www/subscribe/openkeychain)
-or on IRC (Valodim in [#openkeychain at
-irc.freenode.net](https://kiwiirc.com/client/irc.freenode.net/openkeychain))
+or over XMPP (Jabber-ID: aaphilip@jappix.com)
 
 
 ## TOFU Trust Model
