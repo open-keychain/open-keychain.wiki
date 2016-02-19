@@ -102,7 +102,7 @@ Lock" one, keys are re-encrypted during import
 
 **Skill level:** medium
 
-**Mentor:** Vincent Breitmoser / Adithya Philip
+**Mentor:** Vincent Breitmoser
 
 **Contact:** [Mailinglist](https://lists.riseup.net/www/subscribe/openkeychain)
 or on IRC (Valodim in [#openkeychain at
