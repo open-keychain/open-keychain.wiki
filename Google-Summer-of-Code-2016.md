@@ -34,7 +34,7 @@ To make it easier for you to get started, we picked some (hopefully) easy issues
 1. Have one patch accepted in OpenKeychain (see "one patch" rule)
 2. Lookout for interesting ideas on this page and choose multiple according to the time you expect to work on them. You can also propose your own ideas
 3. Tell us about your plans on the mailinglist
-4. [Apply officially on the Google Summer of Code page](https://summerofcode.withgoogle.com/org-signup/) (**Registration opens on March 14th 2016**)
+4. [Apply officially on the Google Summer of Code page](https://summerofcode.withgoogle.com/) (**Registration opens on March 14th 2016**)
 
 # Evaluation 
 GSoC has two formal evaluation points, at the mid-term and at the end. These evaluations determine if you receive the stipend from Google. In order to receive a pass for the evaluations you will need to show adequate progress toward your project's goals. We have a number of mechanisms to help you meet your goals and get in touch with us and other developers:
