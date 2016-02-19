@@ -74,7 +74,7 @@ discovery via DANE.
 
 **Skill level:** medium-high
 
-**Mentor:** Adithya Philip
+**Mentor:** Adithya Abraham Philip
 
 **Contact:** [Mailinglist](https://lists.riseup.net/www/subscribe/openkeychain)
 or over XMPP (Jabber-ID: aaphilip@jappix.com)
@@ -130,7 +130,7 @@ sync with keyservers, and relevant behavior based on that preference.
 
 **Skill level:** medium
 
-**Mentor:** Adithya Philip
+**Mentor:** Adithya Abraham Philip
 
 **Contact:** [Mailinglist](https://lists.riseup.net/www/subscribe/openkeychain)
 or over XMPP (Jabber-ID: aaphilip@jappix.com)
@@ -301,8 +301,7 @@ time while working on another task.
 
 **Skill level:** low
 
-**Mentor:** Vincent Breitmoser
+**Mentor:** Adithya Abraham Philip
 
 **Contact:** [Mailinglist](https://lists.riseup.net/www/subscribe/openkeychain)
-or on IRC (Valodim in [#openkeychain at
-irc.freenode.net](https://kiwiirc.com/client/irc.freenode.net/openkeychain))
+or over XMPP (Jabber-ID: aaphilip@jappix.com)
