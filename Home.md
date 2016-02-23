@@ -24,9 +24,6 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 * [[Database|Database-Design]]
 
 ## Other
-* [[Keybase proof ux]]
-* [[Notes on 3 way OpenKeyChain Yubikey Keybase integration|Notes-on-3-way-integration:-OpenKeychain---Yubikey---Keybase]]
-* [[Outward facing description]]
 * [[Competing Apps|Competing Apps]]
 * [[Supported/Unsupported NFC devices|NFC devices]]
 
