@@ -1,7 +1,7 @@
 ### Check before release
 * Increase API version?
-* Changelog updated? (update on transifex and pull again from transifex to update other languages)
-
+* Changelog updated?
+* Upload new changelog to transifex and do ``tx -af`` locally again update all languages
 
 ### F-Droid
 
