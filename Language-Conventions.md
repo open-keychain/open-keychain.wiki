@@ -39,6 +39,7 @@ We try to provide a better terminology when we think that the traditional one is
 | Sign/Certify key             | Confirm key  | Key signing makes no sense without knowing public key crypto. Certify is more appropriate, but also difficult to understand. |
 | Cache password               | Remember password          | Cache is technical language |
 | Keyserver                    | Cloud          | The word keyserver is only used in OpenKeychain's preferences |
+| Smartcard                    | Security Token          | Smartcard does not fit for YubiKeys |
 
 # German terminology
 Im Allgemeinen steht das Verb hier hinten und das Objekt vorne!
