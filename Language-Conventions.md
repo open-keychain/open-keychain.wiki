@@ -1,5 +1,5 @@
 Help us translating at [OpenKeychain on Transifex](https://www.transifex.com/projects/p/open-keychain/).  
-Translations are managed and coordinated by [Localization Lab](http://www.localizationlab.org/).
+Translations are managed and coordinated by the [Localization Lab](http://www.localizationlab.org/).
 
 ## Respect the following...
 * Sometimes the translations of Enigmail can help: http://sourceforge.net/p/enigmail/source/ci/master/tree/lang/
