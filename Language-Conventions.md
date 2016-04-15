@@ -1,4 +1,4 @@
-Help us translating at [OpenKeychain on Transifex](https://www.transifex.com/projects/p/open-keychain/).
+Help us translating at [OpenKeychain on Transifex](https://www.transifex.com/projects/p/open-keychain/).  
 Translations are managed and coordinated by [Localization Lab](http://www.localizationlab.org/).
 
 ## Respect the following...
