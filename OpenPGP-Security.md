@@ -18,7 +18,7 @@ This is a privacy feature and prevents incidents like http://www.zeit.de/digital
 
 ## Key creation defaults
 * Similar to [Debian suggestions](https://wiki.debian.org/Subkeys)
-* 3 RSA 4096 bit keys:
+* 3 RSA 3072 bit keys:
   * master key: certify flag
   * subkey 1: sign flag
   * subkey 2: encrypt flag
