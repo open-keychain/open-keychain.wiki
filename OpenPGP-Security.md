@@ -186,6 +186,7 @@ see https://github.com/open-keychain/open-keychain/blob/master/OpenKeychain/src/
 * http://www.ietf.org/id/draft-koch-eddsa-for-openpgp-00.txt
 * http://tools.ietf.org/html/draft-vb-openpgp-linked-ids-00
 * http://tools.ietf.org/html/draft-vb-openpgp-uri-attribute-00
+* https://tools.ietf.org/html/draft-ford-openpgp-format-00
 
 ### Drafts
 * http://tools.ietf.org/html/draft-brown-pgp-pfs-03
