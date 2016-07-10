@@ -1,6 +1,6 @@
 Warning: This does not discuss trust, only key discovery!
 
-# Opportunistic Key Exchange
+# Opportunistic Key Discovery
   * A: Send normal email with header ``OpenPGP: preference=signencrypt``
   * B: Receiver's normal response email is signed and contains the key as attachment
   * A: Email is received, key is automatically imported and signature verified. Check that key corresponds to sig?
