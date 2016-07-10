@@ -11,5 +11,5 @@ This does not discuss trust, only key discovery!
 
 
 TODOs:
-* enable header ``OpenPGP: preference=signencrypt`` in all email clients
-* into bug tracker of Enigmail, KMail, etc
+* Enable header ``OpenPGP: preference=signencrypt`` in all email clients
+* Put into bug tracker of Enigmail, KMail, etc
