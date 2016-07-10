@@ -1,8 +1,8 @@
 Opportunistic Key Exchange
 
-A: Send normal email with header "OpenPGP: preference=signencrypt"
-B: Receiver's normal response mail is signed and contains the key as attachment
-A: 3rd email is encrypted+signed in this exchange
+  * A: Send normal email with header "OpenPGP: preference=signencrypt"
+  * B: Receiver's normal response mail is signed and contains the key as attachment
+  * A: 3rd email is encrypted+signed in this exchange
 
 [The "OpenPGP" mail and news header field](https://tools.ietf.org/html/draft-josefsson-openpgp-mailnews-header-07)
 
