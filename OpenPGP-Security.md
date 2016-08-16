@@ -14,7 +14,9 @@
 
 ## Version Header in ASCII Armor
 We don't include a version header in ASCII Armored OpenPGP packets as defined in [RFC4880](http://tools.ietf.org/html/rfc4880#page-56).
-This is a privacy feature and prevents incidents like http://www.zeit.de/digital/datenschutz/2015-03/darknet-silk-road-korruption-dea-secret-service
+This is a privacy feature and prevents incidents like
+* http://www.zeit.de/digital/datenschutz/2015-03/darknet-silk-road-korruption-dea-secret-service
+* http://www.networkworld.com/article/2904395/microsoft-subnet/mistakes-that-betrayed-anonymity-of-former-dea-agent-and-silk-road-investigator.html
 
 ## Key creation defaults
 * Similar to [Debian suggestions](https://wiki.debian.org/Subkeys)
