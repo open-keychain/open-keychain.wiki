@@ -27,6 +27,7 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 * [[Competing Apps|Competing Apps]]
 * [[Supported/Unsupported NFC devices|NFC devices]]
 * [[Keyserver-less OpenPGP]]
+* [[Test URLs]]
 
 ## Projects
 * [[Google Summer of Code 2014|Google Summer of Code 2014]]
