@@ -10,3 +10,6 @@
 ### Facebook
 * https://www.facebook.com/adithya.abraham/publickey/download
 * https://www.facebook.com/steve.weis/publickey/download
+
+### openpgp4fpr
+* openpgp4fpr:73EE2314F65FA92EC2390D3A718C070100012282
