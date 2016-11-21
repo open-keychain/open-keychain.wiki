@@ -1,8 +1,11 @@
-### Keyserver
+### Keyserver Direct Key Download
 * https://pgp.mit.edu/pks/lookup?op=get&search=0x73EE2314F65FA92EC2390D3A718C070100012282
 * https://pgp.mit.edu/pks/lookup?op=get&search=0x718C070100012282
 * https://pgp.mit.edu/pks/lookup?op=get&search=0x00012282
 * https://hkps.pool.sks-keyservers.net/pks/lookup?op=get&search=0x73EE2314F65FA92EC2390D3A718C070100012282
+
+### Keyserver Search
+https://pgp.mit.edu/pks/lookup?op=search&search=dominik%20sch%C3%BCrmann
 
 ### Facebook
 * https://www.facebook.com/adithya.abraham/publickey/download
