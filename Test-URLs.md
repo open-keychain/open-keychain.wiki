@@ -6,7 +6,7 @@
 
 ### Keyserver Search
 * https://pgp.mit.edu/pks/lookup?op=index&search=dominik+sch%C3%BCrmann
-* https://pgp.mit.edu/pks/lookup?op=index&search
+* https://pgp.mit.edu/pks/lookup?op=index
 
 ### Facebook
 * https://www.facebook.com/adithya.abraham/publickey/download
