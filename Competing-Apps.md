@@ -18,6 +18,8 @@ Just a collection of competitive apps.
 | [Maildroid](https://play.google.com/store/apps/details?id=com.maildroid) | closed |
 | [Whiteout.io](https://play.google.com/store/apps/details?id=io.whiteout.WhiteoutMail) | MIT, [Github](https://github.com/whiteout-io) |
 | [SMail - Secure Email](https://play.google.com/store/apps/details?id=com.gimy.smail) | closed |
+| [Trustera](https://play.google.com/store/apps/details?id=com.trusteracorp.androidmail) | closed |
+
 
 ## Other end-to-end email encryption tools
 | Name | License |
