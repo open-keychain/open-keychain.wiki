@@ -172,6 +172,7 @@ see https://github.com/open-keychain/open-keychain/blob/master/OpenKeychain/src/
 * http://erack.de/bookmarks/gnupg.html
 * https://medium.com/@nweaver/extra-unofficial-xkeyscore-guide-b8513600ad24
 * http://www.ssi.gouv.fr/uploads/2015/05/format-Oracles-on-OpenPGP.pdf
+* https://blog.filippo.io/giving-up-on-long-term-pgp/
 
 ### RFCs
 * http://datatracker.ietf.org/wg/openpgp/charter/
