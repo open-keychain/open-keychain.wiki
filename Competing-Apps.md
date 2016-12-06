@@ -19,7 +19,7 @@ Just a collection of competitive apps.
 | [Whiteout.io](https://play.google.com/store/apps/details?id=io.whiteout.WhiteoutMail) | MIT, [Github](https://github.com/whiteout-io) |
 | [SMail - Secure Email](https://play.google.com/store/apps/details?id=com.gimy.smail) | closed |
 | [Trustera](https://play.google.com/store/apps/details?id=com.trusteracorp.androidmail) | closed |
-
+| [PEP Android app](http://pep-project.org)  | GPL |
 
 ## Other end-to-end email encryption tools
 | Name | License |
@@ -30,7 +30,6 @@ Just a collection of competitive apps.
 ## Upcoming? (or failed?)
 | Name | License |
 |----  | -----   |
-| [PEP Android app](http://pep-project.org)  | |
 | https://lavaboom.com/ (PGP) | |
 | https://protonmail.ch/ | |
 
