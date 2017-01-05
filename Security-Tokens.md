@@ -1,7 +1,7 @@
 ## OpenPGP applets for Java Cards
-* https://github.com/ANSSI-FR/SmartPGP
-* https://github.com/Yubico/ykneo-openpgp
-* https://github.com/FluffyKaon/OpenPGP-Card
+* https://github.com/ANSSI-FR/SmartPGP (OpenPGP card spec v3)
+* https://github.com/Yubico/ykneo-openpgp (OpenPGP card spec v2)
+* https://github.com/FluffyKaon/OpenPGP-Card (not completely following spec)
 
 ## Other Implementations
 * http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git
