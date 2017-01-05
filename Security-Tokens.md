@@ -10,3 +10,5 @@
 | Token | Applet | NFC | USB | put key | reset | key gen on-card (NFC) |
 |------|------|------|------|------|------|------|
 | Fidesmo | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) | yes | no | yes | yes | ? |
+| YubiKey NEO | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) | yes | ? | yes | yes | ? |
+| SIGILANCE | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) | yes | no | yes | yes | ? |
