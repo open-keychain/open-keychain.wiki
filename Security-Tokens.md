@@ -2,6 +2,7 @@
 * https://github.com/ANSSI-FR/SmartPGP (OpenPGP card spec v3)
 * https://github.com/Yubico/ykneo-openpgp (OpenPGP card spec v2)
 * https://github.com/FluffyKaon/OpenPGP-Card (not completely following spec)
+* http://sourceforge.net/p/javacardopenpgp/ (no longer maintained)
 
 ## Other Implementations
 * http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git
