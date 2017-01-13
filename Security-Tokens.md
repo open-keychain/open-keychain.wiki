@@ -12,9 +12,9 @@
 
 | Token | Applet | NFC | USB | put key | reset | key gen on-card (NFC) |
 |------|------|------|------|------|------|------|
-| Fidesmo | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) | yes | no | yes | yes | ? |
-| YubiKey NEO | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) | yes | ? | yes | yes | ? |
-| SIGILANCE | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) | yes | no | yes | yes | ? |
+| Fidesmo | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) | works | no | yes | yes | ? |
+| YubiKey NEO | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) | works | works | yes | yes | ? |
+| SIGILANCE | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) | works | no | yes | yes | ? |
 | GNUK |  | no | ? | ? | ? | ? |
 | Nitrokey Start |  | no | ? | ? | ? | ? |
 | Nitrokey Storage |  | no | ? | ? | ? | ? |
