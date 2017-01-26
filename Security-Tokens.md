@@ -14,7 +14,7 @@
 |------|------|------|------|------|------|------|
 | Fidesmo | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) | works | no | yes | yes | ? |
 | YubiKey NEO | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) | works | works | yes | yes | ? |
-| SIGILANCE | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) | works | no | yes | yes | ? |
+| [SIGILANCE](https://www.sigilance.com/) | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) | works | no | yes | yes | ? |
 | GNUK |  | no | ? | ? | ? | ? |
 | Nitrokey Start |  | no | ? | ? | ? | ? |
 | Nitrokey Storage |  | no | ? | ? | ? | ? |
