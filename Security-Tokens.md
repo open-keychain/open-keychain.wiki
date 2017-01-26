@@ -12,11 +12,11 @@
 
 | Token | Applet | NFC | USB | put key | reset | key gen on-card (NFC) |
 |------|------|------|------|------|------|------|
-| Fidesmo | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) | works | no | yes | yes | ? |
-| YubiKey NEO | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) | works | works | yes | yes | ? |
+| [Fidesmo](https://www.fidesmo.com/) | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) | works | no | yes | yes | ? |
+| [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) | works | works | yes | yes | ? |
 | [SIGILANCE](https://www.sigilance.com/) | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) | works | no | yes | yes | ? |
-| GNUK |  | no | ? | ? | ? | ? |
-| Nitrokey Start |  | no | ? | ? | ? | ? |
-| Nitrokey Storage |  | no | ? | ? | ? | ? |
-| Nitrokey Pro |  | no | ? | ? | ? | ? |
+| [GNUK](https://www.fsij.org/gnuk/) |  | no | ? | ? | ? | ? |
+| [Nitrokey Start](https://www.nitrokey.com) |  | no | ? | ? | ? | ? |
+| [Nitrokey Storage](https://www.nitrokey.com) |  | no | ? | ? | ? | ? |
+| [Nitrokey Pro](https://www.nitrokey.com) |  | no | ? | ? | ? | ? |
 | [TREZOR 2](https://trezor.io/) |  | no | ? | ? | ? | ? |
