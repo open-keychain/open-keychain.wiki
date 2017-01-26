@@ -19,3 +19,4 @@
 | Nitrokey Start |  | no | ? | ? | ? | ? |
 | Nitrokey Storage |  | no | ? | ? | ? | ? |
 | Nitrokey Pro |  | no | ? | ? | ? | ? |
+| [TREZOR 2](https://blog.trezor.io/) |  | no | ? | ? | ? | ? |
