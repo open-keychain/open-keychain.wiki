@@ -1,5 +1,3 @@
-# Intents
-
 These Intents can be used without using Android permissions to start OpenKeychain activities for cryptographic operations, such as encrypt/decrypt/sign/verify, or other method, such as key import.
 
 ## Usage
