@@ -27,3 +27,11 @@ In early 2015, the [WHATWG](https://html.spec.whatwg.org/multipage/
 "If you're wondering what cipher to enable: rsa_rc4_128_sha.") [accepted](
 https://html5.org/r/8872) `openpgp4fpr:` as a [whitelisted scheme](
 https://html.spec.whatwg.org/multipage/webappapis.html#whitelisted-scheme).
+
+
+## Links
+* [effigies/openpgp4info](https://github.com/effigies/openpgp4info)
+* [Distributing PGP Keys and Fingerprints](https://www.av8n.com/computer/htm/distributing-keys.htm)
+* [Printing PGP Businesscard](http://lists.gnupg.org/pipermail/gnupg-users/2013-December/048635.html
+"Posting mid-thread for relevance")
+* [PGP Tools](https://pgp-tools.alioth.debian.org/)
