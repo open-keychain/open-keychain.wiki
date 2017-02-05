@@ -5,6 +5,7 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 
 * [[OpenKeychain Intents|Intents]]
 * [[OpenPGP API|https://github.com/open-keychain/openpgp-api]]
+* [[QR Codes|QR Codes]]
 
 ## UI/UX
 * [[Icons and Colors|Icons and Colors]]
