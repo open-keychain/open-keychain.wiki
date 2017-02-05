@@ -3,9 +3,9 @@ Information for users can be found on [https://www.openkeychain.org](https://www
 ## API
 Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should not be used together.
 
+* [[QR Codes|QR Codes]]
 * [[OpenKeychain Intents|Intents]]
 * [[OpenPGP API|https://github.com/open-keychain/openpgp-api]]
-* [[QR Codes|QR Codes]]
 
 ## UI/UX
 * [[Icons and Colors|Icons and Colors]]
