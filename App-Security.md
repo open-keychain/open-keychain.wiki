@@ -63,9 +63,9 @@ jhat passphrase_cache.hprof
 2. search for **org.sufficientlysecure.keychain.service.PassphraseCacheService$CachedPassphrase**, see [PassphraseCacheService.java#L517](https://github.com/open-keychain/open-keychain/blob/development/OpenKeychain/src/main/java/org/sufficientlysecure/keychain/service/PassphraseCacheService.java#L517)
 3. any of the references under `References to this object:` will have the passphrase as instance data member
 
-![](https://github.com/open-keychain/open-keychain/raw/master/Resources/docs/passphrase1.png)
-![](https://github.com/open-keychain/open-keychain/raw/master/Resources/docs/passphrase2.png)
-![](https://github.com/open-keychain/open-keychain/raw/master/Resources/docs/passphrase3.png)
+![](https://github.com/open-keychain/open-keychain/raw/master/resources/docs/passphrase1.png)
+![](https://github.com/open-keychain/open-keychain/raw/master/resources/docs/passphrase2.png)
+![](https://github.com/open-keychain/open-keychain/raw/master/resources/docs/passphrase3.png)
 
 Strings are in memory, even after timeout!
 
