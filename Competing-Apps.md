@@ -1,12 +1,12 @@
 Just a collection of competitive apps.
 
 ## OpenPGP key manager
-| Name | License |
-|----  | -----   |
-| [APG](https://play.google.com/store/apps/details?id=org.thialfihar.android.apg) | GPLv3, [Github](https://github.com/thialfihar/apg) |
-| [GPG for Android](https://play.google.com/store/apps/details?id=info.guardianproject.gpg) | GPLv3, [Github](https://github.com/guardianproject/gnupg-for-android) |
-| [PGP KeyRing](https://play.google.com/store/apps/details?id=com.imaeses.keyring) | closed |
-| [OpenPGP Manager](https://play.google.com/store/apps/details?id=com.harpago.pgpmanager) | closed  |
+| Name | License | Active Development?
+|----  | -----   | ----- |
+| [APG](https://play.google.com/store/apps/details?id=org.thialfihar.android.apg) | GPLv3, [Github](https://github.com/thialfihar/apg) | no |
+| [GPG for Android](https://play.google.com/store/apps/details?id=info.guardianproject.gpg) | GPLv3, [Github](https://github.com/guardianproject/gnupg-for-android) | no |
+| [OpenPGP Manager](https://play.google.com/store/apps/details?id=com.harpago.pgpmanager) | closed  | no |
+| [PGP KeyRing](https://play.google.com/store/apps/details?id=com.imaeses.keyring) | closed | yes |
 
 ## Mail Apps with OpenPGP support
 | Name | License |
