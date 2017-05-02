@@ -18,7 +18,7 @@ Just a collection of competitive apps.
 | [Maildroid](https://play.google.com/store/apps/details?id=com.maildroid) | closed |? |
 | [SMail - Secure Email](https://play.google.com/store/apps/details?id=com.gimy.smail) | closed |? |
 | [Trustera](https://play.google.com/store/apps/details?id=com.trusteracorp.androidmail) | closed |? |
-| [PEP Android app](http://pep-project.org)  | GPL | C-code, based on K-9 |
+| [PEP Android app](https://play.google.com/store/apps/details?id=pep.android.k9&hl=de)  | GPL | C-lib + Java, based on K-9 |
 | https://protonmail.ch/ | MIT? [GitHub](https://github.com/ProtonMail/WebClient) | OpenPGP.js |
 | [EmailSecure](https://play.google.com/store/apps/details?id=com.safetyjabber.emailsecure) | ? | ? |
 
