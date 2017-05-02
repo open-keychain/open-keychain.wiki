@@ -1,4 +1,3 @@
-Just a collection of competitive apps.
 
 ## OpenPGP key manager
 | Name | License | Active Development?
@@ -8,6 +7,7 @@ Just a collection of competitive apps.
 | [OpenPGP Manager](https://play.google.com/store/apps/details?id=com.harpago.pgpmanager) | closed  | no |
 | [PGP KeyRing](https://play.google.com/store/apps/details?id=com.imaeses.keyring) | closed | yes |
 
+
 ## Mail Apps with OpenPGP support
 | Name | License | Tech |
 |----  | -----   |-----   |
@@ -15,7 +15,7 @@ Just a collection of competitive apps.
 | [Protonmail](https://protonmail.ch/) | MIT? [GitHub](https://github.com/ProtonMail/WebClient) | OpenPGP.js |
 | [WEB.DE](https://play.google.com/store/apps/details?id=de.web.mobile.android.mail)/[GMX](https://play.google.com/store/apps/details?id=de.gmx.mobile.android.mail) | closed | based on old K-9 |
 
-
+TODO: find more email provider with integrated PGP
 
 ## Mail Apps with OpenPGP support (Not really popular)
 | Name | License | Tech |
