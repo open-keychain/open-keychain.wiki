@@ -11,6 +11,13 @@ Just a collection of competitive apps.
 ## Mail Apps with OpenPGP support
 | Name | License | Tech |
 |----  | -----   |-----   |
+| [PEP for Android](https://play.google.com/store/apps/details?id=pep.android.k9&hl=de)  | GPL | C-lib + Java, based on K-9 |
+| [Protonmail](https://protonmail.ch/) | MIT? [GitHub](https://github.com/ProtonMail/WebClient) | OpenPGP.js |
+
+
+## Mail Apps with OpenPGP support (Not really popular)
+| Name | License | Tech |
+|----  | -----   |-----   |
 | [Squeaky Mail](https://play.google.com/store/apps/details?id=com.imaeses.squeaky) (for PGP KeyRing) | Apache v2, [Github](https://github.com/imaeses/k-9) |? |
 | [R2Mail2](https://play.google.com/store/apps/details?id=at.rundquadrat.android.r2mail2) | closed |? |
 | [PGP Mail](https://play.google.com/store/apps/details?id=com.pgp.mail) | closed |? |
@@ -18,10 +25,7 @@ Just a collection of competitive apps.
 | [Maildroid](https://play.google.com/store/apps/details?id=com.maildroid) | closed |? |
 | [SMail - Secure Email](https://play.google.com/store/apps/details?id=com.gimy.smail) | closed |? |
 | [Trustera](https://play.google.com/store/apps/details?id=com.trusteracorp.androidmail) | closed |? |
-| [PEP Android app](https://play.google.com/store/apps/details?id=pep.android.k9&hl=de)  | GPL | C-lib + Java, based on K-9 |
-| https://protonmail.ch/ | MIT? [GitHub](https://github.com/ProtonMail/WebClient) | OpenPGP.js |
 | [EmailSecure](https://play.google.com/store/apps/details?id=com.safetyjabber.emailsecure) | ? | ? |
-
 
 ## Other end-to-end email encryption tools (NOT OpenPGP compatible)
 | Name | License |
@@ -35,9 +39,9 @@ Just a collection of competitive apps.
 | https://lavaboom.com/ (PGP) | |
 | [Whiteout.io](https://play.google.com/store/apps/details?id=io.whiteout.WhiteoutMail) | MIT, [Github](https://github.com/whiteout-io) |
 
-## Other plaforms
+## iOS
 | Name | License |
 |----  | -----   |
-| [https://privacyapp.io/](https://privacyapp.io/)  | |
-| Enigmail | |
+| [https://privacyapp.io/](PrivacyApp)  | |
+| [iPGMail](https://ipgmail.com/) | |
 
