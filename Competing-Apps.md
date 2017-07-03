@@ -11,7 +11,7 @@
 ## Mail Apps with OpenPGP support
 | Name | License | Tech |
 |----  | -----   |-----   |
-| [PEP for Android](https://play.google.com/store/apps/details?id=pep.android.k9&hl=de)  | GPL | C-lib + Java, based on K-9 |
+| [Pretty Easy Privacy](https://www.prettyeasyprivacy.com/) ([Android](https://play.google.com/store/apps/details?id=pep.android.k9&hl=de))  | GPL | C-lib + Java, based on K-9 |
 | [Protonmail](https://protonmail.ch/) | MIT? [GitHub](https://github.com/ProtonMail/WebClient) | OpenPGP.js |
 | [WEB.DE](https://play.google.com/store/apps/details?id=de.web.mobile.android.mail)/[GMX](https://play.google.com/store/apps/details?id=de.gmx.mobile.android.mail) | closed | based on old K-9 |
 
