@@ -12,7 +12,6 @@
 | Name | License | Tech |
 |----  | -----   |-----   |
 | [Pretty Easy Privacy](https://www.prettyeasyprivacy.com/) ([Android](https://play.google.com/store/apps/details?id=pep.android.k9&hl=de))  | GPL | C-lib + Java, based on K-9 |
-| [Protonmail](https://protonmail.ch/) | MIT? [GitHub](https://github.com/ProtonMail/WebClient) | OpenPGP.js |
 | [WEB.DE](https://play.google.com/store/apps/details?id=de.web.mobile.android.mail)/[GMX](https://play.google.com/store/apps/details?id=de.gmx.mobile.android.mail) | closed | based on old K-9 |
 
 TODO: find more email provider with integrated PGP
@@ -34,6 +33,7 @@ TODO: find more email provider with integrated PGP
 |----  | -----   |
 | [Tutanota](https://tutanota.com/de/) (https://news.ycombinator.com/item?id=9616743) | GPLv3 |
 | [Mynigma](https://mynigma.org/en/) | ? |
+| [Protonmail](https://protonmail.ch/) | MIT? [GitHub](https://github.com/ProtonMail/WebClient) | OpenPGP.js, [planning support](https://protonmail.com/support/knowledge-base/sending-a-message-using-pgppgp/) |
 
 ## Failed
 | Name | License |
