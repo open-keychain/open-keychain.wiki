@@ -1,16 +1,16 @@
 
 ## Hardware
 
-| Token | Implementation | NFC | USB | sign/decrypt | put key | reset | key gen on-card (NFC) |
-|------|------|------|------|------|------|------|------|
-| [Fidesmo](https://www.fidesmo.com/) | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) | yes | no | yes | yes | ? |
-| [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) | yes | yes | yes | yes | yes | ? |
-| [SIGILANCE](https://www.sigilance.com/) | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) | yes | no | yes | yes | yes | ? |
-| [Nitrokey Pro](https://www.nitrokey.com) | [own](https://github.com/nitrokey) | no | yes | yes | broken! | ? | ? |
-| [GNUK](https://www.fsij.org/gnuk/) |  | no | ? | ? | ? | ? |? |
-| [Nitrokey Start](https://www.nitrokey.com) |  | no | ? | ? | ? |? | ? |
-| [Nitrokey Storage](https://www.nitrokey.com) |  | no | ? | ? | ? |? | ? |
-| [TREZOR 2](https://trezor.io/) | proprietary protocol | no | ? | ? | ? | ? |? |
+| Token | Supported? | NFC | USB | sign/decrypt | put key | reset | key gen on-card (NFC) | Implementation |
+|------|------|------|------|------|------|------|------|------|
+| [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | ? | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) |
+| [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | yes | yes | yes | yes | ? | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
+| [SIGILANCE](https://www.sigilance.com/) | FULL | yes | no | yes | yes | yes | ? | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) |
+| [Nitrokey Pro](https://www.nitrokey.com) | PARTIALLY | no | yes | yes | broken! | ? | ? | [own](https://github.com/nitrokey) |
+| [GNUK](https://www.fsij.org/gnuk/) | NO | no | ? | ? | ? | ? |? |  |
+| [Nitrokey Start](https://www.nitrokey.com) | NO | no | ? | ? | ? |? | ? |  |
+| [Nitrokey Storage](https://www.nitrokey.com) | NO | no | ? | ? | ? |? | ? |  |
+| [TREZOR 2](https://trezor.io/) | NO | no | ? | ? | ? | ? |? | proprietary protocol |
 
 ## OpenPGP applets for Java Cards
 * https://github.com/ANSSI-FR/SmartPGP (OpenPGP card spec v3)
