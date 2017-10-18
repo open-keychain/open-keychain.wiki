@@ -1,6 +1,6 @@
 # Supported NFC/USB Security Tokens
 
-| Token | Supported? | NFC | USB | sign/decrypt | put key | reset | key gen on-card (NFC) | Implementation |
+| Token | Supported? | NFC | USB | sign/ decrypt | put key | reset | key gen on-card (NFC) | Implementation |
 |------|------|------|------|------|------|------|------|------|
 | [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | yes | [1] | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) |
 | [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | yes | yes | yes | yes | [1] | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
