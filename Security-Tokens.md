@@ -2,7 +2,7 @@
 
 | Token | Supported? | NFC | USB | sign/decrypt | put key | reset | key gen on-card (NFC) | Implementation |
 |------|------|------|------|------|------|------|------|------|
-| [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | ? | [1] | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) |
+| [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | yes | [1] | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) |
 | [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | yes | yes | yes | yes | [1] | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
 | [SIGILANCE](https://www.sigilance.com/) | FULL | yes | no | yes | yes | yes | ? | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) |
 | [Nitrokey Pro](https://www.nitrokey.com) | PARTIALLY | no | yes | yes | broken! | ? | ? | [own](https://github.com/nitrokey) |
