@@ -6,8 +6,8 @@
 | [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | yes | yes | yes | yes | [1] | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
 | [SIGILANCE](https://www.sigilance.com/) | FULL | yes | no | yes | yes | yes | ? | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) |
 | [Nitrokey Pro](https://www.nitrokey.com) | PARTIALLY | no | yes | yes | broken! | ? | ? | [own](https://github.com/nitrokey) |
-| [YubiKey 4 series](https://www.yubico.com/product/yubikey-4-series/) | NO ([https://github.com/open-keychain/open-keychain/issues/2069](2069), [https://github.com/open-keychain/open-keychain/issues/2129](2129)) | no | yes | ? | ? | ? | ? |  |
-| [GNUK](https://www.fsij.org/gnuk/) | NO ([https://github.com/open-keychain/open-keychain/issues/2056](2056)) | no | yes | ? | ? | ? |? |  |
+| [YubiKey 4 series](https://www.yubico.com/product/yubikey-4-series/) | NO ([2069](https://github.com/open-keychain/open-keychain/issues/2069), [2129](https://github.com/open-keychain/open-keychain/issues/2129)) | no | yes | ? | ? | ? | ? |  |
+| [GNUK](https://www.fsij.org/gnuk/) | NO ([2056](https://github.com/open-keychain/open-keychain/issues/2056)) | no | yes | ? | ? | ? |? |  |
 | [Nitrokey Start](https://www.nitrokey.com) | NO | no | yes | ? | ? |? | ? |  |
 | [Nitrokey Storage](https://www.nitrokey.com) | NO | no | yes | ? | ? |? | ? |  |
 | [TREZOR 2](https://trezor.io/) | NO | no | yes | ? | ? | ? |? | proprietary protocol |
