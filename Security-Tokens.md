@@ -32,6 +32,9 @@ Follow [https://developers.yubico.com/PGP/Importing\_keys.html](https://develope
 
 # OpenPGP Applets
 
+## OpenPGP Card Specification
+* https://g10code.com/p-card.html
+
 ## OpenPGP applets for Java Cards
 * https://github.com/ANSSI-FR/SmartPGP (OpenPGP card spec v3)
 * https://github.com/Yubico/ykneo-openpgp (OpenPGP card spec v2)
