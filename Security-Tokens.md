@@ -10,8 +10,8 @@
 | [GNUK](https://www.fsij.org/gnuk/) | NO ([2056](https://github.com/open-keychain/open-keychain/issues/2056)) | no | yes | ? | ? | ? |? |  |
 | [Nitrokey Start](https://www.nitrokey.com) | NO | no | yes | ? | ? |? | ? |  |
 | [Nitrokey Storage](https://www.nitrokey.com) | NO | no | yes | ? | ? |? | ? |  |
-| [TREZOR 2](https://trezor.io/) | NO | no | yes | ? | ? | ? |? | proprietary protocol |
 | [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-nano-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | no | yes | ? | ? | ? |? | [own](https://github.com/LedgerHQ/blue-app-openpgp-card) |
+| [TREZOR 2](https://trezor.io/) | NO | no | yes | ? | ? | ? |? | proprietary protocol |
 
 [1] roughly every third key generation on card fails. For more details see our [research paper](https://www.ibr.cs.tu-bs.de/papers/schuermann-imwut2017.pdf). OpenKeychain currently generates keys on the smartphones and then moves them to the card.
 
