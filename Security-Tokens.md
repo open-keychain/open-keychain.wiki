@@ -4,7 +4,6 @@
 |------|------|------|------|------|------|------|------|------|
 | [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | yes | [1] | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) |
 | [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | yes | yes | yes | yes | [1] | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
-| [SIGILANCE](https://www.sigilance.com/) | FULL | yes | no | yes | yes | yes | ? | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) |
 | [Nitrokey Pro](https://www.nitrokey.com) | PARTIALLY | no | yes | yes | broken! | ? | ? | [own](https://github.com/nitrokey) |
 | [YubiKey 4 series](https://www.yubico.com/product/yubikey-4-series/) | NO ([2069](https://github.com/open-keychain/open-keychain/issues/2069), [2129](https://github.com/open-keychain/open-keychain/issues/2129)) | no | yes | ? | ? | ? | ? |  |
 | [GNUK](https://www.fsij.org/gnuk/) | NO ([2056](https://github.com/open-keychain/open-keychain/issues/2056)) | no | yes | ? | ? | ? |? |  |
@@ -15,6 +14,10 @@
 
 [1] roughly every third key generation on card fails. For more details see our [research paper](https://www.ibr.cs.tu-bs.de/papers/schuermann-imwut2017.pdf). OpenKeychain currently generates keys on the smartphones and then moves them to the card.
 
+## No longer manufactured
+| Token | Supported? | NFC | USB | sign/ decrypt | put key | reset | on-card key-gen (NFC) | Implementation |
+|------|------|------|------|------|------|------|------|------|
+| [SIGILANCE](https://www.sigilance.com/) | FULL | yes | no | yes | yes | yes | ? | [ykneo-openpgp fork](https://github.com/panchromatic/sigilance-openpgp) |
 
 ## Are there other compatible security tokens besides the recommended ones?
 Besides Fidesmo, YubiKey, we don't know of other NFC-enabled security tokens that support OpenPGP out of the box. You can however buy one of the following products and install [ykneo-openpgp](https://github.com/Yubico/ykneo-openpgp) by yourself. We wouldn't encourage you to do this as it requires to install special tools.
