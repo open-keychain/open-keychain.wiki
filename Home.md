@@ -27,7 +27,7 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 
 ## Other
 * [[Competing Apps|Competing Apps]]
-* [[Security Tokens|Security Tokens]]
+* [[NFC/USB Security Tokens|Security Tokens]]
 * [[Keyserver-less OpenPGP]]
 * [[Test URLs]]
 * [[Paper]]
