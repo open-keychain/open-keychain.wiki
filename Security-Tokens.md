@@ -5,8 +5,8 @@
 | [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | yes | [1] | [ykneo-openpgp fork](https://github.com/fidesmo/ykneo-openpgp) |
 | [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | yes | yes | yes | yes | [1] | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
 | [Nitrokey Pro](https://www.nitrokey.com) | PARTIALLY | no | yes | yes | NO ([1937](https://github.com/open-keychain/open-keychain/issues/1937)) | yes | - | [own](https://github.com/nitrokey) |
-| [Nitrokey Storage](https://www.nitrokey.com) | ? | ? | ? | ? | ? | ? | - | [own](https://github.com/nitrokey) |
-| [YubiKey 4 series](https://www.yubico.com/product/yubikey-4-series/) | ? | no | yes | yes | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | - |  |
+| [Nitrokey Storage](https://www.nitrokey.com) | [waiting](https://github.com/open-keychain/open-keychain/issues/1937) | ? | ? | ? | ? | ? | - | [own](https://github.com/nitrokey) |
+| [YubiKey 4 series](https://www.yubico.com/product/yubikey-4-series/) | [waiting](https://github.com/open-keychain/open-keychain/issues/2069) | no | yes | yes | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | - |  |
 | [GNUK](https://www.fsij.org/gnuk/) | NO ([2056](https://github.com/open-keychain/open-keychain/issues/2056)) | no | yes | ? | ? | ? | - |  |
 | [Nitrokey Start](https://www.nitrokey.com) (based on GNUK) | ? | ? | ? | ? | ? | ? | - | |
 | [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-nano-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | no | yes | ? | ? | ? | - | [own](https://github.com/LedgerHQ/blue-app-openpgp-card) |
