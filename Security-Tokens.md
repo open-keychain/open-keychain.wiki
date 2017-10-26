@@ -8,7 +8,7 @@
 | [Nitrokey Storage](https://www.nitrokey.com) | PARTIALLY | no | yes | yes | NO ([1937](https://github.com/open-keychain/open-keychain/issues/1937)) | yes | - | [own](https://github.com/nitrokey) |
 | [YubiKey 4 series](https://www.yubico.com/product/yubikey-4-series/) | [waiting test](https://github.com/open-keychain/open-keychain/issues/2069) | no | yes | yes | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | - |  |
 | [GNUK](https://www.fsij.org/gnuk/) | NO ([2056](https://github.com/open-keychain/open-keychain/issues/2056)) | no | yes | ? | ? | ? | - |  |
-| [Nitrokey Start](https://www.nitrokey.com) (based on GNUK) | ? | ? | ? | ? | ? | ? | - | |
+| [Nitrokey Start](https://www.nitrokey.com) (based on GNUK) | see GNUK | ? | ? | ? | ? | ? | - | |
 | [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-nano-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | no | yes | ? | ? | ? | - | [own](https://github.com/LedgerHQ/blue-app-openpgp-card) |
 | [TREZOR 2](https://trezor.io/) | NO | no | yes | ? | ? | ? | - | proprietary protocol |
 
