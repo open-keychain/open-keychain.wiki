@@ -2,22 +2,24 @@
 
 **This table corresponds to the current git master, not the released version on Google Play**
 
-| Token | Supported? | NFC | USB | sign/ decrypt | put key | reset | on-card key-gen (NFC) | Implementation |
+| Token | Supported? | NFC | USB | sign/ decrypt | put key | reset | Implementation |
 |------|------|------|------|------|------|------|------|------|
-| [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | yes | [1] | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
-| [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | OTG | yes | yes | yes | [1] | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
-| [Nitrokey Pro](https://www.nitrokey.com) | FULL | no | OTG | yes | yes | yes | - | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
-| [Nitrokey Storage](https://www.nitrokey.com) | waiting test | no | OTG | yes | yes | yes | - | [nitrokey-storage-firmware OpenPGP_V20.c](https://github.com/Nitrokey/nitrokey-storage-firmware/blob/master/src/CCID/LOCAL_ACCESS/OpenPGP_V20.c) |
-| [YubiKey 4 (keychain)](https://www.yubico.com/product/yubikey-4-series/) | [waiting test](https://github.com/open-keychain/open-keychain/issues/2069) | no | OTG | yes | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | - | closed source |
-| [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | OTG | yes | ? | ? | - | closed source |
-| [YubiKey 4C (keychain)](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | ? | - | closed source |
-| [YubiKey 4C Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | ? | - | closed source |
-| [Gnuk](https://www.fsij.org/gnuk/) | FULL if >= 1.2.5 | no | OTG | yes | >= 1.2.5 | >= 1.2.5 | - | [gnuk](http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git) |
-| [Nitrokey Start](https://www.nitrokey.com) (based on Gnuk) | waiting test | no | OTG | ? | ? | ? | - | [fork of gnuk](https://github.com/Nitrokey/nitrokey-start-firmware) |
-| [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-nano-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | no | OTG | ? | ? | ? | - | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
-| [TREZOR 2](https://trezor.io/) | NO | no | OTG | ? | ? | ? | - | proprietary protocol |
+| [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | yes | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
+| [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | OTG | yes | yes | yes | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
+| [Nitrokey Pro](https://www.nitrokey.com) | FULL | no | OTG | yes | yes | yes | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
+| [Nitrokey Storage](https://www.nitrokey.com) | waiting test | no | OTG | yes | yes | yes | [nitrokey-storage-firmware OpenPGP_V20.c](https://github.com/Nitrokey/nitrokey-storage-firmware/blob/master/src/CCID/LOCAL_ACCESS/OpenPGP_V20.c) |
+| [YubiKey 4 (keychain)](https://www.yubico.com/product/yubikey-4-series/) | [waiting test](https://github.com/open-keychain/open-keychain/issues/2069) | no | OTG | yes | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | closed source |
+| [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | OTG | yes | ? | ? | closed source |
+| [YubiKey 4C (keychain)](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | ? | closed source |
+| [YubiKey 4C Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | ? | closed source |
+| [Gnuk](https://www.fsij.org/gnuk/) | FULL if >= 1.2.5 | no | OTG | yes | >= 1.2.5 | >= 1.2.5 | [gnuk](http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git) |
+| [Nitrokey Start](https://www.nitrokey.com) (based on Gnuk) | waiting test | no | OTG | ? | ? | ? | [fork of gnuk](https://github.com/Nitrokey/nitrokey-start-firmware) |
+| [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-nano-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | no | OTG | ? | ? | ? | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
+| [TREZOR 2](https://trezor.io/) | NO | no | OTG | ? | ? | ? | proprietary protocol |
 
-[1] roughly every third key generation on card fails. For more details see our [research paper](https://www.ibr.cs.tu-bs.de/papers/schuermann-imwut2017.pdf). OpenKeychain currently generates keys on the smartphones and then moves them to the card.
+
+## NFC on-card key-gen
+Roughly every third key generation on card fails with all tested smart cards and YubiKey NEO. For more details see our [research paper](https://www.ibr.cs.tu-bs.de/papers/schuermann-imwut2017.pdf). OpenKeychain currently generates keys on the smartphones and then moves them to the card.
 
 ## No longer manufactured
 | Token | Supported? | NFC | USB | sign/ decrypt | put key | reset | on-card key-gen (NFC) | Implementation |
