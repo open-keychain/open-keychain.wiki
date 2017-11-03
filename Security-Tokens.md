@@ -5,9 +5,9 @@
 | Token | Supported? | NFC | USB | sign/ decrypt | put key | reset | on-card key-gen (NFC) | Implementation |
 |------|------|------|------|------|------|------|------|------|
 | [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | yes | [1] | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
-| [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | yes | yes | yes | yes | [1] | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
-| [Nitrokey Pro](https://www.nitrokey.com) | FULL | no | yes | yes | yes | yes | - | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
-| [Nitrokey Storage](https://www.nitrokey.com) | waiting test | no | yes | yes | yes | yes | - | [nitrokey-storage-firmware OpenPGP_V20.c](https://github.com/Nitrokey/nitrokey-storage-firmware/blob/master/src/CCID/LOCAL_ACCESS/OpenPGP_V20.c) |
+| [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | OTG | yes | yes | yes | [1] | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
+| [Nitrokey Pro](https://www.nitrokey.com) | FULL | no | OTG | yes | yes | yes | - | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
+| [Nitrokey Storage](https://www.nitrokey.com) | waiting test | no | OTG | yes | yes | yes | - | [nitrokey-storage-firmware OpenPGP_V20.c](https://github.com/Nitrokey/nitrokey-storage-firmware/blob/master/src/CCID/LOCAL_ACCESS/OpenPGP_V20.c) |
 | [YubiKey 4 (keychain)](https://www.yubico.com/product/yubikey-4-series/) | [waiting test](https://github.com/open-keychain/open-keychain/issues/2069) | no | OTG | yes | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | - | closed source |
 | [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | OTG | yes | ? | ? | - | closed source |
 | [YubiKey 4C (keychain)](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | ? | - | closed source |
