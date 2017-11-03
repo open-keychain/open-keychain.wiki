@@ -3,7 +3,7 @@
 **This table corresponds to the current git master, not the released version on Google Play**
 
 | Token | Supported? | NFC | USB | sign/ decrypt | put key | reset | Implementation |
-|------|------|------|------|------|------|------|------|------|
+|------|------|------|------|------|------|------|------|
 | [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | yes | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
 | [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | OTG | yes | yes | yes | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
 | [Nitrokey Pro](https://www.nitrokey.com) | FULL | no | OTG | yes | yes | yes | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
@@ -21,6 +21,7 @@
 ## NFC on-card key-gen
 Roughly every third key generation on card fails with all tested smart cards and YubiKey NEO. For more details see our [research paper](https://www.ibr.cs.tu-bs.de/papers/schuermann-imwut2017.pdf). OpenKeychain currently generates keys on the smartphones and then moves them to the card.
 
+
 ## No longer manufactured
 | Token | Supported? | NFC | USB | sign/ decrypt | put key | reset | on-card key-gen (NFC) | Implementation |
 |------|------|------|------|------|------|------|------|------|
@@ -36,6 +37,12 @@ Besides Fidesmo, YubiKey, we don't know of other NFC-enabled security tokens tha
   * [J3A040 or J3A080 from smartcardsource.com](http://www.smartcardsource.com) (NOT TESTED)
   * [J3A040 or J3A080 from motechno.com](http://www.motechno.com) (NOT TESTED)
 
+
+## No OpenPGP support
+These security tokens do not support OpenPGP:
+* Yubico FIDO U2F Security Keys
+* YubiKey Edge (discontinued)
+* Other U2F tokens
 
 ## How to import an existing key onto a security token?
 Follow [https://developers.yubico.com/PGP/Importing\_keys.html](https://developers.yubico.com/PGP/Importing_keys.html)
