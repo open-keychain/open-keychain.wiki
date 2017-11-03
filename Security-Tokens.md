@@ -12,7 +12,7 @@
 | [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | OTG | yes | ? | ? | - | closed source |
 | [YubiKey 4C (keychain)](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | ? | - | closed source |
 | [YubiKey 4C Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | ? | - | closed source |
-| [Gnuk](https://www.fsij.org/gnuk/) | FULL | no | OTG | yes | >= 1.2.5 | >= 1.2.5 | - | [gnuk](http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git) |
+| [Gnuk](https://www.fsij.org/gnuk/) | FULL if >= 1.2.5 | no | OTG | yes | >= 1.2.5 | >= 1.2.5 | - | [gnuk](http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git) |
 | [Nitrokey Start](https://www.nitrokey.com) (based on Gnuk) | waiting test | no | OTG | ? | ? | ? | - | [fork of gnuk](https://github.com/Nitrokey/nitrokey-start-firmware) |
 | [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-nano-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | no | OTG | ? | ? | ? | - | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
 | [TREZOR 2](https://trezor.io/) | NO | no | OTG | ? | ? | ? | - | proprietary protocol |
