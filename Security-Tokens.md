@@ -8,9 +8,9 @@
 | [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | OTG | yes | yes | yes | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
 | [Nitrokey Pro](https://www.nitrokey.com) | FULL | no | OTG | yes | yes | yes | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
 | [Nitrokey Storage](https://www.nitrokey.com) | waiting test | no | OTG | yes | yes | yes | [nitrokey-storage-firmware OpenPGP_V20.c](https://github.com/Nitrokey/nitrokey-storage-firmware/blob/master/src/CCID/LOCAL_ACCESS/OpenPGP_V20.c) |
-| [YubiKey 4 (keychain)](https://www.yubico.com/product/yubikey-4-series/) | [waiting test](https://github.com/open-keychain/open-keychain/issues/2069) | no | OTG | yes | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | closed |
+| [YubiKey 4](https://www.yubico.com/product/yubikey-4-series/) | [waiting test](https://github.com/open-keychain/open-keychain/issues/2069) | no | OTG | yes | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | closed |
 | [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | OTG | yes | ? | ? | closed |
-| [YubiKey 4C (keychain)](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | ? | closed |
+| [YubiKey 4C](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | ? | closed |
 | [YubiKey 4C Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | ? | closed |
 | [Gnuk](https://www.fsij.org/gnuk/) | FULL if >= 1.2.5 | no | OTG | yes | >= 1.2.5 | >= 1.2.5 | [gnuk](http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git) |
 | [Nitrokey Start](https://www.nitrokey.com) (based on Gnuk) | waiting test | no | OTG | ? | ? | ? | [fork of gnuk](https://github.com/Nitrokey/nitrokey-start-firmware) |
