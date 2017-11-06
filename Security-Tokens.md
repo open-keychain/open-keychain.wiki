@@ -4,7 +4,7 @@
 
 | Token | Supported? | NFC | USB | sign/ decrypt | setup (put key/ reset) | Implementation |
 |------|------|------|------|------|------|------|
-| [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | yes | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
+| [Fidesmo](https://www.fidesmo.com/) | FULL | yes | no | yes | yes | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
 | [Gnuk](https://www.fsij.org/gnuk/) | FULL if >= 1.2.5 | no | OTG | yes | >= 1.2.5 | [gnuk](http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git) |
 | [Nitrokey Start](https://www.nitrokey.com) | FULL if >= 1.2.5 | no | OTG | yes | >= 1.2.5 | [fork of gnuk](https://github.com/Nitrokey/nitrokey-start-firmware) |
 | [Nitrokey Pro](https://www.nitrokey.com) | FULL | no | OTG | yes | yes | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
