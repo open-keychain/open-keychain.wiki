@@ -14,8 +14,6 @@
 | [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | OTG | yes | ? | closed |
 | [YubiKey 4C](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | closed |
 | [YubiKey 4C Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | closed |
-
-
 | [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-nano-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | no | OTG | ? | ? | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
 | [TREZOR 2](https://trezor.io/) | NO | no | OTG | ? | ? | Not OpenPGP Card Spec compatible |
 
