@@ -11,10 +11,10 @@
 | [Nitrokey Storage](https://www.nitrokey.com) | FULL | 𐄂 | OTG | ✔ | ✔ | [nitrokey-storage-firmware OpenPGP_V20.c](https://github.com/Nitrokey/nitrokey-storage-firmware/blob/master/src/CCID/LOCAL_ACCESS/OpenPGP_V20.c) |
 | [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | ✔ | OTG | ✔ | ✔ | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
 | [YubiKey 4](https://www.yubico.com/product/yubikey-4-series/) | [waiting test](https://github.com/open-keychain/open-keychain/issues/2069) | 𐄂 | OTG | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | closed |
-| [YubiKey 4 Na𐄂](https://www.yubico.com/product/yubikey-4-series/) | waiting test | 𐄂 | OTG | ✔ | ? | closed |
+| [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | 𐄂 | OTG | ✔ | ? | closed |
 | [YubiKey 4C](https://www.yubico.com/product/yubikey-4-series/) | waiting test | 𐄂 | USB-C | ✔ | ? | closed |
-| [YubiKey 4C Na𐄂](https://www.yubico.com/product/yubikey-4-series/) | waiting test | 𐄂 | USB-C | ✔ | ? | closed |
-| [Ledger Na𐄂 S](https://www.ledgerwallet.com/products/12-ledger-na𐄂-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | 𐄂 | OTG | ? | ? | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
+| [YubiKey 4C Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | 𐄂 | USB-C | ✔ | ? | closed |
+| [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-na𐄂-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | 𐄂 | OTG | ? | ? | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
 | [TREZOR 2](https://trezor.io/) | NO | 𐄂 | OTG | ? | ? | Not OpenPGP Card Spec compatible |
 
 
