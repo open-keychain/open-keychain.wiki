@@ -4,18 +4,18 @@
 
 | Token | Supported? | NFC | USB | sign/ decrypt | setup (put key/ reset) | Implementation |
 |------|------|------|------|------|------|------|
-| [Fidesmo](https://www.fidesmo.com/) | FULL | ✓ | no | yes | yes | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
-| [Gnuk](https://www.fsij.org/gnuk/) | FULL if >= 1.2.5 | no | OTG | yes | >= 1.2.5 | [gnuk](http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git) |
-| [Nitrokey Start](https://www.nitrokey.com) | FULL if >= 1.2.5 | no | OTG | yes | >= 1.2.5 | [fork of gnuk](https://github.com/Nitrokey/nitrokey-start-firmware) |
-| [Nitrokey Pro](https://www.nitrokey.com) | FULL | no | OTG | yes | yes | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
-| [Nitrokey Storage](https://www.nitrokey.com) | FULL | no | OTG | yes | yes | [nitrokey-storage-firmware OpenPGP_V20.c](https://github.com/Nitrokey/nitrokey-storage-firmware/blob/master/src/CCID/LOCAL_ACCESS/OpenPGP_V20.c) |
-| [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | yes | OTG | yes | yes | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
-| [YubiKey 4](https://www.yubico.com/product/yubikey-4-series/) | [waiting test](https://github.com/open-keychain/open-keychain/issues/2069) | no | OTG | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | closed |
-| [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | OTG | yes | ? | closed |
-| [YubiKey 4C](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | closed |
-| [YubiKey 4C Nano](https://www.yubico.com/product/yubikey-4-series/) | waiting test | no | USB-C | yes | ? | closed |
-| [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-nano-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | no | OTG | ? | ? | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
-| [TREZOR 2](https://trezor.io/) | NO | no | OTG | ? | ? | Not OpenPGP Card Spec compatible |
+| [Fidesmo](https://www.fidesmo.com/) | FULL | ✔ | 𐄂  | ✔ | ✔ | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
+| [Gnuk](https://www.fsij.org/gnuk/) | FULL if >= 1.2.5 | 𐄂 | OTG | ✔ | >= 1.2.5 | [gnuk](http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git) |
+| [Nitrokey Start](https://www.nitrokey.com) | FULL if >= 1.2.5 | 𐄂 | OTG | ✔ | >= 1.2.5 | [fork of gnuk](https://github.com/Nitrokey/nitrokey-start-firmware) |
+| [Nitrokey Pro](https://www.nitrokey.com) | FULL | 𐄂 | OTG | ✔ | ✔ | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
+| [Nitrokey Storage](https://www.nitrokey.com) | FULL | 𐄂 | OTG | ✔ | ✔ | [nitrokey-storage-firmware OpenPGP_V20.c](https://github.com/Nitrokey/nitrokey-storage-firmware/blob/master/src/CCID/LOCAL_ACCESS/OpenPGP_V20.c) |
+| [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | FULL | ✔ | OTG | ✔ | ✔ | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
+| [YubiKey 4](https://www.yubico.com/product/yubikey-4-series/) | [waiting test](https://github.com/open-keychain/open-keychain/issues/2069) | 𐄂 | OTG | ? ([2069](https://github.com/open-keychain/open-keychain/issues/2069)) | ? | closed |
+| [YubiKey 4 Na𐄂](https://www.yubico.com/product/yubikey-4-series/) | waiting test | 𐄂 | OTG | ✔ | ? | closed |
+| [YubiKey 4C](https://www.yubico.com/product/yubikey-4-series/) | waiting test | 𐄂 | USB-C | ✔ | ? | closed |
+| [YubiKey 4C Na𐄂](https://www.yubico.com/product/yubikey-4-series/) | waiting test | 𐄂 | USB-C | ✔ | ? | closed |
+| [Ledger Na𐄂 S](https://www.ledgerwallet.com/products/12-ledger-na𐄂-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | 𐄂 | OTG | ? | ? | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
+| [TREZOR 2](https://trezor.io/) | NO | 𐄂 | OTG | ? | ? | Not OpenPGP Card Spec compatible |
 
 
 ## NFC on-card key-gen
@@ -25,10 +25,10 @@ Roughly every third key generation on card fails with all tested smart cards and
 ## No longer manufactured
 | Token | Supported? | NFC | USB | sign/ decrypt | setup | Implementation |
 |------|------|------|------|------|------|------|
-| [SIGILANCE](https://www.sigilance.com/) | FULL | yes | no | yes | yes | [fork of ykneo-openpgp](https://github.com/panchromatic/sigilance-openpgp) |
+| [SIGILANCE](https://www.sigilance.com/) | FULL | ✔ | 𐄂 | ✔ | ✔ | [fork of ykneo-openpgp](https://github.com/panchromatic/sigilance-openpgp) |
 
 ## Are there other compatible security tokens besides the recommended ones?
-Besides Fidesmo, YubiKey, we don't know of other NFC-enabled security tokens that support OpenPGP out of the box. You can however buy one of the following products and install [ykneo-openpgp](https://github.com/Yubico/ykneo-openpgp) by yourself. We wouldn't encourage you to do this as it requires to install special tools.
+Besides Fidesmo, YubiKey, we don't k𐄂w of other NFC-enabled security tokens that support OpenPGP out of the box. You can however buy one of the following products and install [ykneo-openpgp](https://github.com/Yubico/ykneo-openpgp) by yourself. We wouldn't encourage you to do this as it requires to install special tools.
 
   * [J3D081, JCOP v2.4.2 Card from cryptoshop.com](http://www.cryptoshop.com) (TESTED, works with ykneo-openpgp applet)
   * [JCOP-Card from javacardos.com](http://www.javacardos.com) (TESTED, works with ykneo-openpgp applet)
