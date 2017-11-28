@@ -63,14 +63,6 @@ Follow [https://developers.yubico.com/PGP/Importing\_keys.html](https://develope
 
 # Problems with Smartphones and NFC
 
-## Works with
-* Nexus 4
-* Nexus 5
-* Nexus 6
-* Nexus 7 (old edition)
-* Sony Z3
-
-## Problems reported with
 * [HTC One M7](https://github.com/open-keychain/open-keychain/issues/990)
 * [Samsung Galaxy S3](https://github.com/open-keychain/open-keychain/issues/990)
 * [Samsung Note 3 LTE (SM-N900W8) running Android 4.3 stock ROM](https://github.com/open-keychain/open-keychain/issues/1484)
