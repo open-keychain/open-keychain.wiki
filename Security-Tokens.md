@@ -12,7 +12,7 @@
 | [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | FULL | 𐄂 | OTG | ✔ | ✔ | closed |
 | [YubiKey 4C](https://www.yubico.com/product/yubikey-4-series/) | FULL | 𐄂 | USB-C | ✔ | ✔ | closed |
 | [YubiKey 4C Nano](https://www.yubico.com/product/yubikey-4-series/) | FULL | 𐄂 | USB-C | ✔ | ✔ | closed |
-| [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-na𐄂-s) | NO ([2135](https://github.com/open-keychain/open-keychain/issues/2135)) | 𐄂 | OTG | 𐄂 | 𐄂 | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
+| [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-na𐄂-s) | NO ([#2135](https://github.com/open-keychain/open-keychain/issues/2135)) | 𐄂 | OTG | 𐄂 | 𐄂 | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
 | [TREZOR 2](https://trezor.io/) | NO | 𐄂 | OTG | 𐄂 | 𐄂 | Not OpenPGP Card Spec compatible |
 
 
