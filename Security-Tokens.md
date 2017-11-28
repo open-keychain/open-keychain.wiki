@@ -1,7 +1,5 @@
 # Supported NFC/USB Security Tokens
 
-**This table corresponds to the current git master, not the released version on Google Play**
-
 | Token | Supported? | NFC | USB | sign/ decrypt | setup (put key/ reset) | Implementation |
 |------|------|------|------|------|------|------|
 | [Fidesmo](https://www.fidesmo.com/) | FULL | ✔ | 𐄂  | ✔ | ✔ | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
