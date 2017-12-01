@@ -10,12 +10,6 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 ## NFC/USB
 * [[NFC/USB Security Tokens|Security Tokens]]
 
-## UI/UX
-* [[Icons and Colors|Icons and Colors]]
-* [[Language Conventions|Language Conventions]]
-* [[ModernPGP working group|https://github.com/ModernPGP]]
-* [[Alternative-Passphrase-Methods]]
-
 ## Security
 * [[OpenPGP Security|OpenPGP-Security]]
 * [[App Security|App-Security]]
@@ -30,6 +24,12 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 * [[OpenPGP-Key-Transfer|OpenPGP-Key-Transfer]]
 * [[Keyserver-less OpenPGP]]
 * [[Paper]]
+
+## UI/UX
+* [[Icons and Colors|Icons and Colors]]
+* [[Language Conventions|Language Conventions]]
+* [[ModernPGP working group|https://github.com/ModernPGP]]
+* [[Alternative-Passphrase-Methods]]
 
 ## Other
 * [[Competing Apps|Competing Apps]]
