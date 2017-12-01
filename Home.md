@@ -19,7 +19,7 @@ Note: OpenKeychain Intents and OpenPGP API are two different APIs. They should n
 
 ## Specs, Design, Paper etc
 * [[Backups|Backups]]
-* [[API|API-Design]]
+* [[API Design|API-Design]]
 * [[Database|Database-Design]]
 * [[OpenPGP-Key-Transfer|OpenPGP-Key-Transfer]]
 * [[Keyserver-less OpenPGP]]
