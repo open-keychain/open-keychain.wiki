@@ -47,6 +47,10 @@ These security tokens do not support OpenPGP:
 ## How to import an existing key onto a security token?
 Follow [https://developers.yubico.com/PGP/Importing\_keys.html](https://developers.yubico.com/PGP/Importing_keys.html)
 
+## How to use two different apps with a USB Security Token (Yubico Authenticator and OpenKeychain)?
+Never set one app as the default in Android's selection dialog! Only the app selected in this dialog gets the permission to communicate with the USB device! To reset the default open the app details page and clear the default associations with the button at the bottom.
+
+
 # OpenPGP Applets
 
 ## OpenPGP Card Specification
