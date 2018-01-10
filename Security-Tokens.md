@@ -71,6 +71,7 @@ Never set one app as the default in Android's selection dialog! Only the app sel
 
 * [HTC One M7](https://github.com/open-keychain/open-keychain/issues/990)
 * [Samsung Galaxy S3](https://github.com/open-keychain/open-keychain/issues/990)
+* [Samsung Galaxy S5 Mini](https://github.com/open-keychain/open-keychain/issues/2179)
 * [Samsung Note 3 LTE (SM-N900W8) running Android 4.3 stock ROM](https://github.com/open-keychain/open-keychain/issues/1484)
 
 ## Try out
