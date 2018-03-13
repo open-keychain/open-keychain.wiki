@@ -26,9 +26,9 @@ Roughly every third key generation on card fails with all tested smart cards and
 
 
 ## No longer manufactured
-| Token | Supported? | NFC | USB | sign/ decrypt | setup | Implementation |
-|------|------|------|------|------|------|------|
-| [SIGILANCE](https://www.sigilance.com/) | FULL | ✔ | 𐄂 | ✔ | ✔ | [fork of ykneo-openpgp](https://github.com/panchromatic/sigilance-openpgp) |
+| Token | Supported? | NFC | USB | Implementation |
+|------|------|------|------|------|
+| [SIGILANCE](https://www.sigilance.com/) | ✔ | ✔ | 𐄂 | [fork of ykneo-openpgp](https://github.com/panchromatic/sigilance-openpgp) |
 
 ## Are there other compatible security tokens besides the recommended ones?
 Besides Fidesmo, YubiKey, we don't know of other NFC-enabled security tokens that support OpenPGP out of the box. You can however buy one of the following products and install [ykneo-openpgp](https://github.com/Yubico/ykneo-openpgp) by yourself. We wouldn't encourage you to do this as it requires to install special tools.
