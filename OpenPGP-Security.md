@@ -19,12 +19,10 @@ This is a privacy feature and prevents incidents like
 * http://www.networkworld.com/article/2904395/microsoft-subnet/mistakes-that-betrayed-anonymity-of-former-dea-agent-and-silk-road-investigator.html
 
 ## Key creation defaults
-* Similar to [Debian suggestions](https://wiki.debian.org/Subkeys)
-* 3 RSA 3072 bit keys:
-  * master key: certify flag
-  * subkey 1: sign flag
+* Autocrypt defaults:
+* 2 RSA 3072 bit keys:
+  * master key: certify flag + sign flag
   * subkey 2: encrypt flag
-* This allows to strip the master key from the OpenPGP key and use the subkeys alone
 * No expiry (see below)
 
 ## No expiry for keys created by OpenKeychain
