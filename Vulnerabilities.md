@@ -6,7 +6,4 @@ For reporting vulnerabilities, please follow: https://www.openkeychain.org/help/
 * [Predictable IDs in TemporaryStorageProvider](https://github.com/open-keychain/open-keychain/issues/1240) (High, fixed in v3.2)
 
 ### Categories
-* Low
-* Medium
-* High
-* Critical
+* Low, Medium, High, Critical
