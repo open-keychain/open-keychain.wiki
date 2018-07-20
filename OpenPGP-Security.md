@@ -116,27 +116,6 @@ Studies have shown that password meters can indeed encourage the selection of be
   * ["Does my password go up to eleven?: the impact of password meters on password selection"](http://research.microsoft.com/jump/192108)
   * [Carnegie-Mellon’s 2011 study](http://cups.cs.cmu.edu/rshay/pubs/passwords_and_people2011.pdf) concluded that length was the only thing that really influences password strength.
 
-### Decrypt/Verify Cases
-
-| v/d | Case | What/Where | Color | Explanation |
-|---  |----- |----    |------ |------       |
-| verify | No signature | in Toolbar | red | Not a real error, TODO: maybe overlay? |
-|  | master key expired | in Toolbar | red | In most cases: Passphrase or secret key lost, key expired after some time, no real attack in 99% of the cases|
-| | master key revoked | overlay error | red | Secret key stolen, used on a compromised device |
-| | Unknown master key | in Toolbar with Name and Lookup button | red | Maybe change to automatic download in most cases? Currently red, because without a key it says nothing and can be at worst revoked/wrong sig, etc. | 
-| | subkey expired | - | red | see master key expired |
-| | subkey revoked | - | red | see master key revoked |
-| | Insecure signature key crypto | - | red | insecure | 
-| | Invalid signature | overlay error | red | attack | 
-| | Unconfirmed key | - | orange | not confirmed yet | 
-| | Confirmed key | in Toolbar with name | green | awesome | 
-| dec | No encryption | in Toolbar | red | Not a real error, TODO: maybe overlay? |
-| | master key expired | - | - | TODO: implement? |
-| | master key revoked | - | - | TODO: implement? |
-| | subkey key expired | - | - | TODO: implement? |
-| | subkey key revoked | - | - | TODO: implement? |
-| | Insecure dec key crypto | - | red | insecure | 
-| | encrypted | - | green | awesome |
 
 ### Key Confirmations
 
