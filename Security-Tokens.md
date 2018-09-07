@@ -33,10 +33,10 @@ Roughly every third key generation on card fails with all tested smart cards and
 ## Are there other compatible security tokens besides the recommended ones?
 Besides Fidesmo, YubiKey, we don't know of other NFC-enabled security tokens that support OpenPGP out of the box. You can however buy one of the following products and install [ykneo-openpgp](https://github.com/Yubico/ykneo-openpgp) by yourself. We wouldn't encourage you to do this as it requires to install special tools.
 
-| Card | ykneo-openpgp | SmartPGP | Notes |
-|------|------|------|------|
-| [J3D081, JCOP v2.4.2 Card from cryptoshop.com](http://www.cryptoshop.com) | ✔ | 𐄂 |  |
-| [A22CR & A40CR from javacardos.com](http://www.javacardos.com) | 𐄂 | 𐄂 | NEEDS HACK; Secure Messaging support needs to be stripped from ykneo-openpgp |
+| Card | ykneo-openpgp | SmartPGP |
+|------|------|------|
+| [J3D081, JCOP v2.4.2 Card from cryptoshop.com](http://www.cryptoshop.com) | ✔ | 𐄂 |
+| [A22CR & A40CR from javacardos.com](http://www.javacardos.com) | NEEDS HACK; Secure Messaging support needs to be stripped from ykneo-openpgp | 𐄂 |
 | [J3H081 SCP02 and SCP03](https://www.motechno.com/buy/j3h081-jcop3/) | ✔ | MUST USE v3.0.1 branch |
 
 
