@@ -37,7 +37,7 @@ Besides Fidesmo, YubiKey, we don't know of other NFC-enabled security tokens tha
 |------|------|------|
 | [J3D081, JCOP v2.4.2 Card from cryptoshop.com](http://www.cryptoshop.com) | ✔ | 𐄂 |
 | [A22CR & A40CR from javacardos.com](http://www.javacardos.com) | NEEDS HACK; Secure Messaging support needs to be stripped from ykneo-openpgp | 𐄂 |
-| [J3H081 SCP02 and SCP03](https://www.motechno.com/buy/j3h081-jcop3/) | ✔ | MUST USE v3.0.1 branch |
+| [J3H081 SCP02 and SCP03 from motechno.com](https://www.motechno.com/buy/j3h081-jcop3/) | ? | MUST USE v3.0.1 branch |
 
 
 ## Are external USB Smartcard Reader supported?
