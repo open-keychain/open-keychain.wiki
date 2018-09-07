@@ -57,7 +57,8 @@ Never set one app as the default in Android's selection dialog! Only the app sel
 
 
 ## Java cards
-Besides Fidesmo, YubiKey, we don't know of other NFC-enabled security tokens that support OpenPGP out of the box. You can however buy one of the following products and install [ykneo-openpgp](https://github.com/Yubico/ykneo-openpgp) by yourself. We wouldn't encourage you to do this as it requires to install special tools.
+Installing applets on javacards is only for people who know what they are doing.
+Here, we document some known quirks.
 
 | Card | ykneo-openpgp | SmartPGP |
 |------|------|------|
