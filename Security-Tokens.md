@@ -62,11 +62,10 @@ Here, we document some known quirks.
 
 | Card | ykneo-openpgp | SmartPGP |
 |------|------|------|
-| [J3D081, JCOP v2.4.2 Card from cryptoshop.com](http://www.cryptoshop.com) | ✔ | 𐄂 |
 | Fidesmo | https://github.com/fidesmo/ykneo-openpgp/pull/1/files | |
 | Javacardos.com A22CR | see https://www.javacardos.com/javacardforum/viewforum.php?f=36 , uses stripped down version: https://github.com/JavaCardOS/OpenPGPApplet/compare/master...Yubico:master | |
 | NXP JCOP J2A040 | https://github.com/Yubico/ykneo-openpgp/issues/51 | |
-| NXP J3D081 | ? | Fails to install v3.0.1 branch |
+| NXP J3D081 | ✔ | Fails to install v3.0.1 branch |
 | [NXP J3H081 SCP02 and SCP03 from motechno.com](https://www.motechno.com/buy/j3h081-jcop3/) | ? | MUST USE v3.0.1 branch. Install of cap file from master branch fails with ``INSTALL [for install and make selectable] failed: 0x6F00``. ``-default`` on install bricks card. |
 
 
