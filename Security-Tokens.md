@@ -69,6 +69,8 @@ Here, we document some known quirks.
 | NXP J3D081 | ✔ | Fails to install v3.0.1 branch |
 | [NXP J3H081 SCP02 and SCP03 from motechno.com](https://www.motechno.com/buy/j3h081-jcop3/) | ? | MUST USE v3.0.1 branch. <br> ``java -jar gp.jar -install SmartPGP-master.cap`` file from master branch fails with ``INSTALL [for install and make selectable] failed: 0x6F00``. <br> ``java -jar gp.jar -install SmartPGP-master.cap -default`` destroys card. |
 
+other helpful resources:
+* https://github.com/philipWendland/IsoApplet/wiki/Tested-Smart-Cards
 
 # Problems with Smartphones and NFC
 
