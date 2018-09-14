@@ -71,6 +71,7 @@ Here, we document some known quirks.
 
 other helpful resources:
 * https://github.com/philipWendland/IsoApplet/wiki/Tested-Smart-Cards
+* SmartPGP diff between 3.0.1 branch and master https://github.com/ANSSI-FR/SmartPGP/compare/javacard-3.0.1
 
 # Problems with Smartphones and NFC
 
