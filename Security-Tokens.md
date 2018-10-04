@@ -24,6 +24,10 @@
 ## NFC on-card key-gen
 Roughly every third key generation on card fails with all tested smart cards and YubiKey NEO. For more details see our [research paper](https://www.ibr.cs.tu-bs.de/papers/schuermann-imwut2017.pdf). OpenKeychain currently generates keys on the smartphones and then moves them to the card.
 
+## Can I use my OpenPGP smartcard that has no NFC?
+
+You can try a USB smartcard reader as described below.
+
 ## Are external USB Smartcard Reader supported?
 Not officially. However, you can turn on "Allow untested USB Devices", under experimental settings and try your reader.
 
