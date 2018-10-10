@@ -17,7 +17,7 @@
 
 | Token | Supported? | NFC | USB  | Implementation |
 |------|------|------|------|------|
-| [Ledger Nano S](https://www.ledgerwallet.com/products/12-ledger-nano-s) | NO ([#2135](https://github.com/open-keychain/open-keychain/issues/2135)) | ❌ | OTG | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
+| [Ledger Nano S](https://www.ledger.com/products/ledger-nano-s) | NO ([#2135](https://github.com/open-keychain/open-keychain/issues/2135)) | ❌ | OTG | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
 | [TREZOR 2](https://trezor.io/) | NO | ❌ | OTG | Not OpenPGP Card Spec compatible |
 
 
