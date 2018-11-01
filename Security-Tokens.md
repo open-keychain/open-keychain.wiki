@@ -2,24 +2,24 @@
 
 | Token | Supported? | NFC | USB | supported algos | Implementation |
 |------|------|------|------|------|------|
-| [Fidesmo Card](https://www.fidesmo.com/) | ✔ | ✔ | ❌ | ? | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
-| [Gnuk](https://www.fsij.org/gnuk/) | ✔ (key gen only on >= 1.2.5) | ❌ | OTG | RSA <= 4096, EdDSA, ECDSA (NIST P256, secp256k1), ECDH (X25519, NIST P256, secp256k1) | [gnuk](http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git) |
-| [Ledger Nano S](https://www.ledger.com/products/ledger-nano-s) | ✔ (no key gen) | ❌ | OTG | | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
-| [Nitrokey Start](https://www.nitrokey.com) | ✔ (key gen only on >= 1.2.5) | ❌ | OTG | same as Gnuk | [fork of gnuk](https://github.com/Nitrokey/nitrokey-start-firmware) |
-| [Nitrokey Pro](https://www.nitrokey.com) | ✔ | ❌ | OTG | ? | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
-| [Nitrokey Storage](https://www.nitrokey.com) | ✔ | ❌ | OTG | ? | [nitrokey-storage-firmware OpenPGP_V20.c](https://github.com/Nitrokey/nitrokey-storage-firmware/blob/master/src/CCID/LOCAL_ACCESS/OpenPGP_V20.c) |
-| [Secalot](https://www.secalot.com/) | ✔ | ❌ | OTG | ? | [secalot](https://github.com/secalot) |
+| [Fidesmo Card](https://www.fidesmo.com/) | ✔ | ✔ |  | ? | [fork of ykneo-openpgp](https://github.com/fidesmo/ykneo-openpgp) |
+| [Gnuk](https://www.fsij.org/gnuk/) | ✔ (key gen only on >= 1.2.5) |  | OTG | RSA <= 4096, EdDSA, ECDSA (NIST P256, secp256k1), ECDH (X25519, NIST P256, secp256k1) | [gnuk](http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git) |
+| [Ledger Nano S](https://www.ledger.com/products/ledger-nano-s) | ✔ (no key gen) |  | OTG | | [blue-app-openpgp-card](https://github.com/LedgerHQ/blue-app-openpgp-card) |
+| [Nitrokey Start](https://www.nitrokey.com) | ✔ (key gen only on >= 1.2.5) |  | OTG | same as Gnuk | [fork of gnuk](https://github.com/Nitrokey/nitrokey-start-firmware) |
+| [Nitrokey Pro](https://www.nitrokey.com) | ✔ |  | OTG | ? | [nitrokey-pro-firmware CcidLocalAccess.c](https://github.com/Nitrokey/nitrokey-pro-firmware/blob/master/src/ccid/CcidLocalAccess.c) |
+| [Nitrokey Storage](https://www.nitrokey.com) | ✔ |  | OTG | ? | [nitrokey-storage-firmware OpenPGP_V20.c](https://github.com/Nitrokey/nitrokey-storage-firmware/blob/master/src/CCID/LOCAL_ACCESS/OpenPGP_V20.c) |
+| [Secalot](https://www.secalot.com/) | ✔ |  | OTG | ? | [secalot](https://github.com/secalot) |
 | [YubiKey NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/) | ✔ | ✔ | OTG | RSA <= 2048, **[no ECC](https://github.com/Yubico/ykneo-openpgp/issues/12)** | [ykneo-openpgp](https://github.com/yubico/ykneo-openpgp) |
-| [YubiKey 4](https://www.yubico.com/product/yubikey-4-series/) | ✔ | ❌ | OTG | ? | closed |
-| [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | ✔ | ❌ | OTG | ? | closed |
-| [YubiKey 4C](https://www.yubico.com/product/yubikey-4-series/) | ✔ | ❌ | USB-C | ? | closed |
-| [YubiKey 4C Nano](https://www.yubico.com/product/yubikey-4-series/) | ✔ | ❌ | USB-C | ? | closed |
+| [YubiKey 4](https://www.yubico.com/product/yubikey-4-series/) | ✔ |  | OTG | ? | closed |
+| [YubiKey 4 Nano](https://www.yubico.com/product/yubikey-4-series/) | ✔ |  | OTG | ? | closed |
+| [YubiKey 4C](https://www.yubico.com/product/yubikey-4-series/) | ✔ |  | USB-C | ? | closed |
+| [YubiKey 4C Nano](https://www.yubico.com/product/yubikey-4-series/) | ✔ |  | USB-C | ? | closed |
 
 # NOT supported
 
 | Token | Supported? | NFC | USB  | Implementation |
 |------|------|------|------|------|
-| [TREZOR 2](https://trezor.io/) | NO | ❌ | OTG | Not OpenPGP Card Spec compatible |
+| [TREZOR 2](https://trezor.io/) | ❌ |  | OTG | Not OpenPGP Card Spec compatible |
 
 
 ## NFC on-card key-gen
