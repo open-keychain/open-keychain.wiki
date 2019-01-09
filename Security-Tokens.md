@@ -50,8 +50,7 @@ Follow [https://developers.yubico.com/PGP/Importing\_keys.html](https://develope
 ## How to use two different apps with a USB Security Key (Yubico Authenticator and OpenKeychain)?
 Never set one app as the default in Android's selection dialog! Only the app selected in this dialog gets the permission to communicate with the USB device! To reset the default open the app details page and clear the default associations with the button at the bottom.
 
-
-# OpenPGP Applets
+# OpenPGP Applets for Java Cards
 
 ## OpenPGP Card Specification
 * https://gnupg.org/ftp/specs/
@@ -65,24 +64,6 @@ Never set one app as the default in Android's selection dialog! Only the app sel
 ## Other Implementations
 * http://git.gniibe.org/gitweb/?p=gnuk/gnuk.git
 * https://github.com/Nitrokey/nitrokey-storage-firmware
-
-
-## Java cards
-Installing applets on javacards is only for people who know what they are doing.
-Here, we document some known quirks.
-
-| Card | ykneo-openpgp | SmartPGP |
-|------|------|------|
-| Fidesmo | https://github.com/fidesmo/ykneo-openpgp/pull/1/files | Fidesmo card is a closed ecosystem |
-| Javacardos.com A22CR | see https://www.javacardos.com/javacardforum/viewforum.php?f=36 , uses stripped down version: https://github.com/JavaCardOS/OpenPGPApplet/compare/master...Yubico:master | ? |
-| ACS ACOSJ | ? | installs, but reset (?) destroys cards sometimes over NFC?|
-| NXP JCOP J2A040 | https://github.com/Yubico/ykneo-openpgp/issues/51 | ? |
-| NXP J3D081 | ✔ | only javacard-3.0.1 branch |
-| [NXP J3H081 SCP02 and SCP03 from motechno.com](https://www.motechno.com/buy/j3h081-jcop3/) | ? | MUST USE v3.0.1 branch. <br> ``java -jar gp.jar -install SmartPGP-master.cap`` file from master branch fails with ``INSTALL [for install and make selectable] failed: 0x6F00``. <br> ``java -jar gp.jar -install SmartPGP-master.cap -default`` destroys card. |
-
-other helpful resources:
-* https://github.com/philipWendland/IsoApplet/wiki/Tested-Smart-Cards
-* SmartPGP diff between 3.0.1 branch and master https://github.com/ANSSI-FR/SmartPGP/compare/javacard-3.0.1
 
 # Problems with Smartphones and NFC
 
